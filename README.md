@@ -1,4 +1,4 @@
-# Analog Suite V2 — AI 辅助真实四层 PCB 设计与台架闭环验证（T1–T8 模拟信号链合板）
+# 基于 AI 设计的八模块四层模拟信号链 PCB 实测（T1–T8 V2）
 
 > **AI-Assisted Real-World 4-Layer Analog PCB Design & Bench Verification Case Study**  
 > 从电路架构纠偏、SPICE 仿真、EasyEDA Pro 四层布局布线与独立 CAM 审计、`100 × 100 mm` 拼板制造，到 STM32F407 联调固件、Python VISA 自动化仪表台架测试、实测误差归因与完整验证报告的全链条公开仓库。
