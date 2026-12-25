@@ -1,0 +1,97 @@
+{
+  "mode": "T6_real_A1_MINUS_B2",
+  "formula": "(+1)*CH1 + (-1)*CH2",
+  "dc_algebra": [
+    {
+      "ch1_v": 0.0,
+      "ch2_v": 0.0,
+      "ideal_v": 0.0,
+      "meas_raw_v": 0.02183,
+      "meas_cal_v": 0.0,
+      "err_mv": 0.0
+    },
+    {
+      "ch1_v": 1.0,
+      "ch2_v": 0.0,
+      "ideal_v": 1.0,
+      "meas_raw_v": 1.0139,
+      "meas_cal_v": 0.99207,
+      "err_mv": -7.93
+    },
+    {
+      "ch1_v": 0.0,
+      "ch2_v": 1.0,
+      "ideal_v": -1.0,
+      "meas_raw_v": -1.00277,
+      "meas_cal_v": -1.0246,
+      "err_mv": -24.6
+    },
+    {
+      "ch1_v": 1.0,
+      "ch2_v": 1.0,
+      "ideal_v": 0.0,
+      "meas_raw_v": 0.00143,
+      "meas_cal_v": -0.0204,
+      "err_mv": -20.4
+    },
+    {
+      "ch1_v": 1.0,
+      "ch2_v": -1.0,
+      "ideal_v": 2.0,
+      "meas_raw_v": 2.0346,
+      "meas_cal_v": 2.01277,
+      "err_mv": 12.77
+    },
+    {
+      "ch1_v": -1.0,
+      "ch2_v": 1.0,
+      "ideal_v": -2.0,
+      "meas_raw_v": -2.00407,
+      "meas_cal_v": -2.0259,
+      "err_mv": -25.9
+    },
+    {
+      "ch1_v": -1.0,
+      "ch2_v": -1.0,
+      "ideal_v": 0.0,
+      "meas_raw_v": 0.02483,
+      "meas_cal_v": 0.003,
+      "err_mv": 3.0
+    }
+  ],
+  "dc_ac_superposition": [
+    {
+      "case": "CH1=+1.0V_DC, CH2=10kHz_1Vpp",
+      "ideal_dc_v": 1.0,
+      "meas_dc_cal_v": 0.9952,
+      "ideal_ac_vpp": 1.0,
+      "meas_ac_vpp": 1.0063,
+      "hd2_db": -44.7,
+      "hd3_db": -56.5
+    },
+    {
+      "case": "CH1=10kHz_1Vpp, CH2=+1.0V_DC",
+      "ideal_dc_v": -1.0,
+      "meas_dc_cal_v": -1.0278,
+      "ideal_ac_vpp": 1.0,
+      "meas_ac_vpp": 1.0097,
+      "hd2_db": -55.5,
+      "hd3_db": -65.5
+    }
+  ],
+  "two_tone": {
+    "f1_10k_vpp": 1.007,
+    "f2_23k_vpp": 1.0067,
+    "envelope_vpp": 2.06,
+    "imd2_worst_dbc": -58.9,
+    "imd3_worst_dbc": -48.0,
+    "spurs_mvpp": {
+      "13000": 0.263,
+      "33000": 1.142,
+      "3000": 1.667,
+      "36000": 4.019,
+      "20000": 1.008,
+      "46000": 0.77
+    }
+  }
+}

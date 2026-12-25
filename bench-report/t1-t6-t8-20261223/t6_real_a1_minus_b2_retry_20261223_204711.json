@@ -1,0 +1,97 @@
+{
+  "mode": "T6_real_A1_MINUS_B2",
+  "formula": "(+1)*CH1 + (-1)*CH2",
+  "dc_algebra": [
+    {
+      "ch1_v": 0.0,
+      "ch2_v": 0.0,
+      "ideal_v": 0.0,
+      "meas_raw_v": 0.03503,
+      "meas_cal_v": 0.0,
+      "err_mv": 0.0
+    },
+    {
+      "ch1_v": 1.0,
+      "ch2_v": 0.0,
+      "ideal_v": 1.0,
+      "meas_raw_v": 1.0398,
+      "meas_cal_v": 1.00477,
+      "err_mv": 4.77
+    },
+    {
+      "ch1_v": 0.0,
+      "ch2_v": 1.0,
+      "ideal_v": -1.0,
+      "meas_raw_v": -1.00337,
+      "meas_cal_v": -1.0384,
+      "err_mv": -38.4
+    },
+    {
+      "ch1_v": 1.0,
+      "ch2_v": 1.0,
+      "ideal_v": 0.0,
+      "meas_raw_v": -0.00013,
+      "meas_cal_v": -0.03517,
+      "err_mv": -35.17
+    },
+    {
+      "ch1_v": 1.0,
+      "ch2_v": -1.0,
+      "ideal_v": 2.0,
+      "meas_raw_v": 2.03967,
+      "meas_cal_v": 2.00463,
+      "err_mv": 4.63
+    },
+    {
+      "ch1_v": -1.0,
+      "ch2_v": 1.0,
+      "ideal_v": -2.0,
+      "meas_raw_v": -2.00367,
+      "meas_cal_v": -2.0387,
+      "err_mv": -38.7
+    },
+    {
+      "ch1_v": -1.0,
+      "ch2_v": -1.0,
+      "ideal_v": 0.0,
+      "meas_raw_v": 0.0112,
+      "meas_cal_v": -0.02383,
+      "err_mv": -23.83
+    }
+  ],
+  "dc_ac_superposition": [
+    {
+      "case": "CH1=+1.0V_DC, CH2=10kHz_1Vpp",
+      "ideal_dc_v": 1.0,
+      "meas_dc_cal_v": 0.9844,
+      "ideal_ac_vpp": 1.0,
+      "meas_ac_vpp": 1.0065,
+      "hd2_db": -44.4,
+      "hd3_db": -61.0
+    },
+    {
+      "case": "CH1=10kHz_1Vpp, CH2=+1.0V_DC",
+      "ideal_dc_v": -1.0,
+      "meas_dc_cal_v": -1.0369,
+      "ideal_ac_vpp": 1.0,
+      "meas_ac_vpp": 1.0083,
+      "hd2_db": -50.3,
+      "hd3_db": -55.0
+    }
+  ],
+  "two_tone": {
+    "f1_10k_vpp": 1.0059,
+    "f2_23k_vpp": 1.0059,
+    "envelope_vpp": 2.06,
+    "imd2_worst_dbc": -56.6,
+    "imd3_worst_dbc": -49.7,
+    "spurs_mvpp": {
+      "13000": 1.482,
+      "33000": 0.618,
+      "3000": 1.561,
+      "36000": 3.294,
+      "20000": 0.947,
+      "46000": 0.574
+    }
+  }
+}

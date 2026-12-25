@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "date": "2026-11-19",
+  "extractedCopperParasitics": {
+    "mm_buf": 16.64,
+    "r_buf_ohm": 0.03227,
+    "mm_n": 18.017,
+    "c_n_pf": 1.441,
+    "mm_outpre": 14.913,
+    "r_outpre_ohm": 0.024099,
+    "l_outpre_nh": 6.2633,
+    "mm_cmp_p": 10.342,
+    "c_pp_pf": 1.022,
+    "mm_cmp_n": 13.784,
+    "c_pn_pf": 1.246,
+    "mm_cmp": 22.766,
+    "r_cmp_ohm": 0.044148,
+    "l_cmp_nh": 9.5616,
+    "l16_supply_mm": {
+      "VP_quiet": 17.261,
+      "VN_quiet": 35.41,
+      "LOCAL_3V3_quiet": 15.728,
+      "LOCAL_3V3_fast": 28.355
+    }
+  },
+  "checks": {
+    "pdnPeakBelow2OhmAllFourRails_1to80MHz": true,
+    "mcuHotPlug5VPeakBelow5p5VRecommendedMax": true,
+    "dualViaStarStrictlyBetterThanSharedVia": true,
+    "intDcGain20DbWithin0p1Db": true,
+    "intUnityGainFreqWithin1Pct": true,
+    "diffStepSettledNoOscillation": true,
+    "comparatorBipHystHalfWidthNear33Mv": true,
+    "comparatorUniHystHalfWidthNear33Mv": true,
+    "comparatorHystLagBelow4NsBothModes": true,
+    "unpluggedJ804ZeroOscillationBothModes": true
+  },
+  "maxPdnPeakOhmAllFourRails_1to80MHz": 1.7209,
+  "pdnImpedance_1to80MHz": {
+    "U801_VP": {
+      "peakZOhm": 1.2297,
+      "peakFreqMHz": 5.433
+    },
+    "U801_VN": {
+      "peakZOhm": 1.7209,
+      "peakFreqMHz": 4.571
+    },
+    "U802_LOCAL_3V3": {
+      "peakZOhm": 1.311,
+      "peakFreqMHz": 5.754
+    },
+    "U803_MCU_VDD_1to80MHz": {
+      "peakZOhm": 0.975,
+      "peakFreqMHz": 79.433
+    },
+    "mcuHotPlug5V_150nHCable": {
+      "newC810_10uF_peakV": 5.3594,
+      "oldC810_100nF_counterfactualPeakV": 8.8029,
+      "sn74lvc1g125AbsMaxV": 6.5
+    },
+    "dualViaStarCrossZ21_U802_to_R810": {
+      "dualViaPeakZ21Ohm": 0.09878,
+      "dualViaPeakFreqMHz": 5.754,
+      "sharedViaCounterfactualZ21Ohm": 0.158
+    }
+  },
+  "integratorMode": {
+    "dcGainDb": 19.992,
+    "unityGainFreqHz": 15848.9,
+    "square10kHz_pm0p2V_triangleVpp": 1.0087
+  },
+  "differentiatorMode": {
+    "peakGainDb": 16.68,
+    "peakFreqKHz": 227.33,
+    "peakingAboveMidbandDb": 1.57,
+    "step50mV_peakNegV": -0.2542,
+    "lateTailRmsV": 4.405579421162659e-09
+  },
+  "comparatorModes": {
+    "BIP_1_3_plus_2_4": {
+      "vThRisingV": -0.0466,
+      "vThFallingV": -0.11432,
+      "centerV": -0.08046,
+      "hysteresisHalfWidthMv": 33.86,
+      "hyst90SettleLagNs_1MHz": 3.66,
+      "unpluggedJ804_VnV": 3.2676,
+      "unpluggedJ804_OutRippleMv": 0.0,
+      "unpluggedJ804_DeterministicState": "LOW"
+    },
+    "UNI_3_5_only": {
+      "vThRisingV": 1.68427,
+      "vThFallingV": 1.6193,
+      "centerV": 1.65179,
+      "hysteresisHalfWidthMv": 32.49,
+      "hyst90SettleLagNs_1MHz": 3.47,
+      "unpluggedJ804_VnV": -0.0,
+      "unpluggedJ804_OutRippleMv": 0.0,
+      "unpluggedJ804_DeterministicState": "HIGH"
+    }
+  }
+}

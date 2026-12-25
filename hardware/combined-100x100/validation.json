@@ -1,0 +1,794 @@
+{
+  "pcbUuid": "ca56874e6aee4737",
+  "boardSizeMm": [
+    100,
+    100
+  ],
+  "copperLayers": 4,
+  "componentCount": 340,
+  "padCount": 888,
+  "electricalVias": 239,
+  "persistedLineRecords": 1772,
+  "uniqueLiveTrackSegments": 1770,
+  "verifiedSourcePCBHashesUnchanged": true,
+  "generatorToExportDesignRecordsEqual": true,
+  "nativeSemanticSha256": "56a0a5e329a9a3410f46db0b4b700c1de8f694beb80cabec6fce9cffdbce4f06",
+  "fourNativeReadbacksIdentical": true,
+  "strictDrc": {
+    "reload1": 0,
+    "reload2": 0,
+    "importedArchive": 0
+  },
+  "archiveSha256": "b49d18206f666d98535d0bf6fa8d0bfe9729c567049fef6e3327fd8efd7024b7",
+  "placementRows": 340,
+  "placementSha256": "f645c97e17e7eee35fa0ea4e37ae46a9cfea711153659cca1b0b830e81b9ad5d",
+  "supplementalDfm": {
+    "counts": {
+      "INFO": 77,
+      "WARN": 29
+    },
+    "coverage": {
+      "complete": false,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 340,
+      "totalPads": 888,
+      "knownGeometryPads": 797,
+      "unsupportedGeometryPads": 91,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0,
+      "unverifiedPads": [
+        {
+          "componentPrimitiveId": "5d3ae6e9fd675b15",
+          "designator": "J101",
+          "primitiveId": "5d3ae6e9fd675b15e14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J101.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5d3ae6e9fd675b15",
+          "designator": "J101",
+          "primitiveId": "5d3ae6e9fd675b15e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J101.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "2cc1b28fe65ebbca",
+          "designator": "J102",
+          "primitiveId": "2cc1b28fe65ebbcae6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J102.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5da3859db76f3d91",
+          "designator": "J103",
+          "primitiveId": "5da3859db76f3d91e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J103.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5da3859db76f3d91",
+          "designator": "J103",
+          "primitiveId": "5da3859db76f3d91e16",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J103.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5da3859db76f3d91",
+          "designator": "J103",
+          "primitiveId": "5da3859db76f3d91e17",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad J103.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5da3859db76f3d91",
+          "designator": "J103",
+          "primitiveId": "5da3859db76f3d91e18",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad J103.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5da3859db76f3d91",
+          "designator": "J103",
+          "primitiveId": "5da3859db76f3d91e19",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad J103.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "3474f13fa631678b",
+          "designator": "J201",
+          "primitiveId": "3474f13fa631678be14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J201.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "3474f13fa631678b",
+          "designator": "J201",
+          "primitiveId": "3474f13fa631678be15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J201.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "64060304db5af35e",
+          "designator": "J202",
+          "primitiveId": "64060304db5af35ee6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J202.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d01ed23d3b8e2139",
+          "designator": "J203",
+          "primitiveId": "d01ed23d3b8e2139e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J203.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d01ed23d3b8e2139",
+          "designator": "J203",
+          "primitiveId": "d01ed23d3b8e2139e16",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J203.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d01ed23d3b8e2139",
+          "designator": "J203",
+          "primitiveId": "d01ed23d3b8e2139e17",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad J203.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d01ed23d3b8e2139",
+          "designator": "J203",
+          "primitiveId": "d01ed23d3b8e2139e18",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad J203.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d01ed23d3b8e2139",
+          "designator": "J203",
+          "primitiveId": "d01ed23d3b8e2139e19",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad J203.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "35446825b1398f1e",
+          "designator": "J301",
+          "primitiveId": "35446825b1398f1ee14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J301.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "35446825b1398f1e",
+          "designator": "J301",
+          "primitiveId": "35446825b1398f1ee15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J301.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "def8b4da3edb11be",
+          "designator": "J302",
+          "primitiveId": "def8b4da3edb11bee6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J302.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "783c79234c77bf54",
+          "designator": "J303",
+          "primitiveId": "783c79234c77bf54e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J303.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "783c79234c77bf54",
+          "designator": "J303",
+          "primitiveId": "783c79234c77bf54e16",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J303.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "783c79234c77bf54",
+          "designator": "J303",
+          "primitiveId": "783c79234c77bf54e17",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad J303.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "783c79234c77bf54",
+          "designator": "J303",
+          "primitiveId": "783c79234c77bf54e18",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad J303.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "783c79234c77bf54",
+          "designator": "J303",
+          "primitiveId": "783c79234c77bf54e19",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad J303.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "567ab6a0a20a3ec1",
+          "designator": "J401",
+          "primitiveId": "567ab6a0a20a3ec1e14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J401.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "567ab6a0a20a3ec1",
+          "designator": "J401",
+          "primitiveId": "567ab6a0a20a3ec1e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J401.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "ca09ec1084c41dbb",
+          "designator": "J402",
+          "primitiveId": "ca09ec1084c41dbbe6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J402.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "bfe4e227e6c50ac3",
+          "designator": "J403",
+          "primitiveId": "bfe4e227e6c50ac3e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J403.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "bfe4e227e6c50ac3",
+          "designator": "J403",
+          "primitiveId": "bfe4e227e6c50ac3e16",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J403.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "bfe4e227e6c50ac3",
+          "designator": "J403",
+          "primitiveId": "bfe4e227e6c50ac3e17",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad J403.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "bfe4e227e6c50ac3",
+          "designator": "J403",
+          "primitiveId": "bfe4e227e6c50ac3e18",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad J403.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "bfe4e227e6c50ac3",
+          "designator": "J403",
+          "primitiveId": "bfe4e227e6c50ac3e19",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad J403.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "89fda1dbb4d71d5f",
+          "designator": "J501",
+          "primitiveId": "89fda1dbb4d71d5fe14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J501.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "89fda1dbb4d71d5f",
+          "designator": "J501",
+          "primitiveId": "89fda1dbb4d71d5fe15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J501.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "c1d638a7711ee478",
+          "designator": "J502",
+          "primitiveId": "c1d638a7711ee478e6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J502.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "700f42d2e6e6861f",
+          "designator": "J503",
+          "primitiveId": "700f42d2e6e6861fe6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J503.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "acdd789a4a79c063",
+          "designator": "JP501",
+          "primitiveId": "acdd789a4a79c063e10",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad JP501.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "acdd789a4a79c063",
+          "designator": "JP501",
+          "primitiveId": "acdd789a4a79c063e11",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP501.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "c51924cb49d8fd8b",
+          "designator": "JP502",
+          "primitiveId": "c51924cb49d8fd8be16",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad JP502.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "c51924cb49d8fd8b",
+          "designator": "JP502",
+          "primitiveId": "c51924cb49d8fd8be17",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad JP502.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "c51924cb49d8fd8b",
+          "designator": "JP502",
+          "primitiveId": "c51924cb49d8fd8be18",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad JP502.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "c51924cb49d8fd8b",
+          "designator": "JP502",
+          "primitiveId": "c51924cb49d8fd8be19",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad JP502.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "c51924cb49d8fd8b",
+          "designator": "JP502",
+          "primitiveId": "c51924cb49d8fd8be20",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP502.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b826e61a8084af0c",
+          "designator": "JP503",
+          "primitiveId": "b826e61a8084af0ce16",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad JP503.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b826e61a8084af0c",
+          "designator": "JP503",
+          "primitiveId": "b826e61a8084af0ce17",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad JP503.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b826e61a8084af0c",
+          "designator": "JP503",
+          "primitiveId": "b826e61a8084af0ce18",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad JP503.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b826e61a8084af0c",
+          "designator": "JP503",
+          "primitiveId": "b826e61a8084af0ce19",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad JP503.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b826e61a8084af0c",
+          "designator": "JP503",
+          "primitiveId": "b826e61a8084af0ce20",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP503.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "7522bb2be9c4d771",
+          "designator": "J601",
+          "primitiveId": "7522bb2be9c4d771e14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J601.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "7522bb2be9c4d771",
+          "designator": "J601",
+          "primitiveId": "7522bb2be9c4d771e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J601.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "89a278ea161eab2f",
+          "designator": "J602",
+          "primitiveId": "89a278ea161eab2fe6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J602.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "82e60ffd95e7c3ac",
+          "designator": "J603",
+          "primitiveId": "82e60ffd95e7c3ace6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J603.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b0696f4932b26beb",
+          "designator": "J604",
+          "primitiveId": "b0696f4932b26bebe6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J604.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "db28c44e0ec0b5f3",
+          "designator": "J605",
+          "primitiveId": "db28c44e0ec0b5f3e6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J605.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "f1f4230b84e51e6e",
+          "designator": "J606",
+          "primitiveId": "f1f4230b84e51e6ee6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J606.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "8047a705b0c8c261",
+          "designator": "J701",
+          "primitiveId": "8047a705b0c8c261e14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J701.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "8047a705b0c8c261",
+          "designator": "J701",
+          "primitiveId": "8047a705b0c8c261e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J701.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "a9c569a707112e99",
+          "designator": "J702",
+          "primitiveId": "a9c569a707112e99e6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J702.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d67c6ea8caa54035",
+          "designator": "J703",
+          "primitiveId": "d67c6ea8caa54035e14",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J703.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d67c6ea8caa54035",
+          "designator": "J703",
+          "primitiveId": "d67c6ea8caa54035e15",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J703.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d67c6ea8caa54035",
+          "designator": "J703",
+          "primitiveId": "d67c6ea8caa54035e16",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad J703.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b9a16e393cc1ee46",
+          "designator": "JP703",
+          "primitiveId": "b9a16e393cc1ee46e16",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad JP703.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b9a16e393cc1ee46",
+          "designator": "JP703",
+          "primitiveId": "b9a16e393cc1ee46e17",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad JP703.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b9a16e393cc1ee46",
+          "designator": "JP703",
+          "primitiveId": "b9a16e393cc1ee46e18",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad JP703.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b9a16e393cc1ee46",
+          "designator": "JP703",
+          "primitiveId": "b9a16e393cc1ee46e19",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad JP703.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "b9a16e393cc1ee46",
+          "designator": "JP703",
+          "primitiveId": "b9a16e393cc1ee46e20",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP703.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "a2aa9ede7efa06a5",
+          "designator": "JP704",
+          "primitiveId": "a2aa9ede7efa06a5e16",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad JP704.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "a2aa9ede7efa06a5",
+          "designator": "JP704",
+          "primitiveId": "a2aa9ede7efa06a5e17",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad JP704.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "a2aa9ede7efa06a5",
+          "designator": "JP704",
+          "primitiveId": "a2aa9ede7efa06a5e18",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad JP704.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "a2aa9ede7efa06a5",
+          "designator": "JP704",
+          "primitiveId": "a2aa9ede7efa06a5e19",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad JP704.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "a2aa9ede7efa06a5",
+          "designator": "JP704",
+          "primitiveId": "a2aa9ede7efa06a5e20",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP704.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d3e18a2eb6fa4df6",
+          "designator": "RV701",
+          "primitiveId": "d3e18a2eb6fa4df6e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad RV701.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d3e18a2eb6fa4df6",
+          "designator": "RV701",
+          "primitiveId": "d3e18a2eb6fa4df6e16",
+          "padNumber": "1",
+          "status": "unsupported",
+          "reason": "pad RV701.1 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "d3e18a2eb6fa4df6",
+          "designator": "RV701",
+          "primitiveId": "d3e18a2eb6fa4df6e17",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad RV701.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "26783e60d78a3fb0",
+          "designator": "RV702",
+          "primitiveId": "26783e60d78a3fb0e15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad RV702.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "26783e60d78a3fb0",
+          "designator": "RV702",
+          "primitiveId": "26783e60d78a3fb0e16",
+          "padNumber": "1",
+          "status": "unsupported",
+          "reason": "pad RV702.1 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "26783e60d78a3fb0",
+          "designator": "RV702",
+          "primitiveId": "26783e60d78a3fb0e17",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad RV702.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "4927e6489a7061cd",
+          "designator": "J801",
+          "primitiveId": "4927e6489a7061cde14",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J801.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "4927e6489a7061cd",
+          "designator": "J801",
+          "primitiveId": "4927e6489a7061cde15",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J801.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "abeec74cb4b6c775",
+          "designator": "J802",
+          "primitiveId": "abeec74cb4b6c775e6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J802.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "8bfa24e4db0387a9",
+          "designator": "J803",
+          "primitiveId": "8bfa24e4db0387a9e6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J803.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "8aafacead221501e",
+          "designator": "J804",
+          "primitiveId": "8aafacead221501ee6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J804.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "4061db888d7d8545",
+          "designator": "J805",
+          "primitiveId": "4061db888d7d8545e14",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad J805.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "4061db888d7d8545",
+          "designator": "J805",
+          "primitiveId": "4061db888d7d8545e15",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad J805.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "4061db888d7d8545",
+          "designator": "J805",
+          "primitiveId": "4061db888d7d8545e16",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad J805.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "67cf442087eb2be8",
+          "designator": "JP801",
+          "primitiveId": "67cf442087eb2be8e6",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP801.2 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5289764c696c0e87",
+          "designator": "JP802",
+          "primitiveId": "5289764c696c0e87e16",
+          "padNumber": "6",
+          "status": "unsupported",
+          "reason": "pad JP802.6 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5289764c696c0e87",
+          "designator": "JP802",
+          "primitiveId": "5289764c696c0e87e17",
+          "padNumber": "5",
+          "status": "unsupported",
+          "reason": "pad JP802.5 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5289764c696c0e87",
+          "designator": "JP802",
+          "primitiveId": "5289764c696c0e87e18",
+          "padNumber": "4",
+          "status": "unsupported",
+          "reason": "pad JP802.4 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5289764c696c0e87",
+          "designator": "JP802",
+          "primitiveId": "5289764c696c0e87e19",
+          "padNumber": "3",
+          "status": "unsupported",
+          "reason": "pad JP802.3 exact clearance for ELLIPSE is unsupported"
+        },
+        {
+          "componentPrimitiveId": "5289764c696c0e87",
+          "designator": "JP802",
+          "primitiveId": "5289764c696c0e87e20",
+          "padNumber": "2",
+          "status": "unsupported",
+          "reason": "pad JP802.2 exact clearance for ELLIPSE is unsupported"
+        }
+      ],
+      "limitations": [
+        "91 pad(s) have captured source shapes unsupported by exact pad-contact inspection"
+      ]
+    }
+  },
+  "componentBboxMinimumIntermoduleAxisClearance": {
+    "mm": 2.199995599999994,
+    "parts": [
+      "J604",
+      "RV701"
+    ]
+  },
+  "connectorEnvelope": {
+    "parts": [
+      "J702",
+      "J802"
+    ],
+    "centerDistanceMm": 5.453691694403022,
+    "transverseCenterDistanceMm": 5.061000799999988,
+    "transverseHousingWidthMm": 2.5,
+    "nominalHousingClearanceMm": 2.561000799999988,
+    "housingDrawnExample": "Harwin M20-1060200",
+    "scope": "Nominal housing geometry and straight insertion. Wire dress and physical fit pending."
+  }
+}

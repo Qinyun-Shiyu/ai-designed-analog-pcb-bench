@@ -1,0 +1,94 @@
+{
+  "mode": "T8_comparator_UNIPOLAR",
+  "expected": {
+    "vth_up_v": 1.68352,
+    "vth_dn_v": 1.61846,
+    "half_width_mv": 32.53,
+    "inverting": true
+  },
+  "dc_levels": {
+    "cin_low_expect_out_high": {
+      "set_cin_v": 0.5,
+      "meas_cin_v": 0.5597,
+      "meas_loc_v": 3.36
+    },
+    "cin_high_expect_out_low": {
+      "set_cin_v": 2.8,
+      "meas_cin_v": 2.8785,
+      "meas_loc_v": 0.0376
+    }
+  },
+  "hysteresis": {
+    "n_up": 25,
+    "n_dn": 22,
+    "vth_up_v": 1.67468,
+    "vth_dn_v": 1.62647,
+    "center_v": 1.65057,
+    "half_width_mv": 24.11,
+    "full_width_mv": 48.21,
+    "up_std_mv": 12.75,
+    "dn_std_mv": 11.88
+  },
+  "edge_speed": {
+    "rise_10_90_ns": 20.0,
+    "fall_90_10_ns": 18.4
+  },
+  "freq_toggle": [
+    {
+      "set_freq_hz": 10000,
+      "meas_freq_hz": 10009.8,
+      "vlo_v": -0.04,
+      "vhi_v": 3.36,
+      "vpp_v": 3.48,
+      "duty_pct": 50.58
+    },
+    {
+      "set_freq_hz": 100000,
+      "meas_freq_hz": 99999.4,
+      "vlo_v": 0.0,
+      "vhi_v": 3.36,
+      "vpp_v": 3.44,
+      "duty_pct": 50.0
+    },
+    {
+      "set_freq_hz": 500000,
+      "meas_freq_hz": 500216.8,
+      "vlo_v": 0.0,
+      "vhi_v": 3.4,
+      "vpp_v": 3.44,
+      "duty_pct": 50.5
+    },
+    {
+      "set_freq_hz": 1000000,
+      "meas_freq_hz": 1000000.0,
+      "vlo_v": -0.04,
+      "vhi_v": 3.36,
+      "vpp_v": 3.44,
+      "duty_pct": 50.92
+    },
+    {
+      "set_freq_hz": 2000000,
+      "meas_freq_hz": 1999705.9,
+      "vlo_v": 0.0,
+      "vhi_v": 3.36,
+      "vpp_v": 3.4,
+      "duty_pct": 50.75
+    },
+    {
+      "set_freq_hz": 5000000,
+      "meas_freq_hz": 5000814.1,
+      "vlo_v": 0.0,
+      "vhi_v": 3.36,
+      "vpp_v": 3.44,
+      "duty_pct": 51.0
+    },
+    {
+      "set_freq_hz": 10000000,
+      "meas_freq_hz": 10000000.0,
+      "vlo_v": 0.0,
+      "vhi_v": 3.32,
+      "vpp_v": 3.52,
+      "duty_pct": 51.0
+    }
+  ]
+}

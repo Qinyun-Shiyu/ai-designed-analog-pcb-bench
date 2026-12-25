@@ -1,0 +1,60 @@
+{
+  "mode": "T8_MCU_PA8_freq_duty",
+  "com_port": "COM11",
+  "vref_reply": "# VREFINT cal=1505 raw_mean=1482.09 -> VDDA_est=3.3510 V (applied)",
+  "freq_sweep": [
+    {
+      "set_freq_hz": 100,
+      "raw_reply": "# T8_CMP seq=13 src=PWM_IC edges_100ms=10 freq=100.124Hz period=9987.623us high=5122.509us duty=51.29% lvl=0"
+    },
+    {
+      "set_freq_hz": 1000,
+      "raw_reply": "# T8_CMP seq=14 src=PWM_IC edges_100ms=101 freq=1067.752Hz period=936.547us high=480.613us duty=51.32% lvl=0"
+    },
+    {
+      "set_freq_hz": 10000,
+      "raw_reply": "# T8_CMP seq=15 src=PWM_IC edges_100ms=1001 freq=10014.518Hz period=99.855us high=51.172us duty=51.25% lvl=1"
+    },
+    {
+      "set_freq_hz": 50000,
+      "raw_reply": "# T8_CMP seq=16 src=PWM_IC edges_100ms=5007 freq=50003.254Hz period=19.999us high=10.255us duty=51.28% lvl=1"
+    },
+    {
+      "set_freq_hz": 100000,
+      "raw_reply": "# T8_CMP seq=17 src=GATED edges_100ms=10019 freq=100189.875Hz period=9.981us high=5.115us duty=51.25% lvl=1"
+    },
+    {
+      "set_freq_hz": 500000,
+      "raw_reply": "# T8_CMP seq=18 src=GATED edges_100ms=50070 freq=500699.375Hz period=1.997us high=1.018us duty=50.95% lvl=1"
+    },
+    {
+      "set_freq_hz": 1000000,
+      "raw_reply": "# T8_CMP seq=19 src=GATED edges_100ms=100087 freq=1000868.312Hz period=0.999us high=0.506us duty=50.59% lvl=0"
+    },
+    {
+      "set_freq_hz": 2000000,
+      "raw_reply": "# T8_CMP seq=20 src=GATED edges_100ms=200273 freq=2002727.000Hz period=0.499us high=0.248us duty=49.60% lvl=1"
+    },
+    {
+      "set_freq_hz": 5000000,
+      "raw_reply": "# T8_CMP seq=21 src=GATED edges_100ms=500681 freq=5006803.5Hz period=0.1997us duty=N/A(>2.5MHz) lvl=0"
+    }
+  ],
+  "duty_sweep_10k": [
+    {
+      "set_in_duty_pct": 20,
+      "expected_mcu_duty_pct": 80,
+      "raw_reply": "# T8_CMP seq=22 src=PWM_IC edges_100ms=1001 freq=10001.910Hz period=99.981us high=80.010us duty=80.03% lvl=1"
+    },
+    {
+      "set_in_duty_pct": 50,
+      "expected_mcu_duty_pct": 50,
+      "raw_reply": "# T8_CMP seq=23 src=PWM_IC edges_100ms=1001 freq=10009.297Hz period=99.907us high=49.974us duty=50.02% lvl=1"
+    },
+    {
+      "set_in_duty_pct": 80,
+      "expected_mcu_duty_pct": 20,
+      "raw_reply": "# T8_CMP seq=24 src=PWM_IC edges_100ms=1001 freq=10016.607Hz period=99.834us high=20.002us duty=20.03% lvl=0"
+    }
+  ]
+}

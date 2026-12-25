@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "routingPassed": true,
+  "nets": 22,
+  "nc": [],
+  "shorts": 0,
+  "floatingCopper": 0,
+  "orderedPowerCuts": [
+    [
+      "D601.1",
+      "C601.1",
+      "C602.1"
+    ],
+    [
+      "D602.2",
+      "C603.1",
+      "C604.1"
+    ],
+    [
+      "via:C605.1",
+      "C605.1",
+      "U601.8"
+    ],
+    [
+      "via:C606.1",
+      "C606.1",
+      "U601.4"
+    ],
+    [
+      "via:C607.1",
+      "C607.1",
+      "U602.8"
+    ],
+    [
+      "via:C608.1",
+      "C608.1",
+      "U602.4"
+    ],
+    [
+      "via:C611.1",
+      "C611.1",
+      "U603.8"
+    ],
+    [
+      "via:C612.1",
+      "C612.1",
+      "U603.4"
+    ]
+  ],
+  "l16PowerBranchesSeparatedAtRootVias": true,
+  "layout": {
+    "otherDesignDocuments": 23,
+    "otherNativeDocuments": 160,
+    "otherNativeContentChanges": [],
+    "pins": {
+      "parts": 46,
+      "physicalPins": 111,
+      "uniqueIdsMatched": true,
+      "allPinNetsMatched": true
+    }
+  },
+  "windows": {
+    "1": {
+      "groundPadGapMm": 0.2935,
+      "groundPadOverlapMm2": 0.0,
+      "groundCopperOverlapMm2": 0.0,
+      "allCopperOverlapMm2": 36.887237,
+      "unionAreaMm2": 82.1931
+    },
+    "15": {
+      "groundPadGapMm": 0.2935,
+      "groundPadOverlapMm2": 0.0,
+      "groundCopperOverlapMm2": 0.0,
+      "allCopperOverlapMm2": 0.0,
+      "unionAreaMm2": 82.1931
+    },
+    "16": {
+      "groundPadGapMm": 0.2935,
+      "groundPadOverlapMm2": 0.0,
+      "groundCopperOverlapMm2": 0.0,
+      "allCopperOverlapMm2": 0.0,
+      "unionAreaMm2": 82.1931
+    },
+    "2": {
+      "groundPadGapMm": 0.2935,
+      "groundPadOverlapMm2": 0.0,
+      "groundCopperOverlapMm2": 0.0,
+      "allCopperOverlapMm2": 0.0,
+      "unionAreaMm2": 82.1931
+    }
+  },
+  "l1WindowIsolation": {
+    "T6_P": {
+      "ownCopperAreaMm2": 9.5951,
+      "foreignCopperOverlapMm2": 0.0,
+      "minForeignGapToWindowMm": 0.0023
+    },
+    "T6_N": {
+      "ownCopperAreaMm2": 7.5996,
+      "foreignCopperOverlapMm2": 0.0,
+      "minForeignGapToWindowMm": 0.0023
+    },
+    "T6_A1IN": {
+      "ownCopperAreaMm2": 4.8229,
+      "foreignCopperOverlapMm2": 0.0,
+      "minForeignGapToWindowMm": 0.0023
+    },
+    "T6_A2IN": {
+      "ownCopperAreaMm2": 4.9601,
+      "foreignCopperOverlapMm2": 0.0,
+      "minForeignGapToWindowMm": 0.0023
+    },
+    "T6_B2IN": {
+      "ownCopperAreaMm2": 4.8786,
+      "foreignCopperOverlapMm2": 0.0,
+      "minForeignGapToWindowMm": 0.0023
+    },
+    "T6_B1IN": {
+      "ownCopperAreaMm2": 5.0309,
+      "foreignCopperOverlapMm2": 0.0,
+      "minForeignGapToWindowMm": 0.0023
+    }
+  },
+  "groundPlaneAreaMm2": 910.5228,
+  "electricalViaCount": 34,
+  "groundViaCount": 17,
+  "powerViaCount": 17,
+  "signalVias": 0,
+  "groundDecouplingViaPaths": [
+    {
+      "via": "via:C601.2",
+      "pad": "C601.2",
+      "centerDistanceMm": 1.2352
+    },
+    {
+      "via": "via:C602.2",
+      "pad": "C602.2",
+      "centerDistanceMm": 1.2192
+    },
+    {
+      "via": "via:C603.2",
+      "pad": "C603.2",
+      "centerDistanceMm": 1.2352
+    },
+    {
+      "via": "via:C604.2",
+      "pad": "C604.2",
+      "centerDistanceMm": 1.1989
+    },
+    {
+      "via": "via:C605.2",
+      "pad": "C605.2",
+      "centerDistanceMm": 1.2352
+    },
+    {
+      "via": "via:C606.2",
+      "pad": "C606.2",
+      "centerDistanceMm": 1.2192
+    },
+    {
+      "via": "via:C607.2",
+      "pad": "C607.2",
+      "centerDistanceMm": 1.538
+    },
+    {
+      "via": "via:C608.2",
+      "pad": "C608.2",
+      "centerDistanceMm": 1.2192
+    },
+    {
+      "via": "via:C611.2",
+      "pad": "C611.2",
+      "centerDistanceMm": 1.2192
+    },
+    {
+      "via": "via:C612.2",
+      "pad": "C612.2",
+      "centerDistanceMm": 1.2352
+    }
+  ],
+  "uniqueDrillHits": 47,
+  "actualMilledCutouts": 4,
+  "matchedViaMaskCoverBothSides": true,
+  "functionalLabelSilkMask": {
+    "1": {
+      "strokeCount": 323,
+      "minimumGapMm": 0.4802,
+      "overlapMm2": 0.0
+    },
+    "2": {
+      "strokeCount": 686,
+      "minimumGapMm": 0.7136,
+      "overlapMm2": 0.0
+    }
+  },
+  "functionalLabelSilkGatePassed": true,
+  "allSilkIncludingOfficialFootprints": {
+    "1": {
+      "minimumGapMm": 0.0433,
+      "overlapMm2": 0.0
+    },
+    "2": {
+      "minimumGapMm": 0.7136,
+      "overlapMm2": 0.0
+    }
+  },
+  "zeroSilkSoldermaskOverlapBothSides": true,
+  "targetFunctionalSilkMaskGapMm": 0.15,
+  "minimumCopperBoardEdgeMm": 1.00584,
+  "gerberSha256": "ef7e8f19ab65c3d42ed0b0125d9464a8ad6a0fc088197d12515603b3ad58e2f3",
+  "nativeTrackCounts": {
+    "1": 179,
+    "2": 1,
+    "16": 53
+  }
+}

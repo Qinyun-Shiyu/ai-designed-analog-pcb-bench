@@ -1,0 +1,41 @@
+﻿Designator,Quantity,Value,LCSC,Manufacturer,MPN,Footprint,PartClass,Assembly,Method,Datasheet
+C705,1,100nF,C49678,YAGEO(国巨),CC0805KRX7R9BB104,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805KRX7R9BB104/50686.html
+C706,1,100nF,C49678,YAGEO(国巨),CC0805KRX7R9BB104,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805KRX7R9BB104/50686.html
+C707,1,100nF,C49678,YAGEO(国巨),CC0805KRX7R9BB104,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805KRX7R9BB104/50686.html
+C708,1,100nF,C49678,YAGEO(国巨),CC0805KRX7R9BB104,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805KRX7R9BB104/50686.html
+C710,1,22nF,C3892060,TDK,CGA4J2C0G1H223J125AE,C0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20230912/39C896C1249C85BCD650862381E8AF5E.pdf
+C711,1,1nF,C326587,YAGEO(国巨),CC0805FRNPO9BN102,C0805,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805FRNPO9BN102/306681.html
+C712,1,100pF,C541513,YAGEO(国巨),CC0805FRNPO9BN101,C0805,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805FRNPO9BN101/562009.html
+C714,1,22nF,C3892060,TDK,CGA4J2C0G1H223J125AE,C0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20230912/39C896C1249C85BCD650862381E8AF5E.pdf
+C715,1,1nF,C326587,YAGEO(国巨),CC0805FRNPO9BN102,C0805,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805FRNPO9BN102/306681.html
+C716,1,100pF,C541513,YAGEO(国巨),CC0805FRNPO9BN101,C0805,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805FRNPO9BN101/562009.html
+C717,1,4.7pF,C327159,YAGEO(国巨),CC0805CRNPO9BN4R7,C0805,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805CRNPO9BN4R7/307253.html
+C718,1,4.7pF,C327159,YAGEO(国巨),CC0805CRNPO9BN4R7,C0805,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805CRNPO9BN4R7/307253.html
+D701,1,B5819W SL,C8598,CJ(江苏长电/长晶),B5819W SL,SOD-123_L2.7-W1.6-LS3.7-RD-1,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/B5819W%2520SL/9093.html
+D702,1,B5819W SL,C8598,CJ(江苏长电/长晶),B5819W SL,SOD-123_L2.7-W1.6-LS3.7-RD-1,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/B5819W%2520SL/9093.html
+D703,1,"BAS316,115",C85083,Nexperia(安世),"BAS316,115",SOD-323_L1.8-W1.3-LS2.5-RD,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/BAS316%252C115/86255.html
+D704,1,"BAS316,115",C85083,Nexperia(安世),"BAS316,115",SOD-323_L1.8-W1.3-LS2.5-RD,Extended Part,FIT,SMT,https://item.szlcsc.com/datasheet/BAS316%252C115/86255.html
+R701,1,100kΩ,C17407,UNI-ROYAL(厚声),0805W8F1003T5E (SMT业务专用),R0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20200102/C423413_58AC64FF5730584578C10BF0002471B1.pdf
+R702,1,470Ω,C17710,UNI-ROYAL(厚声),0805W8F4700T5E,R0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/0805W8F4700T5E/18398.html
+R703,1,1kΩ,C110774,YAGEO(国巨),RT0805BRD071KL,R0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20171026/C133380_15089840010201058857.pdf
+R704,1,1kΩ,C110774,YAGEO(国巨),RT0805BRD071KL,R0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20171026/C133380_15089840010201058857.pdf
+R705,1,1kΩ,C110774,YAGEO(国巨),RT0805BRD071KL,R0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20171026/C133380_15089840010201058857.pdf
+R706,1,1kΩ,C110774,YAGEO(国巨),RT0805BRD071KL,R0805,Extended Part,FIT,SMT,https://atta.szlcsc.com/upload/public/pdf/source/20171026/C133380_15089840010201058857.pdf
+R707,1,22Ω,C17561,UNI-ROYAL(厚声),0805W8F220JT5E,R0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/0805W8F220JT5E/18249.html
+R708,1,22Ω,C17561,UNI-ROYAL(厚声),0805W8F220JT5E,R0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/0805W8F220JT5E/18249.html
+R709,1,47Ω,C17714,UNI-ROYAL(厚声),0805W8F470JT5E,R0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/0805W8F470JT5E/18402.html
+R710,1,47Ω,C17714,UNI-ROYAL(厚声),0805W8F470JT5E,R0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/0805W8F470JT5E/18402.html
+R711,1,47Ω,C17714,UNI-ROYAL(厚声),0805W8F470JT5E,R0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/0805W8F470JT5E/18402.html
+U701,1,OPA810IDBVR,C2833513,TI(德州仪器),OPA810IDBVR,SOT-23-5_L2.9-W1.6-P0.95-LS2.8-TL,Extended Part,FIT,SMT,https://www.ti.com/cn/lit/ds/symlink/opa810.pdf
+U702,1,OPA2810IDR,C1849413,TI(德州仪器),OPA2810IDR,SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL,Extended Part,FIT,SMT,https://www.ti.com/cn/lit/ds/symlink/opa2810.pdf
+C701,1,10uF,C15850,SAMSUNG(三星),CL21A106KAYNNNE,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html
+C702,1,100nF,C49678,YAGEO(国巨),CC0805KRX7R9BB104,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805KRX7R9BB104/50686.html
+C703,1,10uF,C15850,SAMSUNG(三星),CL21A106KAYNNNE,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html
+C704,1,100nF,C49678,YAGEO(国巨),CC0805KRX7R9BB104,C0805,Basic Part,FIT,SMT,https://item.szlcsc.com/datasheet/CC0805KRX7R9BB104/50686.html
+J701,1,2510-3A,C2847670,CAX(创都),2510-3A,CONN-TH_3P-P2.54_CAX_2510-3A,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/2510-3A/3045061.html
+J702,1,B-2100S02P-A110,C124375,Ckmtw(灿科盟),B-2100S02P-A110,HDR-TH_2P-P2.54-V-M-1,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html
+J703,1,B-2100S04P-A110,C124378,Ckmtw(灿科盟),B-2100S04P-A110,HDR-TH_4P-P2.54-V-M,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/B-2100S04P-A110/125653.html
+JP703,1,B-2100S06P-B110,C124384,Ckmtw(灿科盟),B-2100S06P-B110,HDR-TH_6P-P2.54-V-M-R2-C3-S2.54-1,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/B-2100S06P-B110/125659.html
+JP704,1,B-2100S06P-B110,C124384,Ckmtw(灿科盟),B-2100S06P-B110,HDR-TH_6P-P2.54-V-M-R2-C3-S2.54-1,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/B-2100S06P-B110/125659.html
+RV702,1,100kΩ,C48084,BOURNS,3296W-1-104LF,RES-ADJ-TH_3296W,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/3296W-1-104LF/49091.html
+RV701,1,100kΩ,C48084,BOURNS,3296W-1-104LF,RES-ADJ-TH_3296W,Extended Part,FIT,Through-hole,https://item.szlcsc.com/datasheet/3296W-1-104LF/49091.html

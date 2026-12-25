@@ -1,0 +1,2005 @@
+{
+  "passed": false,
+  "summary": {
+    "danglingEnds": 0,
+    "acuteAngles": 0,
+    "nonOrthogonal": 0,
+    "trackOverPad": 0,
+    "clearance": 0,
+    "silkscreenFlipped": 0,
+    "overlappingVias": 0,
+    "singleLayerVias": 0,
+    "widthMismatches": 76,
+    "duplicateSegments": 0,
+    "parallelCoupling": 24,
+    "antennaKeepout": 0,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 4,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 0,
+    "silkOverPad": 0,
+    "silkOffBoard": 0,
+    "decapTooFar": 0,
+    "viaInPad": 0,
+    "copperNearEdge": 0,
+    "fiducialMissing": 1,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 1,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 0,
+    "warnings": 29,
+    "total": 106
+  },
+  "trackCount": 1770,
+  "viaCount": 239,
+  "padCount": 888,
+  "findings": [
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "C108",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C108: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "C110",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C110: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "C118",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C118: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "C119",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C119: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "C208",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C208: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "C210",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C210: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "C218",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C218: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "C219",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C219: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "C308",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C308: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "C310",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C310: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "C318",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C318: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "C319",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C319: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "C408",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C408: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "C410",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C410: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "C418",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C418: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "C419",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C419: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_GND",
+      "designator": "C609",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C609: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_GND",
+      "designator": "C610",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C610: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "C710",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C710: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "C711",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C711: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "C712",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C712: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "C714",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C714: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "C715",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C715: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "C716",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part C716: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_VP",
+      "designator": "D103",
+      "widths": [
+        16,
+        10
+      ],
+      "message": "2-pin part D103: entering track widths differ (16.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_PROTECTED",
+      "designator": "D104",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D104: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_VP",
+      "designator": "D203",
+      "widths": [
+        16,
+        10
+      ],
+      "message": "2-pin part D203: entering track widths differ (16.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_PROTECTED",
+      "designator": "D204",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D204: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_VP",
+      "designator": "D303",
+      "widths": [
+        16,
+        10
+      ],
+      "message": "2-pin part D303: entering track widths differ (16.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_PROTECTED",
+      "designator": "D304",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D304: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_VP",
+      "designator": "D403",
+      "widths": [
+        16,
+        10
+      ],
+      "message": "2-pin part D403: entering track widths differ (16.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_PROTECTED",
+      "designator": "D404",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D404: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T5_VP",
+      "designator": "D503",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D503: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T5_INP",
+      "designator": "D504",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D504: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_VP",
+      "designator": "D603",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D603: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_A1IN",
+      "designator": "D604",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D604: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_VP",
+      "designator": "D605",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D605: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_A2IN",
+      "designator": "D606",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D606: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_VP",
+      "designator": "D607",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D607: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_B1IN",
+      "designator": "D608",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D608: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_VP",
+      "designator": "D609",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D609: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_B2IN",
+      "designator": "D610",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D610: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_VP",
+      "designator": "D703",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D703: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_INP",
+      "designator": "D704",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D704: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_VP",
+      "designator": "D803",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part D803: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_INP",
+      "designator": "D804",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part D804: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "J702",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part J702: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "R101",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R101: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "R113",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R113: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T1_GND",
+      "designator": "R117",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R117: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "R201",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R201: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "R213",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R213: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T2_GND",
+      "designator": "R217",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R217: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "R301",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R301: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "R313",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R313: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T3_GND",
+      "designator": "R317",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R317: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "R401",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R401: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "R413",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R413: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T4_GND",
+      "designator": "R417",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R417: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T5_GND",
+      "designator": "R501",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R501: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_P",
+      "designator": "R601",
+      "widths": [
+        24,
+        10
+      ],
+      "message": "2-pin part R601: entering track widths differ (24.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_P",
+      "designator": "R602",
+      "widths": [
+        24,
+        10
+      ],
+      "message": "2-pin part R602: entering track widths differ (24.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_N",
+      "designator": "R604",
+      "widths": [
+        24,
+        10
+      ],
+      "message": "2-pin part R604: entering track widths differ (24.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_N",
+      "designator": "R605",
+      "widths": [
+        24,
+        10
+      ],
+      "message": "2-pin part R605: entering track widths differ (24.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_GND",
+      "designator": "R611",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R611: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_GND",
+      "designator": "R613",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R613: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_GND",
+      "designator": "R615",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R615: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T6_GND",
+      "designator": "R617",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R617: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T7_GND",
+      "designator": "R701",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R701: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_GND",
+      "designator": "R801",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R801: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_REF_BRANCH",
+      "designator": "R809",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part R809: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_CMP_P",
+      "designator": "R810",
+      "widths": [
+        10,
+        20
+      ],
+      "message": "2-pin part R810: entering track widths differ (10.0 vs 20.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_GND",
+      "designator": "R811",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R811: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_GND",
+      "designator": "R815",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R815: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_GND",
+      "designator": "R817",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R817: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "T8_GND",
+      "designator": "R818",
+      "widths": [
+        20,
+        10
+      ],
+      "message": "2-pin part R818: entering track widths differ (20.0 vs 10.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T1_DRV",
+        "T1_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "90d19b8602158a24",
+        "98d57fe909636f1b"
+      ],
+      "message": "parallel traces 31.3 mil apart over 25 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T1_DRV",
+        "T1_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "d9beca553e458c7b",
+        "2c481d7f25d752e6"
+      ],
+      "message": "parallel traces 43.6 mil apart over 27 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T1_LOCAL_3V3",
+        "T1_REFA"
+      ],
+      "layer": 1,
+      "primitives": [
+        "26f848d24eab1cfd",
+        "0a46110b07f9b8a4"
+      ],
+      "message": "parallel traces 60.0 mil apart over 59 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T1_LOCAL_3V3",
+        "T1_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "05f50ce4f3ad7b9d",
+        "093262435025ea83"
+      ],
+      "message": "parallel traces 55.6 mil apart over 22 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T1_LOCAL_3V3",
+        "T1_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "05f50ce4f3ad7b9d",
+        "cb99211803225f8b"
+      ],
+      "message": "parallel traces 55.0 mil apart over 42 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T1_LOCAL_3V3",
+        "T1_REFP"
+      ],
+      "layer": 1,
+      "primitives": [
+        "4fd8bcceafde44b3",
+        "2b6b64049e26d0e4"
+      ],
+      "message": "parallel traces 52.6 mil apart over 53 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T2_DRV",
+        "T2_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "0e407cf67724dfea",
+        "6f4828c64e0fab66"
+      ],
+      "message": "parallel traces 43.6 mil apart over 27 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T2_DRV",
+        "T2_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "6413e3f067e4090b",
+        "b7bfbd72fba051af"
+      ],
+      "message": "parallel traces 31.3 mil apart over 25 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T2_LOCAL_3V3",
+        "T2_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "f2bbebb16af0cf4b",
+        "aa5268d15b9920fb"
+      ],
+      "message": "parallel traces 55.6 mil apart over 22 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T2_LOCAL_3V3",
+        "T2_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "04413062a66f73ac",
+        "aa5268d15b9920fb"
+      ],
+      "message": "parallel traces 55.0 mil apart over 42 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T2_LOCAL_3V3",
+        "T2_REFA"
+      ],
+      "layer": 1,
+      "primitives": [
+        "56b1bddcad6501f0",
+        "0bd9e11177d22215"
+      ],
+      "message": "parallel traces 60.0 mil apart over 59 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T2_LOCAL_3V3",
+        "T2_REFP"
+      ],
+      "layer": 1,
+      "primitives": [
+        "55be705f309a659b",
+        "48087ffee986e865"
+      ],
+      "message": "parallel traces 52.6 mil apart over 53 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T3_DRV",
+        "T3_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "d04e3efa1f40f1f3",
+        "000019ccf6637ff5"
+      ],
+      "message": "parallel traces 43.6 mil apart over 27 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T3_DRV",
+        "T3_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "437f28ee564bf3d6",
+        "c83fabfd1eb82f27"
+      ],
+      "message": "parallel traces 31.3 mil apart over 25 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T3_LOCAL_3V3",
+        "T3_REFA"
+      ],
+      "layer": 1,
+      "primitives": [
+        "32b49b2bbd29f861",
+        "9759fe927c4b8dc9"
+      ],
+      "message": "parallel traces 60.0 mil apart over 59 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T3_LOCAL_3V3",
+        "T3_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "74128c20555d50f7",
+        "90b65d70dfa219f2"
+      ],
+      "message": "parallel traces 55.6 mil apart over 22 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T3_LOCAL_3V3",
+        "T3_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "74128c20555d50f7",
+        "6e6d2ba68426e9bb"
+      ],
+      "message": "parallel traces 55.0 mil apart over 42 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T3_LOCAL_3V3",
+        "T3_REFP"
+      ],
+      "layer": 1,
+      "primitives": [
+        "6beaa19a3fbf297e",
+        "55af9f4664ec444f"
+      ],
+      "message": "parallel traces 52.6 mil apart over 53 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T4_DRV",
+        "T4_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "98c60994bb415147",
+        "ab2e952c2bab2f67"
+      ],
+      "message": "parallel traces 43.6 mil apart over 27 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T4_DRV",
+        "T4_LOCAL_3V3"
+      ],
+      "layer": 1,
+      "primitives": [
+        "7a42f00d9d10aa72",
+        "ca13212a915bd853"
+      ],
+      "message": "parallel traces 31.3 mil apart over 25 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T4_LOCAL_3V3",
+        "T4_REFA"
+      ],
+      "layer": 1,
+      "primitives": [
+        "a19d976e7b4137c3",
+        "21c9defda5428718"
+      ],
+      "message": "parallel traces 60.0 mil apart over 59 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T4_LOCAL_3V3",
+        "T4_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "8ae5e95cd9680150",
+        "813e9d0a48a25f35"
+      ],
+      "message": "parallel traces 55.6 mil apart over 22 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T4_LOCAL_3V3",
+        "T4_VREF"
+      ],
+      "layer": 1,
+      "primitives": [
+        "8ae5e95cd9680150",
+        "9c4c37e504fc5e47"
+      ],
+      "message": "parallel traces 55.0 mil apart over 42 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T4_LOCAL_3V3",
+        "T4_REFP"
+      ],
+      "layer": 1,
+      "primitives": [
+        "620f3d9fdc4f3e62",
+        "c6a4fe9cceabf8a5"
+      ],
+      "message": "parallel traces 52.6 mil apart over 53 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "fiducial-missing",
+      "level": "INFO",
+      "message": "board has 761 top-layer pads (SMT-scale) but only 0 fiducial(s) (FID*/MARK*) — SMT wants ≥3 non-collinear 1mm marks (JLC panel rails add their own; local marks needed for fine-pitch) [规范 §9 Mark点设计 — pcb-design-rules.md]"
+    },
+    {
+      "type": "connector-plug-clearance",
+      "level": "WARN",
+      "designator": "J702",
+      "primitives": [
+        "a9c569a707112e99",
+        "abeec74cb4b6c775"
+      ],
+      "message": "J702 ↔ J802 center distance 5.45mm (215mil) \u003c 7.33mm required by their plug envelopes (J702 7.33mm[fallback], J802 7.33mm[fallback]) — the receptacle footprints may clear, but the plugs/overmolds will collide [plug-width=fallback — no envelope table entry, estimated from the rendered bbox] [规范 §3.5 插头护套包络 ≠ 母座本体宽 — pcb-design-rules.md]",
+      "at": {
+        "x": 2953.13,
+        "y": 1305
+      }
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "T1_MCU_VDDA",
+      "message": "power net T1_MCU_VDDA (3 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net T1_MCU_VDDA` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "T2_MCU_VDDA",
+      "message": "power net T2_MCU_VDDA (3 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net T2_MCU_VDDA` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "T3_MCU_VDDA",
+      "message": "power net T3_MCU_VDDA (3 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net T3_MCU_VDDA` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "T4_MCU_VDDA",
+      "message": "power net T4_MCU_VDDA (3 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net T4_MCU_VDDA` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    }
+  ],
+  "limitations": [
+    "91 pad(s) have captured source shapes unsupported by exact pad-contact inspection"
+  ],
+  "incomplete": true,
+  "coverage": {
+    "complete": false,
+    "componentsInventoryKnown": true,
+    "padsInventoryKnown": true,
+    "componentCount": 340,
+    "totalPads": 888,
+    "knownGeometryPads": 797,
+    "unsupportedGeometryPads": 91,
+    "unknownGeometryPads": 0,
+    "legacyGeometryPads": 0,
+    "unverifiedPads": [
+      {
+        "componentPrimitiveId": "5d3ae6e9fd675b15",
+        "designator": "J101",
+        "primitiveId": "5d3ae6e9fd675b15e14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J101.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5d3ae6e9fd675b15",
+        "designator": "J101",
+        "primitiveId": "5d3ae6e9fd675b15e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J101.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "2cc1b28fe65ebbca",
+        "designator": "J102",
+        "primitiveId": "2cc1b28fe65ebbcae6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J102.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5da3859db76f3d91",
+        "designator": "J103",
+        "primitiveId": "5da3859db76f3d91e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J103.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5da3859db76f3d91",
+        "designator": "J103",
+        "primitiveId": "5da3859db76f3d91e16",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J103.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5da3859db76f3d91",
+        "designator": "J103",
+        "primitiveId": "5da3859db76f3d91e17",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J103.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5da3859db76f3d91",
+        "designator": "J103",
+        "primitiveId": "5da3859db76f3d91e18",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad J103.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5da3859db76f3d91",
+        "designator": "J103",
+        "primitiveId": "5da3859db76f3d91e19",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad J103.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "3474f13fa631678b",
+        "designator": "J201",
+        "primitiveId": "3474f13fa631678be14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J201.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "3474f13fa631678b",
+        "designator": "J201",
+        "primitiveId": "3474f13fa631678be15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J201.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "64060304db5af35e",
+        "designator": "J202",
+        "primitiveId": "64060304db5af35ee6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J202.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d01ed23d3b8e2139",
+        "designator": "J203",
+        "primitiveId": "d01ed23d3b8e2139e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J203.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d01ed23d3b8e2139",
+        "designator": "J203",
+        "primitiveId": "d01ed23d3b8e2139e16",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J203.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d01ed23d3b8e2139",
+        "designator": "J203",
+        "primitiveId": "d01ed23d3b8e2139e17",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J203.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d01ed23d3b8e2139",
+        "designator": "J203",
+        "primitiveId": "d01ed23d3b8e2139e18",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad J203.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d01ed23d3b8e2139",
+        "designator": "J203",
+        "primitiveId": "d01ed23d3b8e2139e19",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad J203.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "35446825b1398f1e",
+        "designator": "J301",
+        "primitiveId": "35446825b1398f1ee14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J301.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "35446825b1398f1e",
+        "designator": "J301",
+        "primitiveId": "35446825b1398f1ee15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J301.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "def8b4da3edb11be",
+        "designator": "J302",
+        "primitiveId": "def8b4da3edb11bee6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J302.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "783c79234c77bf54",
+        "designator": "J303",
+        "primitiveId": "783c79234c77bf54e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J303.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "783c79234c77bf54",
+        "designator": "J303",
+        "primitiveId": "783c79234c77bf54e16",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J303.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "783c79234c77bf54",
+        "designator": "J303",
+        "primitiveId": "783c79234c77bf54e17",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J303.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "783c79234c77bf54",
+        "designator": "J303",
+        "primitiveId": "783c79234c77bf54e18",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad J303.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "783c79234c77bf54",
+        "designator": "J303",
+        "primitiveId": "783c79234c77bf54e19",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad J303.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "567ab6a0a20a3ec1",
+        "designator": "J401",
+        "primitiveId": "567ab6a0a20a3ec1e14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J401.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "567ab6a0a20a3ec1",
+        "designator": "J401",
+        "primitiveId": "567ab6a0a20a3ec1e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J401.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ca09ec1084c41dbb",
+        "designator": "J402",
+        "primitiveId": "ca09ec1084c41dbbe6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J402.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "bfe4e227e6c50ac3",
+        "designator": "J403",
+        "primitiveId": "bfe4e227e6c50ac3e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J403.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "bfe4e227e6c50ac3",
+        "designator": "J403",
+        "primitiveId": "bfe4e227e6c50ac3e16",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J403.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "bfe4e227e6c50ac3",
+        "designator": "J403",
+        "primitiveId": "bfe4e227e6c50ac3e17",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J403.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "bfe4e227e6c50ac3",
+        "designator": "J403",
+        "primitiveId": "bfe4e227e6c50ac3e18",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad J403.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "bfe4e227e6c50ac3",
+        "designator": "J403",
+        "primitiveId": "bfe4e227e6c50ac3e19",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad J403.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "89fda1dbb4d71d5f",
+        "designator": "J501",
+        "primitiveId": "89fda1dbb4d71d5fe14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J501.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "89fda1dbb4d71d5f",
+        "designator": "J501",
+        "primitiveId": "89fda1dbb4d71d5fe15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J501.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "c1d638a7711ee478",
+        "designator": "J502",
+        "primitiveId": "c1d638a7711ee478e6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J502.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "700f42d2e6e6861f",
+        "designator": "J503",
+        "primitiveId": "700f42d2e6e6861fe6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J503.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "acdd789a4a79c063",
+        "designator": "JP501",
+        "primitiveId": "acdd789a4a79c063e10",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad JP501.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "acdd789a4a79c063",
+        "designator": "JP501",
+        "primitiveId": "acdd789a4a79c063e11",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP501.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "c51924cb49d8fd8b",
+        "designator": "JP502",
+        "primitiveId": "c51924cb49d8fd8be16",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad JP502.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "c51924cb49d8fd8b",
+        "designator": "JP502",
+        "primitiveId": "c51924cb49d8fd8be17",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad JP502.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "c51924cb49d8fd8b",
+        "designator": "JP502",
+        "primitiveId": "c51924cb49d8fd8be18",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad JP502.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "c51924cb49d8fd8b",
+        "designator": "JP502",
+        "primitiveId": "c51924cb49d8fd8be19",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad JP502.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "c51924cb49d8fd8b",
+        "designator": "JP502",
+        "primitiveId": "c51924cb49d8fd8be20",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP502.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b826e61a8084af0c",
+        "designator": "JP503",
+        "primitiveId": "b826e61a8084af0ce16",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad JP503.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b826e61a8084af0c",
+        "designator": "JP503",
+        "primitiveId": "b826e61a8084af0ce17",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad JP503.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b826e61a8084af0c",
+        "designator": "JP503",
+        "primitiveId": "b826e61a8084af0ce18",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad JP503.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b826e61a8084af0c",
+        "designator": "JP503",
+        "primitiveId": "b826e61a8084af0ce19",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad JP503.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b826e61a8084af0c",
+        "designator": "JP503",
+        "primitiveId": "b826e61a8084af0ce20",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP503.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "7522bb2be9c4d771",
+        "designator": "J601",
+        "primitiveId": "7522bb2be9c4d771e14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J601.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "7522bb2be9c4d771",
+        "designator": "J601",
+        "primitiveId": "7522bb2be9c4d771e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J601.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "89a278ea161eab2f",
+        "designator": "J602",
+        "primitiveId": "89a278ea161eab2fe6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J602.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "82e60ffd95e7c3ac",
+        "designator": "J603",
+        "primitiveId": "82e60ffd95e7c3ace6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J603.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b0696f4932b26beb",
+        "designator": "J604",
+        "primitiveId": "b0696f4932b26bebe6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J604.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "db28c44e0ec0b5f3",
+        "designator": "J605",
+        "primitiveId": "db28c44e0ec0b5f3e6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J605.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "f1f4230b84e51e6e",
+        "designator": "J606",
+        "primitiveId": "f1f4230b84e51e6ee6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J606.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "8047a705b0c8c261",
+        "designator": "J701",
+        "primitiveId": "8047a705b0c8c261e14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J701.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "8047a705b0c8c261",
+        "designator": "J701",
+        "primitiveId": "8047a705b0c8c261e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J701.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a9c569a707112e99",
+        "designator": "J702",
+        "primitiveId": "a9c569a707112e99e6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J702.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d67c6ea8caa54035",
+        "designator": "J703",
+        "primitiveId": "d67c6ea8caa54035e14",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J703.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d67c6ea8caa54035",
+        "designator": "J703",
+        "primitiveId": "d67c6ea8caa54035e15",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J703.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d67c6ea8caa54035",
+        "designator": "J703",
+        "primitiveId": "d67c6ea8caa54035e16",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J703.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b9a16e393cc1ee46",
+        "designator": "JP703",
+        "primitiveId": "b9a16e393cc1ee46e16",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad JP703.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b9a16e393cc1ee46",
+        "designator": "JP703",
+        "primitiveId": "b9a16e393cc1ee46e17",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad JP703.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b9a16e393cc1ee46",
+        "designator": "JP703",
+        "primitiveId": "b9a16e393cc1ee46e18",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad JP703.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b9a16e393cc1ee46",
+        "designator": "JP703",
+        "primitiveId": "b9a16e393cc1ee46e19",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad JP703.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b9a16e393cc1ee46",
+        "designator": "JP703",
+        "primitiveId": "b9a16e393cc1ee46e20",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP703.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a2aa9ede7efa06a5",
+        "designator": "JP704",
+        "primitiveId": "a2aa9ede7efa06a5e16",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad JP704.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a2aa9ede7efa06a5",
+        "designator": "JP704",
+        "primitiveId": "a2aa9ede7efa06a5e17",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad JP704.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a2aa9ede7efa06a5",
+        "designator": "JP704",
+        "primitiveId": "a2aa9ede7efa06a5e18",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad JP704.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a2aa9ede7efa06a5",
+        "designator": "JP704",
+        "primitiveId": "a2aa9ede7efa06a5e19",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad JP704.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a2aa9ede7efa06a5",
+        "designator": "JP704",
+        "primitiveId": "a2aa9ede7efa06a5e20",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP704.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d3e18a2eb6fa4df6",
+        "designator": "RV701",
+        "primitiveId": "d3e18a2eb6fa4df6e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad RV701.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d3e18a2eb6fa4df6",
+        "designator": "RV701",
+        "primitiveId": "d3e18a2eb6fa4df6e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad RV701.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "d3e18a2eb6fa4df6",
+        "designator": "RV701",
+        "primitiveId": "d3e18a2eb6fa4df6e17",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad RV701.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "26783e60d78a3fb0",
+        "designator": "RV702",
+        "primitiveId": "26783e60d78a3fb0e15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad RV702.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "26783e60d78a3fb0",
+        "designator": "RV702",
+        "primitiveId": "26783e60d78a3fb0e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad RV702.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "26783e60d78a3fb0",
+        "designator": "RV702",
+        "primitiveId": "26783e60d78a3fb0e17",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad RV702.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4927e6489a7061cd",
+        "designator": "J801",
+        "primitiveId": "4927e6489a7061cde14",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J801.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4927e6489a7061cd",
+        "designator": "J801",
+        "primitiveId": "4927e6489a7061cde15",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J801.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "abeec74cb4b6c775",
+        "designator": "J802",
+        "primitiveId": "abeec74cb4b6c775e6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J802.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "8bfa24e4db0387a9",
+        "designator": "J803",
+        "primitiveId": "8bfa24e4db0387a9e6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J803.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "8aafacead221501e",
+        "designator": "J804",
+        "primitiveId": "8aafacead221501ee6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J804.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4061db888d7d8545",
+        "designator": "J805",
+        "primitiveId": "4061db888d7d8545e14",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J805.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4061db888d7d8545",
+        "designator": "J805",
+        "primitiveId": "4061db888d7d8545e15",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J805.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4061db888d7d8545",
+        "designator": "J805",
+        "primitiveId": "4061db888d7d8545e16",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J805.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "67cf442087eb2be8",
+        "designator": "JP801",
+        "primitiveId": "67cf442087eb2be8e6",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP801.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5289764c696c0e87",
+        "designator": "JP802",
+        "primitiveId": "5289764c696c0e87e16",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad JP802.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5289764c696c0e87",
+        "designator": "JP802",
+        "primitiveId": "5289764c696c0e87e17",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad JP802.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5289764c696c0e87",
+        "designator": "JP802",
+        "primitiveId": "5289764c696c0e87e18",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad JP802.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5289764c696c0e87",
+        "designator": "JP802",
+        "primitiveId": "5289764c696c0e87e19",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad JP802.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5289764c696c0e87",
+        "designator": "JP802",
+        "primitiveId": "5289764c696c0e87e20",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad JP802.2 exact clearance for ELLIPSE is unsupported"
+      }
+    ],
+    "limitations": [
+      "91 pad(s) have captured source shapes unsupported by exact pad-contact inspection"
+    ]
+  }
+}

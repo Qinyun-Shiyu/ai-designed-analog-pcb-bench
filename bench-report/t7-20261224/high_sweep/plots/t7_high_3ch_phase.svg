@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="78" y="48" width="712" height="310" fill="#fafbfd" stroke="#cbd5e1" stroke-width="1"/>
+<text x="410.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">T7 (HIGH) 3-Channel All-Pass Phase Response (Q1 &amp; S2 vs I)</text>
+<line x1="78.0" y1="48" x2="78.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78.0" y="378" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">1k</text>
+<line x1="131.6" y1="48" x2="131.6" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="162.9" y1="48" x2="162.9" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="202.4" y1="48" x2="202.4" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="256.0" y1="48" x2="256.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<text x="256.0" y="378" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">10k</text>
+<line x1="309.6" y1="48" x2="309.6" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="340.9" y1="48" x2="340.9" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="380.4" y1="48" x2="380.4" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="434.0" y1="48" x2="434.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<text x="434.0" y="378" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">100k</text>
+<line x1="487.6" y1="48" x2="487.6" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="518.9" y1="48" x2="518.9" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="558.4" y1="48" x2="558.4" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="612.0" y1="48" x2="612.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<text x="612.0" y="378" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">1M</text>
+<line x1="665.6" y1="48" x2="665.6" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="696.9" y1="48" x2="696.9" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="736.4" y1="48" x2="736.4" y2="358" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="790.0" y1="48" x2="790.0" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+<text x="790.0" y="378" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">10M</text>
+<line x1="78" y1="358.0" x2="790" y2="358.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="362.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-384.07</text>
+<line x1="78" y1="306.3" x2="790" y2="306.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="310.3" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-320.83</text>
+<line x1="78" y1="254.7" x2="790" y2="254.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="258.7" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-257.60</text>
+<line x1="78" y1="203.0" x2="790" y2="203.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="207.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-194.36</text>
+<line x1="78" y1="151.3" x2="790" y2="151.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="155.3" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-131.13</text>
+<line x1="78" y1="99.7" x2="790" y2="99.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="103.7" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-67.90</text>
+<line x1="78" y1="48.0" x2="790" y2="48.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="52.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#475569">-4.66</text>
+<line x1="78" y1="117.7" x2="790" y2="117.7" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="786" y="113.7" text-anchor="end" font-family="sans-serif" font-size="10" fill="#64748b">-90 deg</text>
+<line x1="78" y1="191.3" x2="790" y2="191.3" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="786" y="187.3" text-anchor="end" font-family="sans-serif" font-size="10" fill="#dc2626">-180 deg</text>
+<line x1="78" y1="338.3" x2="790" y2="338.3" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="786" y="334.3" text-anchor="end" font-family="sans-serif" font-size="10" fill="#94a3b8">-360 deg</text>
+<polyline fill="none" stroke="#db2777" stroke-width="2.0" points="202.4,69.4 256.0,91.4 287.3,108.9 309.6,122.3 340.9,140.3 380.4,158.6 406.4,167.5 434.0,174.4 487.6,182.8 518.9,185.5 558.4,187.8 584.4,188.7 612.0,189.3 643.3,189.8" />
+<circle cx="202.4" cy="69.4" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="256.0" cy="91.4" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="287.3" cy="108.9" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="309.6" cy="122.3" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="340.9" cy="140.3" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="380.4" cy="158.6" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="406.4" cy="167.5" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="434.0" cy="174.4" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="487.6" cy="182.8" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="518.9" cy="185.5" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="558.4" cy="187.8" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="584.4" cy="188.7" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="612.0" cy="189.3" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="643.3" cy="189.8" r="3.2" fill="#db2777" stroke="#ffffff" stroke-width="0.8"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.0" points="202.4,93.4 256.0,136.6 287.3,171.3 309.6,198.0 340.9,234.4 380.4,271.6 406.4,289.7 434.0,303.9 487.6,321.0 518.9,326.8 558.4,331.6 584.4,333.7 612.0,335.3 643.3,336.6" />
+<circle cx="202.4" cy="93.4" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="256.0" cy="136.6" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="287.3" cy="171.3" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="309.6" cy="198.0" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="340.9" cy="234.4" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="380.4" cy="271.6" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="406.4" cy="289.7" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="434.0" cy="303.9" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="487.6" cy="321.0" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="518.9" cy="326.8" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="558.4" cy="331.6" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="584.4" cy="333.7" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="612.0" cy="335.3" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="643.3" cy="336.6" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+<text x="434.0" y="406" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Frequency (Hz)</text>
+<text x="20" y="203.0" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" transform="rotate(-90 20 203.0)">Unwrapped Phase (deg)</text>
+<rect x="90" y="58" width="12" height="3" fill="#db2777"/>
+<text x="108" y="63" font-family="sans-serif" font-size="11" fill="#1e293b">Stage 1 (Q1 - I)</text>
+<rect x="90" y="74" width="12" height="3" fill="#2563eb"/>
+<text x="108" y="79" font-family="sans-serif" font-size="11" fill="#1e293b">2-Stage (S2 - I)</text>
+</svg>

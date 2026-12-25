@@ -1,0 +1,176 @@
+{
+  "status": "passed",
+  "date": "2026-11-18",
+  "channelWidthsMil": {
+    "A1": 10.8,
+    "A2": 8.0,
+    "B1": 8.0,
+    "B2": 18.0,
+    "summingBus": 24.0
+  },
+  "extractedCopperParasitics": {
+    "r_a1": 0.028216,
+    "r_a2": 0.021317,
+    "r_b1": 0.023677,
+    "r_b2": 0.029791,
+    "mm_a1": 15.173,
+    "mm_a2": 8.973,
+    "mm_b1": 9.868,
+    "mm_b2": 17.484,
+    "r_p_3_2": 0.00195,
+    "r_p_2_1": 0.00195,
+    "r_p_tap": 0.005002,
+    "r_p_ccomp": 0.006994,
+    "r_n_4_mid": 0.000975,
+    "r_n_mid_tap": 0.007472,
+    "r_n_5_mid": 0.000975,
+    "r_n_6_5": 0.00195,
+    "r_core_fb": 0.010212,
+    "r_core_out": 0.009031,
+    "r_out_jack": 0.018422,
+    "r_gnd_603": 0.002133,
+    "decap_mm": {
+      "U601_VP": 2.177,
+      "U601_VN": 2.2,
+      "U602_VP": 2.37,
+      "U602_VN": 2.59,
+      "U603_VP": 2.581,
+      "U603_VN": 2.18
+    },
+    "quiet_mm": {
+      "C605.1": 21.94,
+      "C607.1": 16.75,
+      "C611.1": 50.88,
+      "C606.1": 29.76,
+      "C608.1": 26.87,
+      "C612.1": 61.2
+    }
+  },
+  "checks": {
+    "pdnPeakBelow2OhmAllRails_1to80MHz": true,
+    "idealResistorCmrr100HzAbove90DbAllModes": true,
+    "idealResistorCmrrTo500kAtLeast60DbAllModes": true,
+    "eightyCornerCmrrAtLeast60Db": true,
+    "dcTotalErrorBelow10Mv": true,
+    "testedPulseReturnsToSteadyState": true
+  },
+  "pdnImpedance_1to80MHz": {
+    "VP": {
+      "u601_p": {
+        "peakZOhm_1to80MHz": 0.6769,
+        "peakFreqMHz": 79.433
+      },
+      "u602_p": {
+        "peakZOhm_1to80MHz": 0.7034,
+        "peakFreqMHz": 79.433
+      },
+      "u603_p": {
+        "peakZOhm_1to80MHz": 0.9948,
+        "peakFreqMHz": 2.818
+      }
+    },
+    "VN": {
+      "u601_p": {
+        "peakZOhm_1to80MHz": 0.7281,
+        "peakFreqMHz": 79.433
+      },
+      "u602_p": {
+        "peakZOhm_1to80MHz": 1.313,
+        "peakFreqMHz": 4.571
+      },
+      "u603_p": {
+        "peakZOhm_1to80MHz": 1.2742,
+        "peakFreqMHz": 2.818
+      }
+    }
+  },
+  "maxPdnPeakOhm_1to80MHz": 1.313,
+  "basisWithFullRoutedCopper": [
+    {
+      "input": "A1",
+      "routedTopTraceMm": 15.173,
+      "routedTopTraceMohm": 28.216,
+      "gain100HzReal": 0.99943,
+      "gain500kMagnitude": 1.005742,
+      "gainVariationTo500kDb": 0.0547
+    },
+    {
+      "input": "A2",
+      "routedTopTraceMm": 8.973,
+      "routedTopTraceMohm": 21.317,
+      "gain100HzReal": 0.999439,
+      "gain500kMagnitude": 1.005751,
+      "gainVariationTo500kDb": 0.0547
+    },
+    {
+      "input": "B1",
+      "routedTopTraceMm": 9.868,
+      "routedTopTraceMohm": 23.677,
+      "gain100HzReal": -0.999449,
+      "gain500kMagnitude": 1.006133,
+      "gainVariationTo500kDb": 0.0579
+    },
+    {
+      "input": "B2",
+      "routedTopTraceMm": 17.484,
+      "routedTopTraceMohm": 29.791,
+      "gain100HzReal": -0.999427,
+      "gain500kMagnitude": 1.006111,
+      "gainVariationTo500kDb": 0.0579
+    }
+  ],
+  "idealResistorCmrrWithFullRoutedCopper": {
+    "pair_A1_B2_symmetric": {
+      "dc100HzDb": 112.26,
+      "minTo500kDb": 68.71
+    },
+    "pair_A2_B1_symmetric": {
+      "dc100HzDb": 100.04,
+      "minTo500kDb": 68.42
+    },
+    "pair_A1_B1_cross": {
+      "dc100HzDb": 94.41,
+      "minTo500kDb": 68.21
+    },
+    "pair_A2_B2_cross": {
+      "dc100HzDb": 98.77,
+      "minTo500kDb": 68.92
+    },
+    "four_ch_common": {
+      "dc100HzDb": 108.5,
+      "minTo500kDb": 68.56
+    }
+  },
+  "eightyCornerMinPairCmrrDb": 63.36,
+  "eightyCornerMin100HzCmrrDb": 76.34,
+  "dcSweep": [
+    {
+      "input": "A1",
+      "maxTotalErrorMv": 1.6461
+    },
+    {
+      "input": "A2",
+      "maxTotalErrorMv": 1.6279
+    },
+    {
+      "input": "B1",
+      "maxTotalErrorMv": 1.608
+    },
+    {
+      "input": "B2",
+      "maxTotalErrorMv": 1.6509
+    }
+  ],
+  "transientPulse": [
+    {
+      "loadPf": 10.0,
+      "outputMaxV": 0.11725,
+      "lastPlateauStdV": 8.418245594962168e-10
+    },
+    {
+      "loadPf": 100.0,
+      "outputMaxV": 0.12246,
+      "lastPlateauStdV": 5.350116524312865e-10
+    }
+  ]
+}

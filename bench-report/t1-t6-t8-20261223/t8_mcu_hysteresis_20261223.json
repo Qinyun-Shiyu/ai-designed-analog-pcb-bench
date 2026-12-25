@@ -1,0 +1,19 @@
+{
+  "mode": "T8_MCU_PA4_unipolar_hysteresis",
+  "com_port": "COM11",
+  "vref": "# VREFINT cal=1505 raw_mean=1482.28 -> VDDA_est=3.3506 V (applied)",
+  "scans": [
+    {
+      "run": 1,
+      "raw_reply": "# T8_HYST pol=INV(1->0) Vth_up=1.6536V(code=2021) Vth_dn=1.6192V(code=1979) center=1.6364V hyst_half=17.18mV (VREF=3.3506V)\r\n#   Ref (PLAN.md 8 unipolar typ): Vth_up~1.6835V Vth_dn~1.6185V half~32.5mV (INV)"
+    },
+    {
+      "run": 2,
+      "raw_reply": "# T8_HYST pol=INV(1->0) Vth_up=1.6692V(code=2040) Vth_dn=1.6168V(code=1976) center=1.6430V hyst_half=26.18mV (VREF=3.3506V)\r\n#   Ref (PLAN.md 8 unipolar typ): Vth_up~1.6835V Vth_dn~1.6185V half~32.5mV (INV)"
+    },
+    {
+      "run": 3,
+      "raw_reply": "# T8_HYST pol=INV(1->0) Vth_up=1.6692V(code=2040) Vth_dn=1.6143V(code=1973) center=1.6417V hyst_half=27.41mV (VREF=3.3506V)\r\n#   Ref (PLAN.md 8 unipolar typ): Vth_up~1.6835V Vth_dn~1.6185V half~32.5mV (INV)"
+    }
+  ]
+}

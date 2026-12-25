@@ -1,0 +1,1077 @@
+{
+  "passed": true,
+  "gerberSha256": "8cee4e3bb82fcc41c186148fdefd2b08ab5acd370b0a1b30d6a2f4727a1f0e83",
+  "outlineMm": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+  ],
+  "closedOuterContours": 1,
+  "routedUnplatedHoles": 32,
+  "drillHitsByFile": {
+    "Drill_PTH_Through_Via.DRL": 239,
+    "Drill_PTH_Through.DRL": 366
+  },
+  "uniqueNets": 193,
+  "pads": 888,
+  "minimumCopperToModuleEdgeMm": 1.0025399999999962,
+  "minimumCopperToMountHoleMm": 0.6513583315601205,
+  "modules": {
+    "T1": {
+      "offsetMm": [
+        0,
+        50
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0025399999999962,
+        "15": 1.0025399999999962,
+        "16": 1.0025399999999962,
+        "2": 1.0025399999999962
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0007744201753242559,
+          "sourceObjects": 1359,
+          "combinedObjects": 1359
+        },
+        "top/mask": {
+          "symDiffMm2": 0.00014864080157928942,
+          "sourceObjects": 124,
+          "combinedObjects": 124
+        },
+        "top/silk": {
+          "symDiffMm2": 0.0011653436232155854,
+          "sourceObjects": 634,
+          "combinedObjects": 634
+        },
+        "top/paste": {
+          "symDiffMm2": 0.00027500418042993713,
+          "sourceObjects": 113,
+          "combinedObjects": 113
+        },
+        "bottom/copper": {
+          "symDiffMm2": 4.3939622759314915e-05,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        },
+        "bottom/mask": {
+          "symDiffMm2": 1.8867870476924436e-13,
+          "sourceObjects": 11,
+          "combinedObjects": 11
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 262,
+          "combinedObjects": 262
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 5.694544648036637e-05,
+          "sourceObjects": 428,
+          "combinedObjects": 428
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 4.3939622759314915e-05,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            3.5,
+            53.5
+          ],
+          "diameterMm": 2.7001957854689156,
+          "copperClearanceMm": 1.65172
+        },
+        {
+          "centerMm": [
+            3.5,
+            96.5
+          ],
+          "diameterMm": 2.7001911108696697,
+          "copperClearanceMm": 1.6517099999999942
+        },
+        {
+          "centerMm": [
+            21.5,
+            53.5
+          ],
+          "diameterMm": 2.700195785468915,
+          "copperClearanceMm": 1.651720000000001
+        },
+        {
+          "centerMm": [
+            21.5,
+            96.5
+          ],
+          "diameterMm": 2.70019111086967,
+          "copperClearanceMm": 1.6517099999999945
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 31,
+        "Drill_PTH_Through.DRL": 42
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "24ae9508e0ab500d37b8e18a8838630c136ba114df8939888ff924565cb4fd76",
+      "nets": [
+        "T1_ADC",
+        "T1_ADCN",
+        "T1_ADC_PRE",
+        "T1_BIP",
+        "T1_BUF",
+        "T1_CONNECT",
+        "T1_DRV",
+        "T1_F1",
+        "T1_F2",
+        "T1_GND",
+        "T1_IN",
+        "T1_LOCAL_3V3",
+        "T1_MCU_VDDA",
+        "T1_N1",
+        "T1_N2",
+        "T1_N5_IN",
+        "T1_P1",
+        "T1_P2",
+        "T1_P5_IN",
+        "T1_PROTECTED",
+        "T1_REFA",
+        "T1_REFB",
+        "T1_REFP",
+        "T1_VN",
+        "T1_VP",
+        "T1_VREF"
+      ],
+      "isolatedNC": [
+        "U104.4"
+      ],
+      "unlabelledCopperIslands": 0
+    },
+    "T2": {
+      "offsetMm": [
+        25,
+        50
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0025399999999962,
+        "15": 1.0025399999999962,
+        "16": 1.0025399999999962,
+        "2": 1.0025399999999962
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0011740556215378351,
+          "sourceObjects": 1357,
+          "combinedObjects": 1357
+        },
+        "top/mask": {
+          "symDiffMm2": 0.0002578504000252009,
+          "sourceObjects": 124,
+          "combinedObjects": 124
+        },
+        "top/silk": {
+          "symDiffMm2": 0.0015098691782116588,
+          "sourceObjects": 650,
+          "combinedObjects": 650
+        },
+        "top/paste": {
+          "symDiffMm2": 0.0005064577563034252,
+          "sourceObjects": 113,
+          "combinedObjects": 113
+        },
+        "bottom/copper": {
+          "symDiffMm2": 4.846558563317421e-05,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        },
+        "bottom/mask": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 11,
+          "combinedObjects": 11
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 262,
+          "combinedObjects": 262
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.00011307402515519719,
+          "sourceObjects": 430,
+          "combinedObjects": 430
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 4.846558563317421e-05,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            28.5,
+            53.5
+          ],
+          "diameterMm": 2.700191110869677,
+          "copperClearanceMm": 1.6517200000000012
+        },
+        {
+          "centerMm": [
+            28.5,
+            96.5
+          ],
+          "diameterMm": 2.70019111086967,
+          "copperClearanceMm": 1.6517099999999945
+        },
+        {
+          "centerMm": [
+            46.5,
+            53.5
+          ],
+          "diameterMm": 2.7001926369282208,
+          "copperClearanceMm": 1.6517200000000043
+        },
+        {
+          "centerMm": [
+            46.5,
+            96.5
+          ],
+          "diameterMm": 2.70019111086967,
+          "copperClearanceMm": 1.651709999999994
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 31,
+        "Drill_PTH_Through.DRL": 42
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "e80140cf86d3b26876a225c288bbace9c80224879fff3c2248be91befde27b1c",
+      "nets": [
+        "T2_ADC",
+        "T2_ADCN",
+        "T2_ADC_PRE",
+        "T2_BIP",
+        "T2_BUF",
+        "T2_CONNECT",
+        "T2_DRV",
+        "T2_F1",
+        "T2_F2",
+        "T2_GND",
+        "T2_IN",
+        "T2_LOCAL_3V3",
+        "T2_MCU_VDDA",
+        "T2_N1",
+        "T2_N2",
+        "T2_N5_IN",
+        "T2_P1",
+        "T2_P2",
+        "T2_P5_IN",
+        "T2_PROTECTED",
+        "T2_REFA",
+        "T2_REFB",
+        "T2_REFP",
+        "T2_VN",
+        "T2_VP",
+        "T2_VREF"
+      ],
+      "isolatedNC": [
+        "U204.4"
+      ],
+      "unlabelledCopperIslands": 0
+    },
+    "T3": {
+      "offsetMm": [
+        50,
+        50
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0025399999999962,
+        "15": 1.0025399999999962,
+        "16": 1.0025399999999962,
+        "2": 1.0025399999999962
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0015233645326178798,
+          "sourceObjects": 1357,
+          "combinedObjects": 1357
+        },
+        "top/mask": {
+          "symDiffMm2": 0.0003029148000185964,
+          "sourceObjects": 124,
+          "combinedObjects": 124
+        },
+        "top/silk": {
+          "symDiffMm2": 0.0018345832377656838,
+          "sourceObjects": 663,
+          "combinedObjects": 663
+        },
+        "top/paste": {
+          "symDiffMm2": 0.0006740848980295508,
+          "sourceObjects": 113,
+          "combinedObjects": 113
+        },
+        "bottom/copper": {
+          "symDiffMm2": 0.00017506890801587263,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        },
+        "bottom/mask": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 11,
+          "combinedObjects": 11
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 262,
+          "combinedObjects": 262
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.00013472528685419012,
+          "sourceObjects": 428,
+          "combinedObjects": 428
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 0.00017506890801587263,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            53.5,
+            53.5
+          ],
+          "diameterMm": 2.7001893887141075,
+          "copperClearanceMm": 1.6517100000000013
+        },
+        {
+          "centerMm": [
+            53.5,
+            96.5
+          ],
+          "diameterMm": 2.7001893887141026,
+          "copperClearanceMm": 1.651709999999994
+        },
+        {
+          "centerMm": [
+            71.5,
+            53.5
+          ],
+          "diameterMm": 2.700185807466286,
+          "copperClearanceMm": 1.6517199999999974
+        },
+        {
+          "centerMm": [
+            71.5,
+            96.5
+          ],
+          "diameterMm": 2.7001858074662874,
+          "copperClearanceMm": 1.6517099999999945
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 31,
+        "Drill_PTH_Through.DRL": 42
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "c2eb5b54520cdf8e3afa94ee6cc1879f8470529631aca79b157cdc0f1cb65e89",
+      "nets": [
+        "T3_ADC",
+        "T3_ADCN",
+        "T3_ADC_PRE",
+        "T3_BIP",
+        "T3_BUF",
+        "T3_CONNECT",
+        "T3_DRV",
+        "T3_F1",
+        "T3_F2",
+        "T3_GND",
+        "T3_IN",
+        "T3_LOCAL_3V3",
+        "T3_MCU_VDDA",
+        "T3_N1",
+        "T3_N2",
+        "T3_N5_IN",
+        "T3_P1",
+        "T3_P2",
+        "T3_P5_IN",
+        "T3_PROTECTED",
+        "T3_REFA",
+        "T3_REFB",
+        "T3_REFP",
+        "T3_VN",
+        "T3_VP",
+        "T3_VREF"
+      ],
+      "isolatedNC": [
+        "U304.4"
+      ],
+      "unlabelledCopperIslands": 0
+    },
+    "T4": {
+      "offsetMm": [
+        75,
+        50
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0025399999999962,
+        "15": 1.0025399999999962,
+        "16": 1.0025399999999962,
+        "2": 1.0025399999999962
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.002032195917403591,
+          "sourceObjects": 1357,
+          "combinedObjects": 1357
+        },
+        "top/mask": {
+          "symDiffMm2": 0.0005636493999682196,
+          "sourceObjects": 124,
+          "combinedObjects": 124
+        },
+        "top/silk": {
+          "symDiffMm2": 0.001999130635524758,
+          "sourceObjects": 619,
+          "combinedObjects": 619
+        },
+        "top/paste": {
+          "symDiffMm2": 0.0009758090029984301,
+          "sourceObjects": 113,
+          "combinedObjects": 113
+        },
+        "bottom/copper": {
+          "symDiffMm2": 0.00018891673487068816,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        },
+        "bottom/mask": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 11,
+          "combinedObjects": 11
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 262,
+          "combinedObjects": 262
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.00020003281898938518,
+          "sourceObjects": 428,
+          "combinedObjects": 428
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 0.00018891673487068816,
+          "sourceObjects": 326,
+          "combinedObjects": 326
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            78.5,
+            53.5
+          ],
+          "diameterMm": 2.700185253252082,
+          "copperClearanceMm": 1.651709999999994
+        },
+        {
+          "centerMm": [
+            78.5,
+            96.5
+          ],
+          "diameterMm": 2.7001852532520783,
+          "copperClearanceMm": 1.6517099999999945
+        },
+        {
+          "centerMm": [
+            96.5,
+            53.5
+          ],
+          "diameterMm": 2.700185807466286,
+          "copperClearanceMm": 1.6517199999999974
+        },
+        {
+          "centerMm": [
+            96.5,
+            96.5
+          ],
+          "diameterMm": 2.7001858074662874,
+          "copperClearanceMm": 1.6517099999999945
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 31,
+        "Drill_PTH_Through.DRL": 42
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "e48dd3198c386edb0ebf198a7e66e377009fe8e8b14ff387541bd0a83c9fdf42",
+      "nets": [
+        "T4_ADC",
+        "T4_ADCN",
+        "T4_ADC_PRE",
+        "T4_BIP",
+        "T4_BUF",
+        "T4_CONNECT",
+        "T4_DRV",
+        "T4_F1",
+        "T4_F2",
+        "T4_GND",
+        "T4_IN",
+        "T4_LOCAL_3V3",
+        "T4_MCU_VDDA",
+        "T4_N1",
+        "T4_N2",
+        "T4_N5_IN",
+        "T4_P1",
+        "T4_P2",
+        "T4_P5_IN",
+        "T4_PROTECTED",
+        "T4_REFA",
+        "T4_REFB",
+        "T4_REFP",
+        "T4_VN",
+        "T4_VP",
+        "T4_VREF"
+      ],
+      "isolatedNC": [
+        "U404.4"
+      ],
+      "unlabelledCopperIslands": 0
+    },
+    "T5": {
+      "offsetMm": [
+        0,
+        0
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0499999999999972,
+        "15": 1.0499999999999972,
+        "16": 1.0499999999999972,
+        "2": 1.0499999999999972
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 2973,
+          "combinedObjects": 2973
+        },
+        "top/mask": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 66,
+          "combinedObjects": 66
+        },
+        "top/silk": {
+          "symDiffMm2": 1.7644193143551864e-15,
+          "sourceObjects": 573,
+          "combinedObjects": 573
+        },
+        "top/paste": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 44,
+          "combinedObjects": 44
+        },
+        "bottom/copper": {
+          "symDiffMm2": 2.2155981995818527e-16,
+          "sourceObjects": 3646,
+          "combinedObjects": 3646
+        },
+        "bottom/mask": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 22,
+          "combinedObjects": 22
+        },
+        "bottom/silk": {
+          "symDiffMm2": 3.3628776067211237e-15,
+          "sourceObjects": 1071,
+          "combinedObjects": 1071
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 3696,
+          "combinedObjects": 3696
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 2.2155981995818527e-16,
+          "sourceObjects": 3646,
+          "combinedObjects": 3646
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            3.5,
+            3.5
+          ],
+          "diameterMm": 2.700195785468918,
+          "copperClearanceMm": 1.6517199999999999
+        },
+        {
+          "centerMm": [
+            3.5,
+            46.5
+          ],
+          "diameterMm": 2.700191110869677,
+          "copperClearanceMm": 1.65172
+        },
+        {
+          "centerMm": [
+            21.5,
+            3.5
+          ],
+          "diameterMm": 2.700195785468918,
+          "copperClearanceMm": 1.65172
+        },
+        {
+          "centerMm": [
+            21.5,
+            46.5
+          ],
+          "diameterMm": 2.7001911108696772,
+          "copperClearanceMm": 1.651720000000001
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 21,
+        "Drill_PTH_Through.DRL": 43
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "7b897c7fb0bcfa594da3a8423e22ba2042dec0d7162910e0527c79cd66679684",
+      "nets": [
+        "T5_AC_IN",
+        "T5_BIASED",
+        "T5_FB1",
+        "T5_FB2",
+        "T5_GND",
+        "T5_IN",
+        "T5_INP",
+        "T5_N1",
+        "T5_N2",
+        "T5_N5_IN",
+        "T5_OUT",
+        "T5_P5_IN",
+        "T5_RG1",
+        "T5_RG2",
+        "T5_S1",
+        "T5_S2",
+        "T5_VN",
+        "T5_VP"
+      ],
+      "isolatedNC": [
+        "JP502.6",
+        "JP503.6"
+      ],
+      "unlabelledCopperIslands": 0
+    },
+    "T6": {
+      "offsetMm": [
+        25,
+        0
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0058399999999992,
+        "15": 1.0058399999999992,
+        "16": 1.0058399999999992,
+        "2": 1.0058399999999992
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0005078014762973261,
+          "sourceObjects": 3536,
+          "combinedObjects": 3536
+        },
+        "top/mask": {
+          "symDiffMm2": 8.699161471396276e-13,
+          "sourceObjects": 111,
+          "combinedObjects": 111
+        },
+        "top/silk": {
+          "symDiffMm2": 0.00044659708791851103,
+          "sourceObjects": 702,
+          "combinedObjects": 702
+        },
+        "top/paste": {
+          "symDiffMm2": 6.665110053311173e-05,
+          "sourceObjects": 98,
+          "combinedObjects": 98
+        },
+        "bottom/copper": {
+          "symDiffMm2": 6.954644550229893e-05,
+          "sourceObjects": 3045,
+          "combinedObjects": 3045
+        },
+        "bottom/mask": {
+          "symDiffMm2": 1.0776829943838508e-13,
+          "sourceObjects": 13,
+          "combinedObjects": 13
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 686,
+          "combinedObjects": 686
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.0004698475963874676,
+          "sourceObjects": 3830,
+          "combinedObjects": 3830
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 8.398900018549849e-05,
+          "sourceObjects": 3798,
+          "combinedObjects": 3798
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            28.5,
+            3.5
+          ],
+          "diameterMm": 2.7001911108696763,
+          "copperClearanceMm": 0.6513591137211231
+        },
+        {
+          "centerMm": [
+            28.5,
+            46.5
+          ],
+          "diameterMm": 2.700191110869677,
+          "copperClearanceMm": 0.6513614111986467
+        },
+        {
+          "centerMm": [
+            46.5,
+            3.5
+          ],
+          "diameterMm": 2.7001926369282216,
+          "copperClearanceMm": 0.6513583315601205
+        },
+        {
+          "centerMm": [
+            46.5,
+            46.5
+          ],
+          "diameterMm": 2.7001911108696772,
+          "copperClearanceMm": 0.6513583315601212
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 34,
+        "Drill_PTH_Through.DRL": 47
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "744a352b4aaa1dabb5b42d07ac3d858d8064d6c131ba9aabc12de499ebe50527",
+      "nets": [
+        "T6_A1",
+        "T6_A1IN",
+        "T6_A1JACK",
+        "T6_A2",
+        "T6_A2IN",
+        "T6_A2JACK",
+        "T6_B1",
+        "T6_B1IN",
+        "T6_B1JACK",
+        "T6_B2",
+        "T6_B2IN",
+        "T6_B2JACK",
+        "T6_CORE",
+        "T6_GND",
+        "T6_N",
+        "T6_N5_IN",
+        "T6_OUT",
+        "T6_P",
+        "T6_P5_IN",
+        "T6_UNUSED_CORE",
+        "T6_VN",
+        "T6_VP"
+      ],
+      "isolatedNC": [],
+      "unlabelledCopperIslands": 0
+    },
+    "T7": {
+      "offsetMm": [
+        50,
+        0
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.0058346804303824,
+        "15": 1.005839999999992,
+        "16": 1.005839999999992,
+        "2": 1.005839999999992
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0006436747898912871,
+          "sourceObjects": 3418,
+          "combinedObjects": 3418
+        },
+        "top/mask": {
+          "symDiffMm2": 4.4033201538244017e-05,
+          "sourceObjects": 102,
+          "combinedObjects": 102
+        },
+        "top/silk": {
+          "symDiffMm2": 0.0008323854309368538,
+          "sourceObjects": 634,
+          "combinedObjects": 634
+        },
+        "top/paste": {
+          "symDiffMm2": 0.0005472549573897158,
+          "sourceObjects": 75,
+          "combinedObjects": 75
+        },
+        "bottom/copper": {
+          "symDiffMm2": 0.00032566556182577264,
+          "sourceObjects": 3616,
+          "combinedObjects": 3616
+        },
+        "bottom/mask": {
+          "symDiffMm2": 2.7248477753546443e-13,
+          "sourceObjects": 27,
+          "combinedObjects": 27
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 836,
+          "combinedObjects": 836
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.00024627059490586284,
+          "sourceObjects": 3285,
+          "combinedObjects": 3285
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 0.00032566556182577264,
+          "sourceObjects": 3616,
+          "combinedObjects": 3616
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            53.5,
+            3.5
+          ],
+          "diameterMm": 2.700191110869677,
+          "copperClearanceMm": 1.6517100000000016
+        },
+        {
+          "centerMm": [
+            53.5,
+            46.5
+          ],
+          "diameterMm": 2.7001911108696772,
+          "copperClearanceMm": 1.6517100000000013
+        },
+        {
+          "centerMm": [
+            71.5,
+            3.5
+          ],
+          "diameterMm": 2.7001858074662866,
+          "copperClearanceMm": 1.6517199999999974
+        },
+        {
+          "centerMm": [
+            71.5,
+            46.5
+          ],
+          "diameterMm": 2.700185807466286,
+          "copperClearanceMm": 1.6517199999999972
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 28,
+        "Drill_PTH_Through.DRL": 55
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "df01bd17771e4c419b81ac320d671e728c98c2301804fc59992b901943899efd",
+      "nets": [
+        "T7_BUF",
+        "T7_GND",
+        "T7_HIGH1",
+        "T7_HIGH2",
+        "T7_IN",
+        "T7_INP",
+        "T7_LOW1",
+        "T7_LOW2",
+        "T7_MID1",
+        "T7_MID2",
+        "T7_N1",
+        "T7_N2",
+        "T7_N5_IN",
+        "T7_OUT_I",
+        "T7_OUT_Q1",
+        "T7_OUT_S2",
+        "T7_P1",
+        "T7_P2",
+        "T7_P5_IN",
+        "T7_POTIN1",
+        "T7_POTIN2",
+        "T7_S1",
+        "T7_S2",
+        "T7_VN",
+        "T7_VP"
+      ],
+      "isolatedNC": [],
+      "unlabelledCopperIslands": 0
+    },
+    "T8": {
+      "offsetMm": [
+        75,
+        0
+      ],
+      "copperToCellEdgeMm": {
+        "1": 1.005839999999992,
+        "15": 1.005839999999992,
+        "16": 1.005839999999992,
+        "2": 1.005839999999992
+      },
+      "artwork": {
+        "top/copper": {
+          "symDiffMm2": 0.0012360008719907536,
+          "sourceObjects": 3068,
+          "combinedObjects": 3068
+        },
+        "top/mask": {
+          "symDiffMm2": 7.606520209254895e-05,
+          "sourceObjects": 113,
+          "combinedObjects": 113
+        },
+        "top/silk": {
+          "symDiffMm2": 0.0003688654469373499,
+          "sourceObjects": 670,
+          "combinedObjects": 670
+        },
+        "top/paste": {
+          "symDiffMm2": 0.0005764049647959021,
+          "sourceObjects": 92,
+          "combinedObjects": 92
+        },
+        "bottom/copper": {
+          "symDiffMm2": 0.00041251746687036474,
+          "sourceObjects": 2743,
+          "combinedObjects": 2743
+        },
+        "bottom/mask": {
+          "symDiffMm2": 3.90334243266953e-13,
+          "sourceObjects": 21,
+          "combinedObjects": 21
+        },
+        "bottom/silk": {
+          "symDiffMm2": 0.0,
+          "sourceObjects": 875,
+          "combinedObjects": 875
+        },
+        "inner_2/copper": {
+          "symDiffMm2": 0.0004079614479350542,
+          "sourceObjects": 2540,
+          "combinedObjects": 2540
+        },
+        "inner_1/copper": {
+          "symDiffMm2": 0.00041251746687036474,
+          "sourceObjects": 2743,
+          "combinedObjects": 2743
+        }
+      },
+      "mountingContours": [
+        {
+          "centerMm": [
+            78.5,
+            3.5
+          ],
+          "diameterMm": 2.700185253252081,
+          "copperClearanceMm": 1.6517099999999942
+        },
+        {
+          "centerMm": [
+            78.5,
+            46.5
+          ],
+          "diameterMm": 2.700185253252082,
+          "copperClearanceMm": 1.651709999999994
+        },
+        {
+          "centerMm": [
+            96.5,
+            3.5
+          ],
+          "diameterMm": 2.7001858074662866,
+          "copperClearanceMm": 1.6517199999999974
+        },
+        {
+          "centerMm": [
+            96.5,
+            46.5
+          ],
+          "diameterMm": 2.700185807466286,
+          "copperClearanceMm": 1.6517199999999972
+        }
+      ],
+      "drillHitsByFile": {
+        "Drill_PTH_Through_Via.DRL": 32,
+        "Drill_PTH_Through.DRL": 53
+      },
+      "silkOnMaskMm2": {
+        "top": 0.0,
+        "bottom": 0.0
+      },
+      "sourceGerberSha256": "d267e0a8eb07c534ab42a89802f3d983e53a7b74919b4b9aa6f4a13d6612240e",
+      "nets": [
+        "T8_BUF",
+        "T8_CMP",
+        "T8_CMP_IN",
+        "T8_CMP_N",
+        "T8_CMP_P",
+        "T8_DAMP",
+        "T8_GND",
+        "T8_IN",
+        "T8_INP",
+        "T8_LOCAL_3V3",
+        "T8_MCU_PRE",
+        "T8_MCU_VDD",
+        "T8_N",
+        "T8_N5_IN",
+        "T8_OUT",
+        "T8_OUTPRE",
+        "T8_OUT_LOCAL",
+        "T8_OUT_MCU",
+        "T8_P5_IN",
+        "T8_REF_BRANCH",
+        "T8_RH_BIP",
+        "T8_RH_UNI",
+        "T8_VN",
+        "T8_VP"
+      ],
+      "isolatedNC": [
+        "JP802.6",
+        "U804.4"
+      ],
+      "unlabelledCopperIslands": 0
+    }
+  }
+}

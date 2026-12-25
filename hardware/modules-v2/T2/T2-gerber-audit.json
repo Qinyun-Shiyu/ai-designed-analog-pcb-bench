@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "board": "T2",
+  "documentUuid": "fe76d9d17f3bd1da",
+  "gerberSha256": "a2c58e4a2c90c13378a89929c80ec00007f181a505c03e8ac5ef0a367f5a54f1",
+  "componentCount": 46,
+  "verifiedPadCount": 124,
+  "electricalNetCount": 26,
+  "gerberConnectivityPassed": true,
+  "floatingCopperIslands": 0,
+  "sensitiveWindowChecks": [
+    {
+      "regionIndex": 0,
+      "layer": 2,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 1,
+      "layer": 2,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 2,
+      "layer": 2,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 3,
+      "layer": 2,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 12,
+      "layer": 1,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 15,
+      "layer": 1,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 17,
+      "layer": 1,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 19,
+      "layer": 1,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 22,
+      "layer": 15,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 23,
+      "layer": 16,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 28,
+      "layer": 15,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 29,
+      "layer": 16,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 32,
+      "layer": 15,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 33,
+      "layer": 16,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 34,
+      "layer": 15,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 35,
+      "layer": 16,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 36,
+      "layer": 1,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 37,
+      "layer": 1,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 38,
+      "layer": 15,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 39,
+      "layer": 15,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 40,
+      "layer": 16,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 41,
+      "layer": 16,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 42,
+      "layer": 2,
+      "extraPourCopperMm2": 0.0
+    },
+    {
+      "regionIndex": 43,
+      "layer": 2,
+      "extraPourCopperMm2": 0.0
+    }
+  ],
+  "uniqueDrillHits": 42,
+  "electricalVias": 31,
+  "groundVias": 17,
+  "routedUnplatedMountingContours": 4,
+  "minimumBoardEdgeCopperMm": 1.0025390599999966,
+  "allViaHolesTented": true,
+  "minimumViaHoleToMaskMm": 0.16318999999999306,
+  "silkToMaskOverlapMm2": {
+    "top": 0.0,
+    "bottom": 0.0
+  }
+}
