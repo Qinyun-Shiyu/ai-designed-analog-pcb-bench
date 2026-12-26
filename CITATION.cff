@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this open-source hardware design, firmware, bench automation code, measurement dataset, or technical report, please cite it using the metadata below."
+type: dataset
+title: "AI-Assisted Analog Circuit and Four-Layer PCB Design: Physical Validation of Eight Signal Conditioning Modules"
+# Replace entity author below with family-names, given-names, and orcid before Zenodo v1.0.0 release.
+authors:
+  - name: "Qinyun-Shiyu"
+repository-code: "https://github.com/Qinyun-Shiyu/ai-designed-analog-pcb-bench"
+url: "https://github.com/Qinyun-Shiyu/ai-designed-analog-pcb-bench"
+# Add license (e.g., CERN-OHL-S-2.0 / MIT / CC-BY-4.0), version, date-released, and doi upon publishing Release v1.0.0 with Zenodo.
+abstract: >-
+  End-to-end physical validation of eight classic analog signal-conditioning
+  modules (T1-T8: 10 kHz to 1 MHz 4th-order Butterworth anti-aliasing filters
+  with isolated 3.3 V ADC drivers, broadband two-stage preamplifier,
+  four-channel precision summer/subtractor, two-stage constant-amplitude
+  all-pass phase shifter, and buffered integrator with 3.3 V high-speed
+  hysteresis comparator) designed via an LLM-agent and deterministic-EDA
+  workflow on 4-layer PCBs, fabricated, singulated, and characterized with
+  automated PyVISA and STM32 bench instrumentation. Includes EasyEDA Pro
+  source files, Gerber/BOM/CPL manufacturing packages, schematics, SPICE
+  verification summaries, PyVISA testbench scripts, STM32F407 firmware,
+  technical report, and raw measurement datasets.
+keywords:
+  - ai-assisted-design
+  - ai-hardware-design
+  - llm
+  - ai-agent
+  - pcb-design
+  - analog-circuits
+  - analog-electronics
+  - electronic-design-automation
+  - hardware-validation
+  - bench-testing
+  - open-source-hardware
+  - easyeda
+  - ngspice
+  - stm32
+  - pyvisa
+  - butterworth-filter

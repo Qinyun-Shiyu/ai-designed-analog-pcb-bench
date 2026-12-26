@@ -1,69 +1,137 @@
-# 基于 AI 设计的八模块四层模拟信号链 PCB 实测（T1–T8 V2）
+[English](README.md) | [简体中文](README.zh-CN.md)
 
-![T1–T8 100×100 mm 连续四层合板 Gerber 正反面预览](hardware/combined-100x100/T1-T8-Gerber-TOP-BOTTOM.png)
+[Hardware](#hardware-and-manufacturing-files) · [Measurement Data](#raw-measurement-data) · [Technical Report](paper/T1-T8-模拟信号链合板设计与验证小论文.md) · [Reproduction](#reproduction)
+
+# AI-Assisted Analog Circuit & 4-Layer PCB Bench (`T1–T8 V2`)
+
+End-to-end physical validation of eight analog signal-conditioning modules (`T1–T8`) designed with LLM agents and deterministic verification tools, fabricated on a 4-layer `100 × 100 mm` panelized PCB (`336` SMT/THT parts, single-pass assembly, zero rework wires), singulated into standalone `25 × 50 mm` sub-boards, and characterized on an automated laboratory bench.
+
+<!-- Hero 2x2 evidence grid: replace Row 1 with physical SMT board photo + bench wiring photo once added under docs/photos/ -->
+| 4-Layer `100 × 100 mm` Panel Render (Top & Bottom) | Live DS1104Z Bench Capture (`T7` 2 kHz Quadrature `I / Q1 / S2`) |
+|---|---|
+| ![T1–T8 4-Layer Panel PCB Render](hardware/combined-100x100/T1-T8-Gerber-TOP-BOTTOM.png) | ![T7 Quadrature Oscilloscope Capture](bench-report/t7-20261224/screenshots/16_mid_2000Hz_P_2k_quad_clean.png) |
+
+| Measured `T1–T4` 4th-Order Butterworth Bode (`10 kHz–1 MHz`) | Measured `T6` 4-Channel Matching & True CMRR (`100 Hz–500 kHz`) |
+|---|---|
+| ![T1–T4 Measured Bode Plot](bench-report/t1-t6-t8-20261223/plots/01_t1_t4_filters_bode.png) | ![T6 Measured CMRR Plot](bench-report/t1-t6-t8-20261223/plots/03_t6_adder_cmrr.png) |
 
 ---
 
-## 摘要
+## Overview
 
-当前针对人工智能（大语言模型及智能体）辅助模拟电路与 PCB 设计的探索多停留在网表生成、SPICE 仿真或极简低频演示层面，**普遍缺乏面向真实四层 PCB 实物、具备明确且成熟定量验收指标的端到端硬件测试案例**。为补齐这一真实物理验证样本，本文选取八类电性能边界清晰、理论解析成熟且易于客观量化的基础模拟前端与信号调理模块（`T1–T8`）作为检验载体：上排 `T1–T4` 为跨两个数量级（`10 kHz / 100 kHz / 500 kHz / 1 MHz`）的同构四阶 Butterworth 低通抗混叠滤波器及隔离式 `3.3 V` ADC 驱动前端（`TPS7A2033` + `OPA365` + `TMUX1511`）；下排 `T5–T8` 依次覆盖宽带两级前放（`×1 / ×10 / ×100`）、四路缓冲精密加减核（`A1 + A2 − B1 − B2`、`CMRR ≥ 60 dB`）、两级恒幅全通移相器（`100 Hz – 1 MHz` 覆盖 `−180°`、波动 `< 0.05 dB`）以及缓冲微积分器与 `3.3 V` 高速迟滞比较器。八个模块均按 **`25.0 × 50.0 mm` 独立四层板**完成设计与验证，**在投产阶段合拼为单张 `100.0 × 100.0 mm` 四层板仅用于降低打样与 SMT 贴片消耗（模块间零电气连接、铜距分界 `≥ 1.00 mm`）；贴装回板后已沿模块分界物理切割拆分为独立子板，分别开展台架实测**。
+Most published AI/LLM hardware design demonstrations stop at netlists, ideal SPICE simulations, or low-frequency demos. This repository provides a concrete **fabricated 4-layer analog PCB hardware case study** benchmarked against quantitative, textbook-verifiable analog specifications across eight independent modules:
 
-从 V2 电路参数与 `758` 例原厂宏模型 `ngspice` 仿真基线确认起，至 `100 × 100 mm` 拼板制造文件冻结止（2026-11-11 至 2026-11-20），本文所指 AI 主设计环境为 **Antigravity CLI（`agy`）下运行的 `Gemini Carbon (High)`**，依托 **`WSL + 嘉立创 EDA 专业版（JLCEDA Pro）+ easyeda-agent` 技能**完成原理图与四层 PCB 布局布线实现，并由 **`GPT-6 / 6.1 Astra`** 辅助承担独立审计与交叉核验，配合确定性工具链（`ngspice`、原生严格 DRC、独立四层 Gerber 审计）与人工现场决策形成闭环。**本文重点剖析了真实四层 PCB 迭代中 AI 多项“先提出、后经物理证伪被迫放弃”的完整决策轨迹，以及原理图可读性治理（由 `easyeda-agent` 技能约束实现模块化分区、在人工引导下消除无标识端口与文字压线实现美观化）和人工在走线微调、过孔精简、三维手指操作空间把关中的双向作用（含静默手改与操作失误带来的真实负面摩擦）**，涵盖五类仅靠网表或常规 DRC 难以拦截的真实工程问题：（1）`T7` 放弃 `OPA2690 + 200 Ω` 双极扩板路线（实测铜阻差已超匹配预算 `2.76×`、扩板破坏拼板且留 `11.01 mm` 地裂口），重置为 `OPA810 + OPA2810` 方案 2B 回归 `25 × 50 mm` 全顶面；（2）`T5/T6` 放弃“经验性并联 `10 nF C0G` 去耦”（揭露早期理想零阻抗电压源仿真使去耦短路失效，计入实测走线电感后暴露 `6.46–12.97 Ω` 反谐振峰）；（3）`T6` 放弃 `60` 件全功能方案（裁剪至 `46` 件）并放弃将 `330 Ω` 求和电阻升至 `1 kΩ/2 kΩ`（寄生角点下 `500 kHz` CMRR 跌至 `53.95/47.10 dB`），改以镜像布局与四通道铜阻配平达成 80 角点最低 `63.36 dB`；（4）`T1–T4` 放弃增量打补丁与冗余 `R114 + C113` 退耦，清零重评地过孔并原地改置 `C119 = 10 nF C0G` 使 `1 MHz` 基准抑制提升 `47.35 dB`；（5）`T5` 放弃反馈阻尼电阻（反而使 VFA 尖峰恶化至 `4.27 dB`）、`T8` 拒绝“仅 DRC=0”的初版布线并放弃 `C810 = 100 nF`（原位换 `10 µF X5R` 将 `5 V` 热插拔过冲由 `8.80 V` 压至 `5.36 V`）。
+- **`T1–T4` (`10 kHz / 100 kHz / 500 kHz / 1 MHz`)**: Copper-identical 4th-order Butterworth anti-aliasing low-pass filters (`OPA2810`) with isolated `3.3 V` ADC-driver front ends (`TPS7A2033` + `OPA365` + `TMUX1511` powered-off protection).
+- **`T5`**: Two-stage broadband preamplifier (`×1 / ×10 / ×100`, DC/AC coupling, `OPA2810`).
+- **`T6`**: Four-channel buffered precision summer/subtractor (`A1 + A2 − B1 − B2`, `OPA2810` + `OPA1656`, `CMRR ≥ 60 dB` over `100 Hz–500 kHz`).
+- **`T7` (Scheme 2B)**: Two-stage constant-amplitude all-pass phase shifter (`OPA810` + `OPA2810`, `100 Hz–1 MHz`, crossing `−180°` with `< 0.05 dB` amplitude target).
+- **`T8`**: Buffered integrator/differentiator (`INT` build populated) paired with a `3.3 V` high-speed hysteresis comparator (`TLV3501`) and $I_{\text{off}}$-isolated MCU interface (`SN74LVC1G125`).
 
-最终制造文件（`340` 封装、`888` 焊盘、`193` 独立网络、`366` 钻孔）三次原生严格 DRC 为 `0`，按默认 `INT` 版（`336` 件，未手工挑件筛选 `±1%` C0G 电容与同卷 `±0.1%` 电阻）一次贴片回板并物理切割分板后，零飞线完成 `T1–T8` 独立上电与自动化实测。已测结果显示：`T1–T4` 双极主输出（`OUT_BIPOLAR`）截止频率误差均落在 `−0.017%` 至 `−0.443%`（指标 `±1.5%`），`T5` `×100` 档 `-3 dB` 带宽实测 `4.98 MHz`（与仿真 `5.11 MHz` 差 `−2.5%`），`T6` 在未配对电阻且未装 `C610` 下 `100 Hz–500 kHz` 真 CMRR 全段 `≥ 64.39 dB`（`A1+B2` `500 kHz` 达 `70.28 dB`），`T7` `MID 20 kHz` 全程调相（`−0.71°` 至 `−341.75°`）恒幅极差 `0.0152 dB` 且实板反推 `3296W` 端间电容仅 `C_p ≈ 0.28 pF`（优于保守假设 `1.0 pF` 近 4 倍），`T8` 积分器 `100 Hz–200 kHz` 幅频误差 `< 0.10 dB`、比较器实现 `10 MHz` 满幅翻转与 STM32 `5 MHz` 测频及 DAC 迟滞扫描闭环。本文同时如实报告实板暴露的局部装配缺陷（`T1` `C116 / T1_LOCAL_3V3` 对地短路）、测试条件边界（`1×` 鳄鱼夹容性负载、未筛选 `±1%` 电容下 `T3` 关闭带宽限制极差 `0.109 dB` 与阶跃偏慢、开关电源毛刺）及尚留空的未测专项。
+Each module is designed and verified as an electrically isolated **`25.0 × 50.0 mm` 4-layer PCB** (`L1` top signal/components, `L15` solid GND, `L16` star power + GND, `L2` bottom GND shield). All eight boards were panelized into a single `100.0 × 100.0 mm` board (`0` inter-module electrical connections, `≥ 1.00 mm` copper pullback) strictly to reduce prototype fabrication and SMT cost, then **physically cut into eight standalone boards** after SMT assembly for independent bench testing.
 
-**关键词**：AI 辅助 PCB 设计；实物硬件测试案例；模拟信号链；四层 PCB 协同设计；寄生参数提取；电源分配网络（PDN）反谐振；实板验证
-
-> 完整全文见 [T1-T8 模拟信号链合板设计与验证小论文](paper/T1-T8-模拟信号链合板设计与验证小论文.md)。
+> Full technical report (Chinese, with English Abstract): [paper/T1-T8-模拟信号链合板设计与验证小论文.md](paper/T1-T8-模拟信号链合板设计与验证小论文.md)
 
 ---
 
-## 实测验收总表与曲线
+## Measured Results
 
-| 模块 | 功能 | 核心实测结果 | 设计指标（`PLAN.md`） | 状态 |
+Tested on a single `INT`-build board (`336` parts: unscreened `±1%` C0G capacitors and off-the-reel `±0.1%` thin-film resistors, zero rework wires) using `RIGOL DG1022U`, `RIGOL DS1104Z` (`1×` BNC alligator leads), and `STM32F407ZG` (`firmware/f407-filter-test`).
+
+| Module | Function | Key Measured Results | Target (`docs/PLAN.md`) | Status |
 |---|---|---|---|---|
-| **T1** | 10 kHz 四阶 LPF + ADC | `fc = 9,972.2 Hz (-0.28%)`，平坦度 `0.092 dB`，`2fc = -24.22 dB` | `fc ±1.5%`，`< 0.1 dB` | `BIP` **通过**；`OUT_ADC` 待修 `C116` 短路 |
-| **T2** | 100 kHz 四阶 LPF + ADC | `fc = 99,872.7 Hz (-0.13%)`，平坦度 `0.008 dB`，`PA0→PA4` 环回通过 | 同上 + MCU 环回 | **通过** |
-| **T3** | 500 kHz 四阶 LPF + ADC | `fc = 498.4–499.9 kHz`，`2fc = -24.01 dB`，`PA0→PA4` 环回通过 | 同上 + MCU 环回 | **通过** |
-| **T4** | 1 MHz 四阶 LPF + ADC | `fc = 999,833.5 Hz (-0.02%)`，平坦度 `0.048 dB`，`tr = 380 ns` | 同上 + MCU 环回 | **通过** |
-| **T5** | 两级前放（`×1/×10/×100`） | `×100` BW **`4.98 MHz`**，平坦度 `0.159 dB`，AC 偏置抑制 `> 74 dB` | BW `≥ 3 MHz`，`≤ 0.2 dB` | **通过** |
-| **T6** | 四路精密加减核 | `100 Hz–500 kHz` 真 CMRR 全段 **`≥ 64.39 dB`**（`500 kHz` 达 `70.28 dB`） | CMRR `≥ 60 dB` | **通过** |
-| **T7** | 两级全通移相（方案 2B） | `20 kHz` `−0.71°..−341.75°` 极差 **`0.0152 dB`**，解耦 `0.06°` | 过 `−180°`，`< 0.05 dB` | **通过** |
-| **T8** | 积分器 + 3.3 V 高速比较器 | 积分误差 `< 0.10 dB`；比较器 `10 MHz` 翻转、STM32 `5 MHz` 测频闭环 | `0.100 V/µs` + MCU 隔离 | **通过** |
+| **T1** | 10 kHz 4th-order LPF + ADC | `BIP`: `fc = 9,972.2 Hz (−0.28%)`, flatness `0.092 dB`, `2fc = −24.22 dB`, `tr = 38.0 µs` | `fc ±1.5%`, `< 0.1 dB` | `BIP` **PASS**; `OUT_ADC` pending `C116` short repair |
+| **T2** | 100 kHz 4th-order LPF + ADC | `BIP`: `fc = 99,872.7 Hz (−0.13%)`, flatness `0.008 dB`; `OUT_ADC` `0.2–3.0 Vpp` `0/0` clipping, `PA0→PA4` loopback PASS | Same + MCU loopback | **PASS** (`OUT_ADC` `10×` analog `fc` TBD) |
+| **T3** | 500 kHz 4th-order LPF + ADC | `BIP`: `fc = 499.9 kHz (20M)` / `498.4 kHz (OFF)`, `2fc = −24.01 dB`; `OUT_ADC` loopback PASS | Same + MCU loopback | `BIP fc` **PASS** (`OFF` flatness `0.109 dB` & step `1.03 µs` under `1×` probe; `10×` check TBD) |
+| **T4** | 1 MHz 4th-order LPF + ADC | `BIP`: `fc = 999,833.5 Hz (−0.02%)`, flatness `0.048 dB`, `tr = 380.0 ns`; `OUT_ADC` loopback PASS | Same + MCU loopback | **PASS** (`OUT_ADC` `10×` analog `fc` TBD) |
+| **T5** | 2-stage preamp (`×1/×10/×100`) | `×100` `−3 dB` BW **`4.98 MHz`** (sim `5.11 MHz`), flatness `0.159 dB`, AC `+1 V` DC rejection `> 74 dB` | BW `≥ 3 MHz`, `≤ 0.2 dB` | **PASS** |
+| **T6** | 4-ch precision summer/subtractor | `100 Hz–500 kHz` true single-source CMRR **`≥ 64.39 dB`** (`A1+B1`), **`70.28 dB`** (`A1+B2` @ `500 kHz`), `4 Vpp` `HD2/HD3 ≤ −57.3 dB` | CMRR `≥ 60 dB` | **PASS** (`< 10 mV` DMM DC TBD) |
+| **T7** | 2-stage all-pass shifter (2B) | `MID 20 kHz`: `−0.71°` to `−341.75°` gain span **`0.0152 dB`**, stage decoupling `0.06°`; extracted `3296W` `C_p ≈ 0.28 pF` | Cross `−180°`, `< 0.05 dB` | `LOW/MID` **PASS** (`HIGH 1 MHz` pot sweep TBD) |
+| **T8** | Integrator + 3.3 V comparator | `INT`: `100 Hz–200 kHz` error `< 0.10 dB`, `0.1000 V/µs`; `CMP`: `10 MHz` rail-to-rail toggle, STM32 `5 MHz` freq & DAC hysteresis loop | `0.100 V/µs` + MCU isolation | `INT` & `CMP/MCU` **PASS** (`DIFF`, `Ioff`, hot-plug TBD) |
 
-| T1–T4 四阶滤波实测波特图 | T5 前置放大幅频与隔直实测 |
+| `T5` Preamp Response & AC Coupling | `T8` Integrator Bode & Comparator Summary |
 |---|---|
-| ![T1-T4 Bode](bench-report/t1-t6-t8-20261223/plots/01_t1_t4_filters_bode.png) | ![T5 Preamp](bench-report/t1-t6-t8-20261223/plots/02_t5_preamp_bode.png) |
-
-| T6 四路频响与真 CMRR 实测 | T8 积分器波特图与比较器汇总 |
-|---|---|
-| ![T6 CMRR](bench-report/t1-t6-t8-20261223/plots/03_t6_adder_cmrr.png) | ![T8 Int/Cmp](bench-report/t1-t6-t8-20261223/plots/04_t8_int_cmp.png) |
-
-| T7 2 kHz 三通道正交示波器实拍（`I / Q1 / S2`） | V2 合板正面 36 连接器 1 脚定位图 |
-|---|---|
-| ![T7 Scope](bench-report/t7-20261224/screenshots/16_mid_2000Hz_P_2k_quad_clean.png) | ![接口定位](docs/T1-T8-接口定位.png) |
+| ![T5 Preamp Plot](bench-report/t1-t6-t8-20261223/plots/02_t5_preamp_bode.png) | ![T8 Plot](bench-report/t1-t6-t8-20261223/plots/04_t8_int_cmp.png) |
 
 ---
 
-## 仓库目录与复现
+## AI Design Workflow
 
-| 目录 / 文件 | 内容说明 |
+Scoped strictly from V2 specification & `758`-case TI vendor-model `ngspice-42` baseline confirmation (`2026-11-11`) through manufacturing panel freeze (`2026-11-20`):
+
+- **Primary implementation stack**: `Gemini Carbon (High)` running in Antigravity CLI (`agy`) over `WSL + JLCEDA Pro (EasyEDA Pro) + easyeda-agent` skill for schematic entry, modular partitioning, and 4-layer PCB placement/routing.
+- **Independent cross-audit**: `GPT-6 / 6.1 Astra` performing adversarial layout, copper-net, and schematic-to-PCB audits.
+- **Deterministic gates**: `ngspice-42` parasitic re-simulation from extracted trace R/L/C, strict native DRC (`0` errors across 3 consecutive runs on `340` footprints / `888` pads / `193` nets / `366` drills), and independent 4-layer Gerber geometric audits.
+- **Human-in-the-loop (bidirectional role)**: Architecture cuts (`T6` scope reduction, `T7` Scheme 2B reset), schematic readability prompting, fine trace/via cleanup, and 3D finger-clearance checks on switches/jumpers—alongside documented negative friction from unlogged manual edits and a bench jumper mis-plug (`T5` `×1` self-oscillation at `16.39 MHz`, later guarded by explicit back-side silkscreen).
+
+---
+
+## Failed Designs and Engineering Decisions
+
+Five physical failure modes initially proposed or missed during netlist/DRC-only passes, then falsified by parasitic extraction or geometric audit and redesigned before fabrication:
+
+1. **`T7` (`OPA2690 + 200 Ω` dual-sided expanded board → abandoned)**: Extracted copper resistance mismatch exceeded the matching budget by `2.76×`, required bottom-side decoupling and a `30 × 50 mm` board expansion (breaking the `100 × 100 mm` panel), and left an `11.01 mm` ground-return slot. Reset from scratch to top-only **Scheme 2B (`OPA810 + OPA2810`)** in `25 × 50 mm` with `0` signal vias.
+2. **`T5 / T6` textbook `10 nF C0G ∥ 100 nF X7R` decoupling (abandoned)**: Earlier ideal zero-impedance voltage-source SPICE runs shorted out the decoupling network; once real trace inductance was extracted, the parallel `10 nF` created `6.46–12.97 Ω` PDN anti-resonance peaks and was removed.
+3. **`T6` 60-part feature bloat & `1 kΩ / 2 kΩ` summing resistor increase (abandoned)**: The initial 60-part circuit occupied `78.2%` of usable area and was cut to 46 parts. Raising the `330 Ω` summing resistors to `1 kΩ / 2 kΩ` degraded `500 kHz` parasitic-corner CMRR to `53.95 / 47.10 dB`. Rotating `U603` to eliminate an `'X'` crossing and balancing copper resistance across four channels achieved `63.36 dB` worst-case 80-corner simulated CMRR (measured `64.39–70.28 dB`).
+4. **`T1–T4` incremental via patching & redundant `R114 + C113` filtering (abandoned)**: All 19 initial ground vias were deleted and re-evaluated point-by-point; 56 fragmented keepouts were consolidated into 16 aligned 4-layer windows, and `C119 = 10 nF C0G` improved `1 MHz` reference rejection by `+47.35 dB`.
+5. **`T5` feedback damping resistor & `T8` "DRC=0" first layout / `C810 = 100 nF` (abandoned)**: Adding a feedback damping resistor on `T5` worsened VFA peaking to `4.27 dB` and was reverted. On `T8`, a DRC-clean initial route was rejected for poor analog topology, and replacing `C810 = 100 nF` with `10 µF X5R` reduced `5 V` hot-plug overshoot from `8.80 V` to `5.36 V`.
+
+---
+
+## Hardware and Manufacturing Files
+
+| Path | Contents |
 |---|---|
-| [paper/T1-T8-模拟信号链合板设计与验证小论文.md](paper/T1-T8-模拟信号链合板设计与验证小论文.md) | 完整技术报告（设计流程、证伪案例、人工双向作用实证、实测对照与全部图表） |
-| [docs/DESIGN-PROCESS.md](docs/DESIGN-PROCESS.md) | V1 → V2 设计复盘与四层 PCB 工程规范 |
-| [docs/PLAN.md](docs/PLAN.md) | V2 八模块电路规格、器件选型与 ADC 采样建立分析基线 |
-| [docs/接线速查.md](docs/接线速查.md) | V2 合板上电、接线、跳线与档位速查（附 [接口定位图](docs/T1-T8-接口定位.png)） |
-| [hardware/combined-100x100/](hardware/combined-100x100/README.md) | `100 × 100 mm` 四层合板制板包（`.epro2`、`Gerber.zip`、INT/DIFF BOM & CPL、`bom-update/`、审计报告与 `SHA256SUMS`） |
-| [hardware/schematics/](hardware/schematics/) | V2 原理图导出（T1–T4 拓扑参考、T5 改版、T6、T7-2B 及仿真、T8） |
-| [hardware/modules-v2/](hardware/modules-v2/) | T1–T8 各单板冻结基线 Gerber、四层铜皮图、独立 BOM 与审计 JSON |
-| [bench-report/t1-t6-t8-20261223/](bench-report/t1-t6-t8-20261223/README.md) | T1–T6、T8 实板联调报告（含 `PAPER-BENCH-REPORT.md`）、20 份原始 JSON 与 4 组实测图表 |
-| [bench-report/t7-20261224/](bench-report/t7-20261224/README.md) | T7 移相实测报告、三档扫频 JSON/SVG 及 **59 张 DS1104Z 原始示波器截屏** |
-| [tools/bench/](tools/bench/README.md) | Python VISA 自动化台架脚本（DG1022U + DS1104Z + STM32）与 mock 单元测试 |
-| [firmware/f407-filter-test/](firmware/f407-filter-test/README.md) | STM32F407ZG 联调固件源码（ADC/DAC 实时环回、TIM1 测频、DAC 迟滞扫描） |
+| [hardware/combined-100x100/](hardware/combined-100x100/README.md) | `100 × 100 mm` 4-layer panel package: `.epro2` source, `T1-T8-Combined-Gerber.zip`, `INT`/`DIFF` BOM & CPL, `bom-update/` resistor substitutions, DFM/Gerber audits, `SHA256SUMS` |
+| [hardware/schematics/](hardware/schematics/) | V2 schematics (`T1–T4` filter reference, `T5`, `T6`, `T7-2B` + sim, `T8`) |
+| [hardware/modules-v2/](hardware/modules-v2/) | Individual `25 × 50 mm` frozen Gerber packages, 4-layer copper plots, BOMs, Gerber audits, and `T6/T7/T8` `spice-verification.json` |
+| [docs/PLAN.md](docs/PLAN.md) | V2 electrical specifications, component selection, and ADC settling analysis |
+| [docs/DESIGN-PROCESS.md](docs/DESIGN-PROCESS.md) | V1 → V2 engineering retrospective and 4-layer PCB rules |
+| [docs/接线速查.md](docs/接线速查.md) | Power-up, wiring, jumper settings, and [36-connector Pin-1 map](docs/T1-T8-接口定位.png) |
 
-**测试台架脚本自检（无需真机）：**
+**Fabrication note**: `INT` and `DIFF` variants share `T1-T8-Combined-Gerber.zip`. All 32 mounting holes are `Ø 2.70 mm` non-plated slots (`93.0 × 93.0 mm` outer pitch) sized for `M2.5` hardware (`≤ 4.7 mm` standoff hex flat).
+
+---
+
+## Raw Measurement Data
+
+| Path | Contents |
+|---|---|
+| [bench-report/t1-t6-t8-20261223/](bench-report/t1-t6-t8-20261223/README.md) | `T1–T6` & `T8` bench report (`README.md`, `PAPER-BENCH-REPORT.md`), 20 raw JSON measurement logs, and 4 summary plots (`.png` / `.svg`) |
+| [bench-report/t7-20261224/](bench-report/t7-20261224/README.md) | `T7` phase-shifter report, `LOW/MID/HIGH` 3-channel sweep JSON/SVG, pot log, and **59 raw DS1104Z oscilloscope PNG captures** |
+| [tools/bench/](tools/bench/README.md) | PyVISA automated testbench (`DG1022U` + `DS1104Z` + `STM32`) and mock test suite |
+| [firmware/f407-filter-test/](firmware/f407-filter-test/README.md) | `STM32F407ZG` firmware (ADC/DAC loopback, `TIM1` frequency counter, DAC hysteresis sweep) |
+
+### Reproduction
+
+Run the offline bench-script self-test (no laboratory instruments required):
+
 ```bash
 python3 tools/bench/test_bench_mock.py
 ```
 
-**制板与装配说明**：`hardware/combined-100x100/T1-T8-Combined-Gerber.zip` 为 4 层 `100 × 100 mm` 连续合板，INT/DIFF 共用 Gerber；32 颗安装孔均为 `Ø 2.70 mm` 无铜铣切孔（四角主孔心距 `93.0 × 93.0 mm`），适配 **`M2.5`** 螺丝与对边 `≤ 4.7 mm` 的铜柱/尼龙柱。上电前请先核对 [docs/接线速查.md](docs/接线速查.md)。
+For full hardware-in-the-loop measurements (`RIGOL DG1022U`, `RIGOL DS1104Z`, `STM32F407ZG`), follow [tools/bench/README.md](tools/bench/README.md), [firmware/f407-filter-test/README.md](firmware/f407-filter-test/README.md), and [docs/接线速查.md](docs/接线速查.md).
+
+---
+
+## Limitations
+
+- **Single-unit assembly & local defect**: Measurements cover one `INT`-build board (no board-to-board statistical spread). On `T1`, a local assembly short on `T1_LOCAL_3V3 / C116` disabled `OUT_ADC` (while `TPS7A2033` current limiting and `R108` kept `OUT_BIPOLAR` fully functional); repair and re-test are pending.
+- **Fixture & supply boundaries**: Sweeps used unscreened `±1%` C0G capacitors, `1×` BNC alligator leads (`~80–120 pF` capacitive load, visibly affecting `T3` `OFF` flatness `0.109 dB` / step rise time `1.03 µs` and `T5` `×1` `10 MHz` peaking), and a dual switching `±5 V` supply (`640–880 kHz` & `11–14 MHz` common-mode spikes narrowing comparator hysteresis on slow ramps).
+- **Remaining `[TBD]` bench items**: `T1` post-repair `OUT_ADC`; direct `10×`-probe `OUT_ADC` analog cutoff sweeps on `T1–T4`; `STM32` `2CH_STRESS` settling comparison; DMM-grade quiescent currents and `T6` `< 10 mV` DC offset; `T7` `HIGH` `1 MHz` fixed-frequency pot sweep; `T8` linear-supply hysteresis, `Ioff` power-off leakage, `5 V` hot-plug transient, and `DIFF` build.
+- **Attribution boundary**: Results reflect a coupled human + LLM-agent + deterministic-EDA workflow rather than an isolated autonomous-model benchmark.
+
+---
+
+## Citation
+
+If you use the hardware designs, automation scripts, firmware, or measurement dataset, please cite this repository using [CITATION.cff](CITATION.cff) (or GitHub's **"Cite this repository"** button):
+
+```bibtex
+@misc{qinyun_shiyu_ai_analog_pcb_bench_2026,
+  author       = {Qinyun-Shiyu},
+  title        = {AI-Assisted Analog Circuit and Four-Layer PCB Design: Physical Validation of Eight Signal Conditioning Modules},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Qinyun-Shiyu/ai-designed-analog-pcb-bench}},
+  note         = {Open-source 4-layer PCB designs, schematics, Gerber/BOM/CPL, PyVISA bench scripts, STM32 firmware, and raw measurement dataset}
+}
+```
