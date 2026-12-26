@@ -5,8 +5,8 @@ title: "AI-Assisted Analog Circuit and Four-Layer PCB Design: Physical Validatio
 # Replace entity author below with family-names, given-names, and orcid before Zenodo v1.0.0 release.
 authors:
   - name: "Qinyun-Shiyu"
-repository-code: "https://github.com/Qinyun-Shiyu/ai-designed-analog-pcb-bench"
-url: "https://github.com/Qinyun-Shiyu/ai-designed-analog-pcb-bench"
+repository-code: "https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench"
+url: "https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench"
 # Add license (e.g., CERN-OHL-S-2.0 / MIT / CC-BY-4.0), version, date-released, and doi upon publishing Release v1.0.0 with Zenodo.
 abstract: >-
   End-to-end physical validation of eight classic analog signal-conditioning

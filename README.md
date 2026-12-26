@@ -131,7 +131,7 @@ If you use the hardware designs, automation scripts, firmware, or measurement da
   author       = {Qinyun-Shiyu},
   title        = {AI-Assisted Analog Circuit and Four-Layer PCB Design: Physical Validation of Eight Signal Conditioning Modules},
   year         = {2026},
-  howpublished = {\url{https://github.com/Qinyun-Shiyu/ai-designed-analog-pcb-bench}},
+  howpublished = {\url{https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench}},
   note         = {Open-source 4-layer PCB designs, schematics, Gerber/BOM/CPL, PyVISA bench scripts, STM32 firmware, and raw measurement dataset}
 }
 ```
