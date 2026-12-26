@@ -1,0 +1,16 @@
+{
+  "name": "verified/ADC_F103_precision_ref3.3_vin-1.5",
+  "seconds": 0.24952981600017665,
+  "returncode": 0,
+  "sha256": "6ac572fd9421f2539685409a43aa3f6103f346255ae38370c4d47b35d0e73b45",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .25n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)",
+    "v(drv)",
+    "v(avdd)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "verified/T3_Bessel_step",
+  "seconds": 1.0837399930005631,
+  "returncode": 0,
+  "sha256": "619ac2975665d704c385b65e4939d919cbc211959a38cf287c077ac56bae94ce",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA365"
+  ],
+  "command": "tran 3.9999999999999994e-09 1e-05",
+  "signals": [
+    "v(src)",
+    "v(bipolar)",
+    "v(adc)",
+    "v(avdd)"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "bessel": {
+    "half_fc_dB": -0.7051173017268357,
+    "point625fc_dB": -1.1137781679012513,
+    "flat01dB_fraction": 0.1898575371148436
+  },
+  "monte_carlo": [
+    {
+      "tile": 1,
+      "family": "BW",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 9883.140920917504,
+      "p995_Hz": 10065.212284011941,
+      "min_Hz": 9869.381062235334,
+      "max_Hz": 10077.778416263754,
+      "fraction_outside_1p5pct": 0.0
+    },
+    {
+      "tile": 2,
+      "family": "BW",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 98837.58965738525,
+      "p995_Hz": 100637.94881359354,
+      "min_Hz": 98742.20382931526,
+      "max_Hz": 100747.25525351823,
+      "fraction_outside_1p5pct": 0.0
+    },
+    {
+      "tile": 3,
+      "family": "BW",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 497317.59857297584,
+      "p995_Hz": 506343.850610785,
+      "min_Hz": 496707.7303874248,
+      "max_Hz": 507208.33149316604,
+      "fraction_outside_1p5pct": 0.0
+    },
+    {
+      "tile": 4,
+      "family": "BW",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 988244.8062035401,
+      "p995_Hz": 1006427.4117802997,
+      "min_Hz": 986977.0112636616,
+      "max_Hz": 1007908.60409179,
+      "fraction_outside_1p5pct": 0.0
+    },
+    {
+      "tile": 1,
+      "family": "Bessel",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 9928.619617042277,
+      "p995_Hz": 10227.432902353758,
+      "min_Hz": 9902.248096172116,
+      "max_Hz": 10253.243889150326,
+      "fraction_outside_1p5pct": 0.1537
+    },
+    {
+      "tile": 2,
+      "family": "Bessel",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 99229.43844518595,
+      "p995_Hz": 102275.09929803491,
+      "min_Hz": 98893.01017377875,
+      "max_Hz": 102658.03323258297,
+      "fraction_outside_1p5pct": 0.1512
+    },
+    {
+      "tile": 3,
+      "family": "Bessel",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 496875.67858293187,
+      "p995_Hz": 511751.851384528,
+      "min_Hz": 495323.83960831794,
+      "max_Hz": 513166.3991815003,
+      "fraction_outside_1p5pct": 0.1856
+    },
+    {
+      "tile": 4,
+      "family": "Bessel",
+      "method": "analytic ideal independent uniform tolerances",
+      "samples": 10000,
+      "p005_Hz": 992506.5020717884,
+      "p995_Hz": 1022627.3772298591,
+      "min_Hz": 989336.2320479355,
+      "max_Hz": 1026016.3252896746,
+      "fraction_outside_1p5pct": 0.1547
+    }
+  ],
+  "seed": 20261110
+}

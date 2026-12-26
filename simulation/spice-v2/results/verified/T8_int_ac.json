@@ -1,0 +1,13 @@
+{
+  "name": "verified/T8_int_ac",
+  "seconds": 0.07498987399958423,
+  "returncode": 0,
+  "sha256": "084b16f78f9541c9b7f92260472af8454cb229ae814b176128dc3184d3ad9aed",
+  "models": [
+    "OPA1656"
+  ],
+  "command": "ac dec 150 10 100meg",
+  "signals": [
+    "v(out)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "verified/ADC_dc_ref3.3",
+  "seconds": 0.01291972099988925,
+  "returncode": 0,
+  "sha256": "85423c0a167354978cfc45607e2ab68541fd237817db2fbad812f51b6ac67b1c",
+  "models": [
+    "OPA365"
+  ],
+  "command": "dc Vin -1.5 1.5 .01",
+  "signals": [
+    "v(adc)",
+    "v(avdd)"
+  ]
+}

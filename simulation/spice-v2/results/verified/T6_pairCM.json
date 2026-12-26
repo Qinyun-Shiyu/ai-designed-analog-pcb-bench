@@ -1,0 +1,17 @@
+{
+  "name": "verified/T6_pairCM",
+  "seconds": 2.060311494999951,
+  "returncode": 0,
+  "sha256": "ca7a822f4e2bdac51492f335fa61b2a861a4ba2d847a207317a900b2df0d7870",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA1656",
+    "OPAx197"
+  ],
+  "command": "ac dec 180 100 10meg",
+  "signals": [
+    "v(core)",
+    "v(out)"
+  ]
+}

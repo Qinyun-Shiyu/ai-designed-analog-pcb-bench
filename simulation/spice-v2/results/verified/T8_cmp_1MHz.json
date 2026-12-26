@@ -1,0 +1,14 @@
+{
+  "name": "verified/T8_cmp_1MHz",
+  "seconds": 1.1849537459993371,
+  "returncode": 0,
+  "sha256": "6a19791cf1f6db3bc0a73f9fe5992b1c78dc5c53a6f73f7d09ae62c91cf34d46",
+  "models": [
+    "TLV3501"
+  ],
+  "command": "tran .2n 5u",
+  "signals": [
+    "v(src)",
+    "v(out)"
+  ]
+}

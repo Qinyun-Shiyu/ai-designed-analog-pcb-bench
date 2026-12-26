@@ -1,0 +1,234 @@
+[
+  {
+    "tile": 1,
+    "family": "BW",
+    "op_avdd_V": 3.294034666095273,
+    "op_adc_V": 1.648070429334084,
+    "bipolar": {
+      "fc_Hz": 10012.439648886939,
+      "fc_error_pct": 0.1243964888693938,
+      "flatness_to_half_fc_dB": 0.053553306828861585,
+      "at_half_fc_dB": -0.05496411368681033,
+      "group_delay_ripple_to_half_fc_pct": 12.839561764420342,
+      "recommended_filter_alias_fs_Hz": 100000,
+      "image1_attenuation_dB": 78.67472240153516,
+      "image2_attenuation_dB": 103.4800076405336
+    },
+    "adc": {
+      "fc_Hz": 10012.438418938264,
+      "fc_error_pct": 0.1243841893826314,
+      "flatness_to_half_fc_dB": 0.05355413040524722,
+      "at_half_fc_dB": -0.054964946413095614,
+      "group_delay_ripple_to_half_fc_pct": 12.834107624410807,
+      "recommended_filter_alias_fs_Hz": 100000,
+      "image1_attenuation_dB": 78.67480733657214,
+      "image2_attenuation_dB": 103.4803559111487
+    },
+    "step_overshoot_pct": 10.56058619720802,
+    "step_gain": 0.9990304240113455,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 1,
+    "family": "Bessel",
+    "op_avdd_V": 3.29403466613348,
+    "op_adc_V": 1.648070410282757,
+    "bipolar": {
+      "fc_Hz": 10015.887543981169,
+      "fc_error_pct": 0.15887543981170094,
+      "flatness_to_half_fc_dB": 0.6915267045162257,
+      "at_half_fc_dB": -0.7017977944768503,
+      "group_delay_ripple_to_half_fc_pct": 0.0302264011630279,
+      "recommended_filter_alias_fs_Hz": 100000,
+      "image1_attenuation_dB": 64.35019862533912,
+      "image2_attenuation_dB": 89.07014107146924
+    },
+    "adc": {
+      "fc_Hz": 10015.88432800737,
+      "fc_error_pct": 0.15884328007371717,
+      "flatness_to_half_fc_dB": 0.6915275280926159,
+      "at_half_fc_dB": -0.701798627203134,
+      "group_delay_ripple_to_half_fc_pct": 0.03019959150158453,
+      "recommended_filter_alias_fs_Hz": 100000,
+      "image1_attenuation_dB": 64.35028356037515,
+      "image2_attenuation_dB": 89.07048934208034
+    },
+    "step_overshoot_pct": 0.8735437065139174,
+    "step_gain": 0.9990354892970594,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 2,
+    "family": "BW",
+    "op_avdd_V": 3.294034666096266,
+    "op_adc_V": 1.648070428838998,
+    "bipolar": {
+      "fc_Hz": 100040.23127834329,
+      "fc_error_pct": 0.04023127834329454,
+      "flatness_to_half_fc_dB": 0.03562490157883686,
+      "at_half_fc_dB": 0.03389402230123274,
+      "group_delay_ripple_to_half_fc_pct": 14.458971174206281,
+      "recommended_filter_alias_fs_Hz": 800000,
+      "image1_attenuation_dB": 70.66743035151964,
+      "image2_attenuation_dB": 95.62436159570169
+    },
+    "adc": {
+      "fc_Hz": 100039.72508502314,
+      "fc_error_pct": 0.039725085023145645,
+      "flatness_to_half_fc_dB": 0.035603659041047245,
+      "at_half_fc_dB": 0.03386965821226272,
+      "group_delay_ripple_to_half_fc_pct": 14.39773597282486,
+      "recommended_filter_alias_fs_Hz": 800000,
+      "image1_attenuation_dB": 70.67267033128562,
+      "image2_attenuation_dB": 95.64683580080668
+    },
+    "step_overshoot_pct": 11.288414722839518,
+    "step_gain": 0.9990347704908049,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 2,
+    "family": "Bessel",
+    "op_avdd_V": 3.294034666133746,
+    "op_adc_V": 1.648070410150268,
+    "bipolar": {
+      "fc_Hz": 99995.99302447922,
+      "fc_error_pct": -0.004006975520776113,
+      "flatness_to_half_fc_dB": 0.7003309132641746,
+      "at_half_fc_dB": -0.7106962701451711,
+      "group_delay_ripple_to_half_fc_pct": 0.16660745764862075,
+      "recommended_filter_alias_fs_Hz": 800000,
+      "image1_attenuation_dB": 56.221396834841805,
+      "image2_attenuation_dB": 81.05088845174907
+    },
+    "adc": {
+      "fc_Hz": 99994.57108085725,
+      "fc_error_pct": -0.005428919142747013,
+      "flatness_to_half_fc_dB": 0.7003549528755917,
+      "at_half_fc_dB": -0.7107206342338855,
+      "group_delay_ripple_to_half_fc_pct": 0.1658570920432104,
+      "recommended_filter_alias_fs_Hz": 800000,
+      "image1_attenuation_dB": 56.22663681454854,
+      "image2_attenuation_dB": 81.07336265660645
+    },
+    "step_overshoot_pct": 0.7780206817085082,
+    "step_gain": 0.9990354956886456,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 3,
+    "family": "BW",
+    "op_avdd_V": 3.294034666148181,
+    "op_adc_V": 1.648070402952421,
+    "bipolar": {
+      "fc_Hz": 499617.35832474194,
+      "fc_error_pct": -0.07652833505160661,
+      "flatness_to_half_fc_dB": 0.03956518454142621,
+      "at_half_fc_dB": -0.04046546621965969,
+      "group_delay_ripple_to_half_fc_pct": 12.94618005838646,
+      "recommended_filter_alias_fs_Hz": 2400000,
+      "image1_attenuation_dB": 51.44098984178755,
+      "image2_attenuation_dB": 76.53181065801381
+    },
+    "adc": {
+      "fc_Hz": 499551.61586986604,
+      "fc_error_pct": -0.08967682602679661,
+      "flatness_to_half_fc_dB": 0.040124001900306856,
+      "at_half_fc_dB": -0.041031054382306836,
+      "group_delay_ripple_to_half_fc_pct": 12.67970695522083,
+      "recommended_filter_alias_fs_Hz": 2400000,
+      "image1_attenuation_dB": 51.48662932489146,
+      "image2_attenuation_dB": 76.75348439613785
+    },
+    "step_overshoot_pct": 10.675875246156197,
+    "step_gain": 0.9990340710432855,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 3,
+    "family": "Bessel",
+    "op_avdd_V": 3.294034666155663,
+    "op_adc_V": 1.6480703992215,
+    "bipolar": {
+      "fc_Hz": 500170.6170123631,
+      "fc_error_pct": 0.03412340247261891,
+      "flatness_to_half_fc_dB": 0.7013466716240946,
+      "at_half_fc_dB": -0.7099986109617279,
+      "group_delay_ripple_to_half_fc_pct": 0.15403847388596614,
+      "recommended_filter_alias_fs_Hz": 3600000,
+      "image1_attenuation_dB": 52.29312106598083,
+      "image2_attenuation_dB": 74.99353945155916
+    },
+    "adc": {
+      "fc_Hz": 499996.0762686637,
+      "fc_error_pct": -0.0007847462672572192,
+      "flatness_to_half_fc_dB": 0.7019054889817027,
+      "at_half_fc_dB": -0.7105641991230861,
+      "group_delay_ripple_to_half_fc_pct": 0.14993795169007326,
+      "recommended_filter_alias_fs_Hz": 3600000,
+      "image1_attenuation_dB": 52.40760706020122,
+      "image2_attenuation_dB": 75.57082659994279
+    },
+    "step_overshoot_pct": 0.773671610002446,
+    "step_gain": 0.9990359708297344,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 4,
+    "family": "BW",
+    "op_avdd_V": 3.294034666154605,
+    "op_adc_V": 1.648070399749431,
+    "bipolar": {
+      "fc_Hz": 1000645.2532034154,
+      "fc_error_pct": 0.06452532034153524,
+      "flatness_to_half_fc_dB": 0.0250620557556069,
+      "at_half_fc_dB": 0.02050008777668091,
+      "group_delay_ripple_to_half_fc_pct": 14.058867418313357,
+      "recommended_filter_alias_fs_Hz": 5000000,
+      "image1_attenuation_dB": 52.74196512909401,
+      "image2_attenuation_dB": 73.71654012035108
+    },
+    "adc": {
+      "fc_Hz": 1000134.9765973059,
+      "fc_error_pct": 0.013497659730576927,
+      "flatness_to_half_fc_dB": 0.02334131943487977,
+      "at_half_fc_dB": 0.018238846888129285,
+      "group_delay_ripple_to_half_fc_pct": 13.496563449018577,
+      "recommended_filter_alias_fs_Hz": 5000000,
+      "image1_attenuation_dB": 52.96363612463577,
+      "image2_attenuation_dB": 74.9347564972065
+    },
+    "step_overshoot_pct": 11.114407345775858,
+    "step_gain": 0.9990360654676446,
+    "step_ADC_connected": true
+  },
+  {
+    "tile": 4,
+    "family": "Bessel",
+    "op_avdd_V": 3.294034666158379,
+    "op_adc_V": 1.648070397867559,
+    "bipolar": {
+      "fc_Hz": 1000313.3073043881,
+      "fc_error_pct": 0.03133073043881662,
+      "flatness_to_half_fc_dB": 0.6951717163267965,
+      "at_half_fc_dB": -0.7054979948428525,
+      "group_delay_ripple_to_half_fc_pct": 0.012311830095842006,
+      "recommended_filter_alias_fs_Hz": 8000000,
+      "image1_attenuation_dB": 54.600867913110044,
+      "image2_attenuation_dB": 62.24092028877135
+    },
+    "adc": {
+      "fc_Hz": 998920.5660493119,
+      "fc_error_pct": -0.10794339506881023,
+      "flatness_to_half_fc_dB": 0.697400393664738,
+      "at_half_fc_dB": -0.7077592357288189,
+      "group_delay_ripple_to_half_fc_pct": 0.010351466821714004,
+      "recommended_filter_alias_fs_Hz": 8000000,
+      "image1_attenuation_dB": 55.30095767829396,
+      "image2_attenuation_dB": 66.39672258864584
+    },
+    "step_overshoot_pct": 0.8289289534228775,
+    "step_gain": 0.9990360299649028,
+    "step_ADC_connected": true
+  }
+]

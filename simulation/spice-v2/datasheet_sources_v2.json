@@ -1,0 +1,62 @@
+[
+  {
+    "part": "opa1656",
+    "url": "https://www.ti.com/lit/ds/symlink/opa1656.pdf",
+    "sha256": "4243b58e553e6f27274858637c596596dbb89bba94d05b44fedd32877d988e9d",
+    "bytes": 3302860
+  },
+  {
+    "part": "opa197",
+    "url": "https://www.ti.com/lit/ds/symlink/opa197.pdf",
+    "sha256": "27653a7d5e965cbb2d23f7998919ebd774efd5cd3e126b8f0881469ae91166fd",
+    "bytes": 2174683
+  },
+  {
+    "part": "opa365",
+    "url": "https://www.ti.com/lit/ds/symlink/opa365.pdf",
+    "sha256": "9a87d0790f4b118c78f8c2d81c1cd12298d5872fea272db93a419cd7b0084efa",
+    "bytes": 1484209
+  },
+  {
+    "part": "opa2810",
+    "url": "https://www.ti.com/lit/ds/symlink/opa2810.pdf",
+    "sha256": "6ee8a464a8f0bd03c16fc91e594a017d3c3956e6bf53c80e01611fb34876506d",
+    "bytes": 2627922
+  },
+  {
+    "part": "opa810",
+    "url": "https://www.ti.com/lit/ds/symlink/opa810.pdf",
+    "sha256": "74c61ac238989c94c1cf0d70da41bff6e167a590f86e06bae7cdd734d8fd26fa",
+    "bytes": 3406332
+  },
+  {
+    "part": "opa2690",
+    "url": "https://www.ti.com/lit/ds/symlink/opa2690.pdf",
+    "sha256": "5f242534c0830cbb62d0e10428d88e15815fb759083c8c145fb60154750ac065",
+    "bytes": 967592
+  },
+  {
+    "part": "tlv3501",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv3501.pdf",
+    "sha256": "fcfbeffce874629849fe7b2324fa40731a41453b587b8f50782f0ff42311b946",
+    "bytes": 1074854
+  },
+  {
+    "part": "tmux1511",
+    "url": "https://www.ti.com/lit/ds/symlink/tmux1511.pdf",
+    "sha256": "04291b41a68347fedbbb0776aa44f500eaca65f2ca3af0e022ee60d41c7b1e9f",
+    "bytes": 2548204
+  },
+  {
+    "part": "sn74lvc1g125",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
+    "sha256": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+    "bytes": 3056649
+  },
+  {
+    "part": "tps7a20",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "sha256": "3b7c1495906b88f48223f21a9bba1aad2f1d90a673fc3394aa6b5b5ece52ff53",
+    "bytes": 8987703
+  }
+]

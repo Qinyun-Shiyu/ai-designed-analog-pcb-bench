@@ -1,0 +1,64 @@
+{
+  "valid_SPICE_cases": 758,
+  "cases_by_section": {
+    "filters": 296,
+    "t5": 7,
+    "t6": 96,
+    "t7": 141,
+    "t8": 7,
+    "adc": 207,
+    "numerical": 4
+  },
+  "saved_numerical_rows": 1934498,
+  "raw_data_bytes": 189405128,
+  "sum_process_wall_seconds": 594.2476157520287,
+  "median_process_seconds": 0.6437823369997204,
+  "max_process_seconds": 5.903023924999616,
+  "criteria": {
+    "filter_cutoff_nominal": true,
+    "filter_cutoff_tested_tolerances": true,
+    "BW_flatness_tested_tolerances": true,
+    "Bessel_magnitude_delay": true,
+    "Bessel_step_overshoot": true,
+    "T5_x100_BW_and_flatness": true,
+    "T6_defined_matching_corners": true,
+    "T7_amplitude_span": true,
+    "T7_reaches_180": true,
+    "T7_independent_knobs_span": true,
+    "T8_typical_hysteresis": true,
+    "ADC_precision_nominal_12bit": true,
+    "ADC_precision_tested_passive_supply_temp_corners": true,
+    "numerical_convergence_crosscheck": true
+  },
+  "model_hashes": {
+    "OPA1656": {
+      "file": "SBOMAW6/OPA1656.LIB",
+      "sha256": "9847ed60c62e792ee6f1c84899278a3c11ce71a6d21804bdd88f51199f1ba055"
+    },
+    "OPA2690": {
+      "file": "SBOM521/OPA2690.lib",
+      "sha256": "525f961cf62cbca0d56c680a43efa63f8d6c6b08bc5774a09b52b42c87668ecf"
+    },
+    "OPA2810": {
+      "file": "SBOMB78/opa2810_a.lib",
+      "sha256": "b451809e282c4ce4010fbcfe1faa5541b7d1fdbe066c95547d5effc225256754"
+    },
+    "OPA365": {
+      "file": "SBOC133/OPA365.lib",
+      "sha256": "cc95b072dc92d3730f2d8c292a6657273d5007ceaaa62f7f504d2256ac722fc8"
+    },
+    "OPA810": {
+      "file": "SBOMB73/opa810_a.lib",
+      "sha256": "5d50aba881078eb8ed3c47933df4a94d4a64d0cfb7ff67301ad6ef41efe982a2"
+    },
+    "OPAx197": {
+      "file": "SBOMA34/OPAx197.LIB",
+      "sha256": "fc5b020e63346e511bd808bf41c856b0150b000bcf8a41fe00eeececb1f422a5"
+    },
+    "TLV3501": {
+      "file": "SBOMBU5/tlv3501.lib",
+      "sha256": "4e4345dc2929ee91a99a0b5437369c32b3817e9c8673a7ae90310d5485a81ba9"
+    }
+  },
+  "claimed_hardware_signoff": false
+}

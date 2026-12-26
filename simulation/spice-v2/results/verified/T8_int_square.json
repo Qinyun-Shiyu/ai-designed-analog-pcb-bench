@@ -1,0 +1,14 @@
+{
+  "name": "verified/T8_int_square",
+  "seconds": 2.744284281000546,
+  "returncode": 0,
+  "sha256": "df639960184c836f554c8418157bf326382a491e0e6cc7702a62b46088f9b3d5",
+  "models": [
+    "OPA1656"
+  ],
+  "command": "tran 100n 1m",
+  "signals": [
+    "v(src)",
+    "v(out)"
+  ]
+}

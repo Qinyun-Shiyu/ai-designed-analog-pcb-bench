@@ -1,0 +1,14 @@
+{
+  "name": "verified/NUM_H7_long_assumed_R2000",
+  "seconds": 0.5025630179998188,
+  "returncode": 0,
+  "sha256": "230700b587661c69f1522f60a2f387977a85cd6136eb9aacf7e4e39c19f8163f",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .1n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "verified/T2_Bessel_step",
+  "seconds": 1.4421661329997733,
+  "returncode": 0,
+  "sha256": "3848d15803c44ad0617aa6345aaf9a9555da3e34c245ac48af1ec91b4096b10d",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA365"
+  ],
+  "command": "tran 2e-08 5e-05",
+  "signals": [
+    "v(src)",
+    "v(bipolar)",
+    "v(adc)",
+    "v(avdd)"
+  ]
+}

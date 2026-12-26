@@ -1,0 +1,16 @@
+{
+  "name": "verified/T8_cmp_unipolar",
+  "seconds": 5.139932844999748,
+  "returncode": 0,
+  "sha256": "083ed0251394ec5e6e1543daeed642ecf03dd9e0640d5a570ec0d39b8746686b",
+  "models": [
+    "TLV3501"
+  ],
+  "command": "tran 5n 201u",
+  "signals": [
+    "v(src)",
+    "v(out)",
+    "v(p)",
+    "v(n)"
+  ]
+}

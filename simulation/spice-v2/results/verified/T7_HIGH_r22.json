@@ -1,0 +1,15 @@
+{
+  "name": "verified/T7_HIGH_r22",
+  "seconds": 0.046637057999760145,
+  "returncode": 0,
+  "sha256": "deed40f12ea324874d23cf97e07df5ffb277bbefa9b4c769c23f046ef1b9556e",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "ac dec 180 1 10meg",
+  "signals": [
+    "v(out)"
+  ]
+}

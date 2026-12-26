@@ -1,0 +1,57 @@
+verified/T7_HIGH_r22
+.include "/workspace/analog-suite-v2/models/SBOM521/OPA2690.lib"
+.include "/workspace/analog-suite-v2/models/SBOMB78/opa2810_a.lib"
+.include "/workspace/analog-suite-v2/models/SBOMB73/opa810_a.lib"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+
+.subckt FAST p n vp vm out
+Xmain p n out vp vm OPA2810
+.ends FAST
+.subckt FASTBUF p n vp vm out
+Xmain p n out vp vm OPA810
+.ends FASTBUF
+
+.subckt PHASEAMP p n vp vm out
+Xmain p n vp vm out vp OPA2690
+.ends PHASEAMP
+Vpos vp 0 4.7
+Vneg vm 0 -4.7
+Vin src 0 dc 0 ac 1
+Rsource src jack 50
+Rbias jack 0 100k
+Rprotect jack inp 470
+Dhi inp vp CLAMP
+Dlo vm inp CLAMP
+.model CLAMP D(Is=1n N=1.1 Cjo=1.5p Rs=2 Bv=70)
+Xbuf inp buf vp vm buf FASTBUF
+Rt1 buf p1 1591.5494309189535
+Ct1 p1 0 1e-09
+Cpp1 p1 0 1e-12
+Rin1 buf n1 200
+Rf1 s1 n1 200
+Cpn1 n1 0 1e-12
+X1 p1 n1 vp vm s1 PHASEAMP
+Rt2 s1 p2 1591.5494309189535
+Ct2 p2 0 1e-09
+Cpp2 p2 0 1e-12
+Rin2 s1 n2 200
+Rf2 s2 n2 200
+Cpn2 n2 0 1e-12
+X2 p2 n2 vp vm s2 PHASEAMP
+Rout s2 out 47
+Rload out 0 100k
+Cload out 0 10p
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+ac dec 180 1 10meg
+wrdata /workspace/analog-suite-v2/results/verified/T7_HIGH_r22.dat v(out)
+quit
+.endc
+.end

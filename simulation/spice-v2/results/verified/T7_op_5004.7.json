@@ -1,0 +1,16 @@
+{
+  "name": "verified/T7_op_5004.7",
+  "seconds": 0.021065818999886687,
+  "returncode": 0,
+  "sha256": "0d21d176875318fb54caad438d288323ed5b4ab9409043afd2ee39c276d97717",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "op",
+  "signals": [
+    "v(s1)",
+    "v(s2)"
+  ]
+}

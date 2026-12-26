@@ -1,0 +1,91 @@
+tile,assembly,reference,value_or_part,tolerance,quantity,footprint,note
+T1,BW,R1A,1.21 kΩ,0.1%,1,0805,Replaces V1 value
+T1,BW,R2A,3.16 kΩ,0.1%,1,0805,Replaces V1 value
+T1,BW,Cf1,10 nF,0.5% actual selected,1,0805,Replaces V1 value
+T1,BW,Cg1,6.8 nF,0.5% actual selected,1,0805,Replaces V1 value
+T1,BW,R1B,2.67 kΩ,0.1%,1,0805,Replaces V1 value
+T1,BW,R2B,9.31 kΩ,0.1%,1,0805,Replaces V1 value
+T1,BW,Cf2,10 nF,0.5% actual selected,1,0805,Replaces V1 value
+T1,BW,Cg2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T2,BW,R1A,1.21 kΩ,0.1%,1,0805,Replaces V1 value
+T2,BW,R2A,3.09 kΩ,0.1%,1,0805,Replaces V1 value
+T2,BW,Cf1,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T2,BW,Cg1,680 pF,0.5% actual selected,1,0805,Replaces V1 value
+T2,BW,R1B,2.74 kΩ,0.1%,1,0805,Replaces V1 value
+T2,BW,R2B,9.09 kΩ,0.1%,1,0805,Replaces V1 value
+T2,BW,Cf2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T2,BW,Cg2,100 pF,0.5% actual selected,1,0805,Replaces V1 value
+T3,BW,R1A,232 Ω,0.1%,1,0805,Replaces V1 value
+T3,BW,R2A,634 Ω,0.1%,1,0805,Replaces V1 value
+T3,BW,Cf1,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T3,BW,Cg1,680 pF,0.5% actual selected,1,0805,Replaces V1 value
+T3,BW,R1B,536 Ω,0.1%,1,0805,Replaces V1 value
+T3,BW,R2B,1.82 kΩ,0.1%,1,0805,Replaces V1 value
+T3,BW,Cf2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T3,BW,Cg2,100 pF,0.5% actual selected,1,0805,Replaces V1 value
+T4,BW,R1A,118 Ω,0.1%,1,0805,Replaces V1 value
+T4,BW,R2A,309 Ω,0.1%,1,0805,Replaces V1 value
+T4,BW,Cf1,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T4,BW,Cg1,680 pF,0.5% actual selected,1,0805,Replaces V1 value
+T4,BW,R1B,261 Ω,0.1%,1,0805,Replaces V1 value
+T4,BW,R2B,931 Ω,0.1%,1,0805,Replaces V1 value
+T4,BW,Cf2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T4,BW,Cg2,100 pF,0.5% actual selected,1,0805,Replaces V1 value
+T1,Bessel,R1A,768 Ω,0.1%,1,0805,Replaces V1 value
+T1,Bessel,R2A,2.37 kΩ,0.1%,1,0805,Replaces V1 value
+T1,Bessel,Cf1,10 nF,0.5% actual selected,1,0805,Replaces V1 value
+T1,Bessel,Cg1,6.8 nF,0.5% actual selected,1,0805,Replaces V1 value
+T1,Bessel,R1B,1.18 kΩ,0.1%,1,0805,Replaces V1 value
+T1,Bessel,R2B,2.55 kΩ,0.1%,1,0805,Replaces V1 value
+T1,Bessel,Cf2,10 nF,0.5% actual selected,1,0805,Replaces V1 value
+T1,Bessel,Cg2,3.3 nF,0.5% actual selected,1,0805,Replaces V1 value
+T2,Bessel,R1A,768 Ω,0.1%,1,0805,Replaces V1 value
+T2,Bessel,R2A,2.37 kΩ,0.1%,1,0805,Replaces V1 value
+T2,Bessel,Cf1,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T2,Bessel,Cg1,680 pF,0.5% actual selected,1,0805,Replaces V1 value
+T2,Bessel,R1B,1.18 kΩ,0.1%,1,0805,Replaces V1 value
+T2,Bessel,R2B,2.49 kΩ,0.1%,1,0805,Replaces V1 value
+T2,Bessel,Cf2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T2,Bessel,Cg2,330 pF,0.5% actual selected,1,0805,Replaces V1 value
+T3,Bessel,R1A,154 Ω,0.1%,1,0805,Replaces V1 value
+T3,Bessel,R2A,475 Ω,0.1%,1,0805,Replaces V1 value
+T3,Bessel,Cf1,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T3,Bessel,Cg1,680 pF,0.5% actual selected,1,0805,Replaces V1 value
+T3,Bessel,R1B,232 Ω,0.1%,1,0805,Replaces V1 value
+T3,Bessel,R2B,499 Ω,0.1%,1,0805,Replaces V1 value
+T3,Bessel,Cf2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T3,Bessel,Cg2,330 pF,0.5% actual selected,1,0805,Replaces V1 value
+T4,Bessel,R1A,76.8 Ω,0.1%,1,0805,Replaces V1 value
+T4,Bessel,R2A,237 Ω,0.1%,1,0805,Replaces V1 value
+T4,Bessel,Cf1,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T4,Bessel,Cg1,680 pF,0.5% actual selected,1,0805,Replaces V1 value
+T4,Bessel,R1B,113 Ω,0.1%,1,0805,Replaces V1 value
+T4,Bessel,R2B,255 Ω,0.1%,1,0805,Replaces V1 value
+T4,Bessel,Cf2,1 nF,0.5% actual selected,1,0805,Replaces V1 value
+T4,Bessel,Cg2,330 pF,0.5% actual selected,1,0805,Replaces V1 value
+T1-T4,all,U_FLT,OPA2810IDR,,4,SOIC-8,Replace OPA1656
+"T1-T4,T7",all,U_BUF,OPA810IDBVR,,5,SOT-23-5,Replace OPA1655
+T1-T4,all,U_ADC,OPA365AIDBVR,,4,SOT-23-5,499 ohm input; feedback by VREF
+"T1-T4,T8",all,U_LDO,TPS7A2033PDBVR,1.5% max,5,SOT-23-5,Independent local 3.3 V
+T1-T4,all,U_ISO,TMUX1511PWR,,4,TSSOP-14,"MCU-powered, enable pulldown"
+T1-T4,all,Rpower,1 ohm,1%,4,0805,22uF+100nF
+T1-T4,all,Riso,100 ohm,1%,4,0805,Before isolation switch
+T1-T4,all,Cbucket,100 pF,1%,4,0805 C0G,After isolation switch
+T1-T4,all,Rbleed_ADC,100 kohm,1%,4,0805,After isolation switch
+T5,all,U5,OPA2810IDR,,1,SOIC-8,1.8k/200 x10; hard-short feedback x1
+T6,all,U6_BUF/GAIN,OPA2810IDR,,3,SOIC-8,4 buffers+output amplifier
+T6,all,U6_CORE,OPA1656IDR,,1,SOIC-8,R607 deleted; unused amp follows ground
+T6,all,U6_OFS,OPA197IDBVR,,1,SOT-23-5,Buffer bounded offset pot
+T6,all,R601-R606,330 ohm,0.01% max relative spread,6,0805 / matched network,Do not substitute independent 0.1%
+T6,all,Ccomp,1.3 pF,C0G; trim on board,1,0805,Plus input to ground
+T7,all,U7,OPA2690IDR,,1,SOIC-8,Model DIS tied to +rail; no physical DIS pin
+T7,all,RV7A/B,5 kohm multi-turn,,2,3296W-1-502LF,Wiper tied to end; series 4.7 ohm
+T7,LOW,Ct1/Ct2,470 nF,"film, phase calibrated",2,Film footprint,Do not require 0805 C0G
+T7,MID,Ct1/Ct2,22 nF,C0G/film,2,0805 or selected film,
+T7,HIGH,Ct1/Ct2,1 nF,C0G,2,0805,
+T7,FINE,Ct1/Ct2,100 pF,C0G,2,0805,
+T7,all,Rin/Rfb,200 ohm,0.01% relative,4,0805,Matched bridge
+T8,all,U8_CMP,TLV3501AIDBVR,,1,SOT-23-6,Correct physical pinout in PLAN.md
+T8,bipolar,Rhyst,60.4 kohm,0.1%,1,0805,Select together with input reference branch
+T8,unipolar,Rhyst,27.4 kohm,0.1%,1,0805,Disconnect negative-input reference resistor
+T8,MCU output,U8_ISO,SN74LVC1G125DBVR,Ioff support,1,SOT-23-5,MCU-powered; OUT_LOCAL separate

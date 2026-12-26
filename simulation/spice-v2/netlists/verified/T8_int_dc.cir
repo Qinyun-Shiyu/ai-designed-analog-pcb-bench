@@ -1,0 +1,35 @@
+verified/T8_int_dc
+.include "/workspace/analog-suite-v2/models/SBOMAW6/OPA1656.LIB"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+Vpos vp 0 4.7
+Vneg vm 0 -4.7
+Vin src 0 0
+Rsource src jack 50
+Rbias jack 0 100k
+Rprotect jack inp 470
+Dhi inp vp CLAMP
+Dlo vm inp CLAMP
+.model CLAMP D(Is=1n N=1.1 Cjo=1.5p Rs=2 Bv=70)
+Xbuf inp buf vp vm buf OPA1656
+Rin buf n 10k
+Cfb outpre n 1n
+Rbleed outpre n 100k
+Xint 0 n vp vm outpre OPA1656
+Cpcb n 0 1p
+Rout outpre out 47
+Rload out 0 100k
+Cload out 0 10p
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+dc Vin -.3 .3 .005
+wrdata /workspace/analog-suite-v2/results/verified/T8_int_dc.dat v(out)
+quit
+.endc
+.end

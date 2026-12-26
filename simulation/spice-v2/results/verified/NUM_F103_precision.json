@@ -1,0 +1,14 @@
+{
+  "name": "verified/NUM_F103_precision",
+  "seconds": 0.6285441930003799,
+  "returncode": 0,
+  "sha256": "3beaf16f726316495f869ffc4daba603557702bc4101b1db7897d415a4fdc42a",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .1n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "verified/T1_BW_tol10",
+  "seconds": 4.016308634000779,
+  "returncode": 0,
+  "sha256": "1bf57a633b7404ba19bb1db2713b5b27ec6a58fd7380bc258b64121731eed6b5",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA365"
+  ],
+  "command": "ac dec 160 100.0 80000.0",
+  "signals": [
+    "v(bipolar)",
+    "v(adc)"
+  ]
+}

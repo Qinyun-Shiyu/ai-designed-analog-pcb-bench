@@ -1,0 +1,16 @@
+{
+  "name": "verified/ADC_H7_long_assumed_R2000_ref3.3_vin1.5",
+  "seconds": 1.2349013439998089,
+  "returncode": 0,
+  "sha256": "c2bf9364c602a5701dce21a551832db75e53a4102ea0364aa9611b1b078cd787",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .25n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)",
+    "v(drv)",
+    "v(avdd)"
+  ]
+}

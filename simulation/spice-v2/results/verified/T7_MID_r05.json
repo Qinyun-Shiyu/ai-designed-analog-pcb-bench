@@ -1,0 +1,15 @@
+{
+  "name": "verified/T7_MID_r05",
+  "seconds": 0.04693012500047189,
+  "returncode": 0,
+  "sha256": "5c18010baef201db7eecdba5ab74614956f22f4ef3ebcd7903796fea4de8043c",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "ac dec 180 1 10meg",
+  "signals": [
+    "v(out)"
+  ]
+}

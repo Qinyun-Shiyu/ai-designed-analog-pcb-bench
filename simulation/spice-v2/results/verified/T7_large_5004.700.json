@@ -1,0 +1,16 @@
+{
+  "name": "verified/T7_large_5004.700",
+  "seconds": 2.47773456700088,
+  "returncode": 0,
+  "sha256": "2f17ba4ebbdee7e8c582ad5f15a02fb5a62ff20d9be023dad2305e1acaab354f",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "tran .25n 8u",
+  "signals": [
+    "v(src)",
+    "v(out)"
+  ]
+}

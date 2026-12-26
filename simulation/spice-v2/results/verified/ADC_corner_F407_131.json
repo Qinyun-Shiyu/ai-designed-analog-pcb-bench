@@ -1,0 +1,15 @@
+{
+  "name": "verified/ADC_corner_F407_131",
+  "seconds": 0.1015032280001833,
+  "returncode": 0,
+  "sha256": "8f79522315a3212ca7e9f6648d8200a8d1f090ab43e95b438488b1d74363496c",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .5n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)",
+    "v(avdd)"
+  ]
+}

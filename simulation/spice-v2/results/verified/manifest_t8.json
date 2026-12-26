@@ -1,0 +1,9 @@
+[
+  "T8_cmp_1MHz",
+  "T8_cmp_bipolar",
+  "T8_cmp_unipolar",
+  "T8_diff_ac",
+  "T8_int_ac",
+  "T8_int_dc",
+  "T8_int_square"
+]

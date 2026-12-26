@@ -1,0 +1,16 @@
+{
+  "name": "verified/T3_Bessel_tol15",
+  "seconds": 0.7052230490007787,
+  "returncode": 0,
+  "sha256": "02e3893901bca8e8a40b1ab2ee58c642f7f3f3f096aaff8f49de7d944fd5615a",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA365"
+  ],
+  "command": "ac dec 160 5000.0 4000000.0",
+  "signals": [
+    "v(bipolar)",
+    "v(adc)"
+  ]
+}

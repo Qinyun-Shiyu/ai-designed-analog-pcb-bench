@@ -1,0 +1,24 @@
+[
+  {
+    "part": "OPA2810",
+    "model_url": "https://www.ti.com/lit/zip/SBOMB78",
+    "sha256": "ea61859088240665748b49e4e0591b18b710c29c8e9f3d8086fd74db44c5f124",
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/opa2810.pdf"
+  },
+  {
+    "part": "OPA810",
+    "model_url": "https://www.ti.com/lit/zip/SBOMB73",
+    "sha256": "bee7ec13330e01d291d3e05c3b703647af276f3b174a51d40680d36905c4a0a0",
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/opa810.pdf"
+  },
+  {
+    "part": "OPA2690",
+    "model_url": "https://www.ti.com/lit/zip/SBOM520",
+    "sha256": "9ce947e7a8d7b990843b6dc281759c9fff27ed92e8ab150e378100edd301cf8c"
+  },
+  {
+    "part": "OPA2690",
+    "model_url": "https://www.ti.com/lit/zip/SBOM521",
+    "sha256": "6efcd27f4beec69159b0a81f2390f06e3729ed20f5fead1769360cfc9076f7e1"
+  }
+]

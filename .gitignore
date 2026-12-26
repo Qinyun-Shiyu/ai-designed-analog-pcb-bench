@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Firmware build output
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Bench run output (publish curated results under bench-report/ instead)
+evidence/
+bench-*/screenshots-tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

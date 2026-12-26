@@ -1,0 +1,2690 @@
+[
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017367977144848067,
+    "phase_relative_zero_deg": -0.31827350032861884
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.01736881462065581,
+    "phase_relative_zero_deg": -3.182533006881767
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017389037788430328,
+    "phase_relative_zero_deg": -15.888427565624971
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017370742047477006,
+    "phase_relative_zero_deg": -0.4254746063927951
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017373272491010196,
+    "phase_relative_zero_deg": -4.254262947065416
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017434112794154005,
+    "phase_relative_zero_deg": -21.213294240531173
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.01737443990800399,
+    "phase_relative_zero_deg": -0.5688039236933372
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017379346574570215,
+    "phase_relative_zero_deg": -5.68688438582192
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017496515278173183,
+    "phase_relative_zero_deg": -28.29603586641379
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.01737938603566266,
+    "phase_relative_zero_deg": -0.7604368289627371
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017387668757138066,
+    "phase_relative_zero_deg": -7.601608655423509
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017583110672378725,
+    "phase_relative_zero_deg": -37.67937015675449
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.01738600267782275,
+    "phase_relative_zero_deg": -1.0166514200716317
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.017399148843293265,
+    "phase_relative_zero_deg": -10.159921904335574
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.017702933360675476,
+    "phase_relative_zero_deg": -50.02383759639457
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.017394855574615946,
+    "phase_relative_zero_deg": -1.3592103961496689
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.017415113688009142,
+    "phase_relative_zero_deg": -13.576363147072344
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.01786656573674498,
+    "phase_relative_zero_deg": -66.06912955169915
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017406703181097365,
+    "phase_relative_zero_deg": -1.8172075373058554
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.01743751991793552,
+    "phase_relative_zero_deg": -18.134518110716872
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.018083169144997413,
+    "phase_relative_zero_deg": -86.5067969566233
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.01742256308064529,
+    "phase_relative_zero_deg": -2.429533810363138
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.01746927139911602,
+    "phase_relative_zero_deg": -24.20584425898601
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.01835330500725624,
+    "phase_relative_zero_deg": -111.70667407005259
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.017443801709993174,
+    "phase_relative_zero_deg": -3.248168218953176
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.01751466443134388,
+    "phase_relative_zero_deg": -32.268922929413044
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.018658330907221157,
+    "phase_relative_zero_deg": -141.30017373506263
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.01747225569815163,
+    "phase_relative_zero_deg": -4.342562500537272
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.017579923455311567,
+    "phase_relative_zero_deg": -42.92187428814223
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.01895550576297483,
+    "phase_relative_zero_deg": -173.82598172796222
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 67.72550769867887,
+    "R2_ohm": 67.72550769867887,
+    "gain_dB": -0.01747851990461602,
+    "phase_relative_zero_deg": -4.583144283572158
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 67.72550769867887,
+    "R2_ohm": 67.72550769867887,
+    "gain_dB": -0.01759487682371555,
+    "phase_relative_zero_deg": -45.2406398366696
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 67.72550769867887,
+    "R2_ohm": 67.72550769867887,
+    "gain_dB": -0.019005493976328034,
+    "phase_relative_zero_deg": -180.00337065338934
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.017510395804778013,
+    "phase_relative_zero_deg": -5.805467192959242
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.017673586617337433,
+    "phase_relative_zero_deg": -56.87036196959064
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.019192829684057083,
+    "phase_relative_zero_deg": -206.85438033188285
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017561547435042502,
+    "phase_relative_zero_deg": -7.760634479060761
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017805999156422347,
+    "phase_relative_zero_deg": -74.85549363049095
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.01933877819876712,
+    "phase_relative_zero_deg": -237.76965600914625
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.01763018360656443,
+    "phase_relative_zero_deg": -10.372910491456272
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.017986350237928488,
+    "phase_relative_zero_deg": -97.46560182306393
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.019397205676192474,
+    "phase_relative_zero_deg": -264.6984204620333
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.017722303290306166,
+    "phase_relative_zero_deg": -13.861238241105102
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.01821550558290736,
+    "phase_relative_zero_deg": -124.78795111213553
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.019394656310127545,
+    "phase_relative_zero_deg": -286.89166477363153
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.017845889563339563,
+    "phase_relative_zero_deg": -18.514882595642202
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.018476361174016766,
+    "phase_relative_zero_deg": -155.97828246404097
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.01935996957700563,
+    "phase_relative_zero_deg": -304.49757065514274
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 338.62753849339435,
+    "R2_ohm": 338.62753849339435,
+    "gain_dB": -0.01796135466513018,
+    "phase_relative_zero_deg": -22.84209509653753
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 338.62753849339435,
+    "R2_ohm": 338.62753849339435,
+    "gain_dB": -0.01866511061121145,
+    "phase_relative_zero_deg": -179.99875206612168
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 338.62753849339435,
+    "R2_ohm": 338.62753849339435,
+    "gain_dB": -0.019326709804577385,
+    "phase_relative_zero_deg": -314.76075244230486
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.018011381959585966,
+    "phase_relative_zero_deg": -24.712403322344155
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.01873170368263678,
+    "phase_relative_zero_deg": -189.07265172643068
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.019313750479136145,
+    "phase_relative_zero_deg": -318.1291822098408
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.018231935922419614,
+    "phase_relative_zero_deg": -32.94074177812747
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.01894007965860691,
+    "phase_relative_zero_deg": -221.4306856731561
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.019267514125898815,
+    "phase_relative_zero_deg": -328.5298344741502
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.018522862334838307,
+    "phase_relative_zero_deg": -43.806632912168745
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.019079313621379476,
+    "phase_relative_zero_deg": -250.68363832075568
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.01922643604036907,
+    "phase_relative_zero_deg": -336.3974535226073
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.01889888186378083,
+    "phase_relative_zero_deg": -58.02173521369202
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.019153588027216225,
+    "phase_relative_zero_deg": -275.47017814023224
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.019192116476151114,
+    "phase_relative_zero_deg": -342.3196749137054
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019366755062487053,
+    "phase_relative_zero_deg": -76.3242150998558
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019181601341763277,
+    "phase_relative_zero_deg": -295.50365121979735
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019164418189367826,
+    "phase_relative_zero_deg": -346.76506994160394
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.019910791993951793,
+    "phase_relative_zero_deg": -99.27985333771417
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.019182782538122854,
+    "phase_relative_zero_deg": -311.19714452891066
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.01914249208834826,
+    "phase_relative_zero_deg": -350.0966511895637
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.020474105608579117,
+    "phase_relative_zero_deg": -126.9227701537766
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.019171116983856793,
+    "phase_relative_zero_deg": -323.2549269949447
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.01912528982542909,
+    "phase_relative_zero_deg": -352.5912750808639
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.020953672708130273,
+    "phase_relative_zero_deg": -158.3285017762259
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.01915484848948187,
+    "phase_relative_zero_deg": -332.41321355938345
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.01911179355942673,
+    "phase_relative_zero_deg": -354.4582718644403
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 3386.2753849339438,
+    "R2_ohm": 3386.2753849339438,
+    "gain_dB": -0.02116665142287911,
+    "phase_relative_zero_deg": -179.99723374706141
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 3386.2753849339438,
+    "R2_ohm": 3386.2753849339438,
+    "gain_dB": -0.019143819804759293,
+    "phase_relative_zero_deg": -337.1573632670826
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 3386.2753849339438,
+    "R2_ohm": 3386.2753849339438,
+    "gain_dB": -0.01910452427911683,
+    "phase_relative_zero_deg": -355.4182549814758
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.021236950465781747,
+    "phase_relative_zero_deg": -191.46081612930644
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.01913816188786127,
+    "phase_relative_zero_deg": -339.3229922004243
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.01910110162382368,
+    "phase_relative_zero_deg": -355.85515773296686
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 100,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.02127087718399724,
+    "phase_relative_zero_deg": -223.66500473830533
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 1000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.01912283671770907,
+    "phase_relative_zero_deg": -344.51650258403487
+  },
+  {
+    "band": "LOW",
+    "frequency_Hz": 5000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.019092445232114875,
+    "phase_relative_zero_deg": -356.9001436029991
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017367473494101136,
+    "phase_relative_zero_deg": -0.2979765869362209
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017353298822107132,
+    "phase_relative_zero_deg": -1.4898451445168839
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.015897280467260688,
+    "phase_relative_zero_deg": -14.878565563099684
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017370263387115316,
+    "phase_relative_zero_deg": -0.3983412971681692
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017357081516726075,
+    "phase_relative_zero_deg": -1.991634834025265
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.01600738287626901,
+    "phase_relative_zero_deg": -19.86812015498375
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017373994520237787,
+    "phase_relative_zero_deg": -0.5325302963730226
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.01736216437502738,
+    "phase_relative_zero_deg": -2.6625051500776316
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.016157792658379605,
+    "phase_relative_zero_deg": -26.509095597602457
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017378984886806306,
+    "phase_relative_zero_deg": -0.7119425769412019
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017369005103599434,
+    "phase_relative_zero_deg": -3.559396412979963
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.016363290924573035,
+    "phase_relative_zero_deg": -35.317056724429
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.017385660237460795,
+    "phase_relative_zero_deg": -0.951818302110172
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.01737823042580799,
+    "phase_relative_zero_deg": -4.7583795661682675
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.016642729984541804,
+    "phase_relative_zero_deg": -46.927244240242764
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.01739459085323588,
+    "phase_relative_zero_deg": -1.2725326835607034
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.017390703820339973,
+    "phase_relative_zero_deg": -6.361021323350215
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.017017374923703633,
+    "phase_relative_zero_deg": -62.0685882060663
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.01740654100647416,
+    "phase_relative_zero_deg": -1.7013250005792677
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017407623255279895,
+    "phase_relative_zero_deg": -8.502780560646574
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017504397440177236,
+    "phase_relative_zero_deg": -81.4617529283301
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.017422535626919283,
+    "phase_relative_zero_deg": -2.274608137494468
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.01743066286836856,
+    "phase_relative_zero_deg": -11.36396325702287
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.018101805324882075,
+    "phase_relative_zero_deg": -105.58253598352151
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.017443950243131473,
+    "phase_relative_zero_deg": -3.041051242015689
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.01746217727846661,
+    "phase_relative_zero_deg": -15.18372594622854
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.018766116368259856,
+    "phase_relative_zero_deg": -134.2690598455286
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.017472632439230903,
+    "phase_relative_zero_deg": -4.065688794596494
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.017505489543447966,
+    "phase_relative_zero_deg": -20.277280269745876
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.019401036446113466,
+    "phase_relative_zero_deg": -166.32076820750365
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 72.34315595086153,
+    "R2_ohm": 72.34315595086153,
+    "gain_dB": -0.01748714756988654,
+    "phase_relative_zero_deg": -4.5834154837407155
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 72.34315595086153,
+    "R2_ohm": 72.34315595086153,
+    "gain_dB": -0.017527848478278176,
+    "phase_relative_zero_deg": -22.843933905588603
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 72.34315595086153,
+    "R2_ohm": 72.34315595086153,
+    "gain_dB": -0.019625990878166938,
+    "phase_relative_zero_deg": -180.0281690089892
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.01751106572940702,
+    "phase_relative_zero_deg": -5.435384665474503
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.017565273100531593,
+    "phase_relative_zero_deg": -27.05534974025345
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.019888296732567888,
+    "phase_relative_zero_deg": -199.4788515390046
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017562589798671348,
+    "phase_relative_zero_deg": -7.266066457449537
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017647985701551877,
+    "phase_relative_zero_deg": -36.0420528013779
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.02015538808231374,
+    "phase_relative_zero_deg": -231.0795510183659
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.01763169326894128,
+    "phase_relative_zero_deg": -9.712228291949998
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.0177621509168079,
+    "phase_relative_zero_deg": -47.880779426113975
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.020214180138084185,
+    "phase_relative_zero_deg": -259.02092824488005
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.017724393275334857,
+    "phase_relative_zero_deg": -12.979232848814306
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.017917886578572986,
+    "phase_relative_zero_deg": -63.30442875079439
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.020132824522195156,
+    "phase_relative_zero_deg": -282.302364403801
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.017848700805873096,
+    "phase_relative_zero_deg": -17.338804416524873
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.01812436726069405,
+    "phase_relative_zero_deg": -83.02576959487266
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.019984688444593012,
+    "phase_relative_zero_deg": -300.90612814424304
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.018015118865755388,
+    "phase_relative_zero_deg": -23.147499027250742
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.018383392114276673,
+    "phase_relative_zero_deg": -107.48925881888175
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.019820965424825435,
+    "phase_relative_zero_deg": -315.3753083961275
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.018236978406078016,
+    "phase_relative_zero_deg": -30.866194865418862
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.018679213568584544,
+    "phase_relative_zero_deg": -136.46977265622994
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.01966875673753427,
+    "phase_relative_zero_deg": -326.4445414190757
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.018530075631904657,
+    "phase_relative_zero_deg": -41.07436999868978
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.018972288392915048,
+    "phase_relative_zero_deg": -168.68401855017976
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.01953878249024793,
+    "phase_relative_zero_deg": -334.8308584394977
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 723.4315595086151,
+    "R2_ohm": 723.4315595086151,
+    "gain_dB": -0.01864914204702825,
+    "phase_relative_zero_deg": -45.24167560895709
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 723.4315595086151,
+    "R2_ohm": 723.4315595086151,
+    "gain_dB": -0.01906212338866218,
+    "phase_relative_zero_deg": -180.00520510614888
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 723.4315595086151,
+    "R2_ohm": 723.4315595086151,
+    "gain_dB": -0.01950006169305084,
+    "phase_relative_zero_deg": -337.18851668953914
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.01891036810134891,
+    "phase_relative_zero_deg": -54.463669351922334
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.019211034178813202,
+    "phase_relative_zero_deg": -201.8149146463766
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.01943291922138108,
+    "phase_relative_zero_deg": -341.1490764315796
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019387385003667875,
+    "phase_relative_zero_deg": -71.77835261200887
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019360668235191426,
+    "phase_relative_zero_deg": -233.2083921422045
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019349063919236575,
+    "phase_relative_zero_deg": -345.8940711830955
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.01995048818204336,
+    "phase_relative_zero_deg": -93.64903786067518
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.019421323685435588,
+    "phase_relative_zero_deg": -260.83245521742055
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.01928374302134271,
+    "phase_relative_zero_deg": -349.4511743110408
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.020549063775153573,
+    "phase_relative_zero_deg": -120.26901404261584
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.019418175131159062,
+    "phase_relative_zero_deg": -283.76749481755996
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.019233345041150943,
+    "phase_relative_zero_deg": -352.11507670633273
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.0210818188827844,
+    "phase_relative_zero_deg": -150.96198710617156
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.019380663783486452,
+    "phase_relative_zero_deg": -302.05091778124654
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.019194624474398334,
+    "phase_relative_zero_deg": -354.1089329222789
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 3617.157797543076,
+    "R2_ohm": 3617.157797543076,
+    "gain_dB": -0.021397811268503132,
+    "phase_relative_zero_deg": -180.00309477505988
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 3617.157797543076,
+    "R2_ohm": 3617.157797543076,
+    "gain_dB": -0.019336578330286694,
+    "phase_relative_zero_deg": -314.764174104057
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 3617.157797543076,
+    "R2_ohm": 3617.157797543076,
+    "gain_dB": -0.01916797522835252,
+    "phase_relative_zero_deg": -355.4465502943826
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.02142516805199578,
+    "phase_relative_zero_deg": -183.92684561659303
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.01933047573823851,
+    "phase_relative_zero_deg": -316.2499403836024
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.01916485329957474,
+    "phase_relative_zero_deg": -355.6008033633899
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 2000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.021504322100987464,
+    "phase_relative_zero_deg": -216.57193402900953
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 10000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.01927988817209158,
+    "phase_relative_zero_deg": -327.1029543270447
+  },
+  {
+    "band": "MID",
+    "frequency_Hz": 100000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.019141811355824816,
+    "phase_relative_zero_deg": -356.7168709887389
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017357236588859307,
+    "phase_relative_zero_deg": -0.2711837216412628
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017300372837028975,
+    "phase_relative_zero_deg": -0.677944832997005
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.015675076768635113,
+    "phase_relative_zero_deg": -3.3895495002270266
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017360499650875775,
+    "phase_relative_zero_deg": -0.36252418528108865
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017306336860001485,
+    "phase_relative_zero_deg": -0.9062899279447345
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.015758322849144548,
+    "phase_relative_zero_deg": -4.531046179830933
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017364863291526464,
+    "phase_relative_zero_deg": -0.4846476860698234
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017314316469142464,
+    "phase_relative_zero_deg": -1.211588220307933
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.015869840144884625,
+    "phase_relative_zero_deg": -6.056895953555919
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017370699102374935,
+    "phase_relative_zero_deg": -0.6479283532865846
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017324995240514784,
+    "phase_relative_zero_deg": -1.6197702376529328
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.016019278583307598,
+    "phase_relative_zero_deg": -8.096139609226903
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.017378504419101992,
+    "phase_relative_zero_deg": -0.8662362115184843
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.01733929030353842,
+    "phase_relative_zero_deg": -2.1654999873544343
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.016219569362758743,
+    "phase_relative_zero_deg": -10.82061878821712
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.017388945092511144,
+    "phase_relative_zero_deg": -1.1581148595787696
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.01735843330854708,
+    "phase_relative_zero_deg": -2.8951105654036655
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.016487960419104847,
+    "phase_relative_zero_deg": -14.458446143819131
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017402912926485634,
+    "phase_relative_zero_deg": -1.548355357630113
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017384080054826313,
+    "phase_relative_zero_deg": -3.8705183687703624
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.016847217370908624,
+    "phase_relative_zero_deg": -19.310705110987698
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.017421602923935495,
+    "phase_relative_zero_deg": -2.0700988929147073
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.017418459038596547,
+    "phase_relative_zero_deg": -5.174430782502688
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.017326732901512473,
+    "phase_relative_zero_deg": -25.77070860118655
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.01744661723385027,
+    "phase_relative_zero_deg": -2.7676441407810377
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.017464572333091656,
+    "phase_relative_zero_deg": -6.917247623897742
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.01796276009415502,
+    "phase_relative_zero_deg": -34.34267751380812
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.01748010508126519,
+    "phase_relative_zero_deg": -3.700191342374074
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.01752646516415627,
+    "phase_relative_zero_deg": -9.246142255495577
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.01879580032564647,
+    "phase_relative_zero_deg": -45.650909419793415
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.01752495093270663,
+    "phase_relative_zero_deg": -4.946825718707101
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.017609580908460744,
+    "phase_relative_zero_deg": -12.356855223263373
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.01986095605607186,
+    "phase_relative_zero_deg": -60.41860636511181
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017585026520752067,
+    "phase_relative_zero_deg": -6.613126712839959
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017721208685919053,
+    "phase_relative_zero_deg": -16.50863774011884
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.02116436715783492,
+    "phase_relative_zero_deg": -79.37584006560245
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.01766552504270302,
+    "phase_relative_zero_deg": -8.839876686788541
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.017870992905812913,
+    "phase_relative_zero_deg": -22.04228947559797
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.022640515933948037,
+    "phase_relative_zero_deg": -103.03827236980572
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.01777339459379457,
+    "phase_relative_zero_deg": -11.814400032799169
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.01807136364284703,
+    "phase_relative_zero_deg": -29.399758573757644
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.024104479147382143,
+    "phase_relative_zero_deg": -131.32659564094203
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.017917873658502878,
+    "phase_relative_zero_deg": -15.78500141613008
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.018337469249226475,
+    "phase_relative_zero_deg": -39.14006806469183
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.025257156790990925,
+    "phase_relative_zero_deg": -163.15158076976977
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 318.30988618379064,
+    "R2_ohm": 318.30988618379064,
+    "gain_dB": -0.018010209883371653,
+    "phase_relative_zero_deg": -18.316583527228318
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 318.30988618379064,
+    "R2_ohm": 318.30988618379064,
+    "gain_dB": -0.018505206994183735,
+    "phase_relative_zero_deg": -45.290486215217065
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 318.30988618379064,
+    "R2_ohm": 318.30988618379064,
+    "gain_dB": -0.025628756969870832,
+    "phase_relative_zero_deg": -180.20852854238913
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.018111081774345082,
+    "phase_relative_zero_deg": -21.07856729523422
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.018685589061997552,
+    "phase_relative_zero_deg": -51.93812643125834
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.025811429416288032,
+    "phase_relative_zero_deg": -196.33755255474674
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.018368480391556242,
+    "phase_relative_zero_deg": -28.120130200548903
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.01912796883630381,
+    "phase_relative_zero_deg": -68.53744000611997
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.02567876394411227,
+    "phase_relative_zero_deg": -228.214153017993
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.01870868201042427,
+    "phase_relative_zero_deg": -37.4499557332658
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.019661167656992967,
+    "phase_relative_zero_deg": -89.60631462358411
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.025019135035244,
+    "phase_relative_zero_deg": -256.5877362226127
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.019151364160422776,
+    "phase_relative_zero_deg": -49.72639452464288
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.0202473968165457,
+    "phase_relative_zero_deg": -115.44197212373341
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.024103202995395263,
+    "phase_relative_zero_deg": -280.3461811470962
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.019710810527642585,
+    "phase_relative_zero_deg": -65.68846538325921
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.020799832908599637,
+    "phase_relative_zero_deg": -145.54402059841897
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.023156758326160792,
+    "phase_relative_zero_deg": -299.3936892951421
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.020381532601613225,
+    "phase_relative_zero_deg": -86.03099731972647
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.02119961127806169,
+    "phase_relative_zero_deg": -178.29831190427007
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.022305993028396753,
+    "phase_relative_zero_deg": -314.2382329652104
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 1591.5494309189535,
+    "R2_ohm": 1591.5494309189535,
+    "gain_dB": -0.020421255297435194,
+    "phase_relative_zero_deg": -87.29640449382048
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 1591.5494309189535,
+    "R2_ohm": 1591.5494309189535,
+    "gain_dB": -0.021215162218171827,
+    "phase_relative_zero_deg": -180.14251071811557
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 1591.5494309189535,
+    "R2_ohm": 1591.5494309189535,
+    "gain_dB": -0.022262844276981632,
+    "phase_relative_zero_deg": -314.952174387364
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.021115041339557068,
+    "phase_relative_zero_deg": -111.13443306541652
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.021358289025014836,
+    "phase_relative_zero_deg": -211.19243980451245
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.021596831284849644,
+    "phase_relative_zero_deg": -325.6082932087128
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.021800391944468034,
+    "phase_relative_zero_deg": -140.6498734270601
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.02127628102889725,
+    "phase_relative_zero_deg": -241.66209920468907
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.021030437861044183,
+    "phase_relative_zero_deg": -334.22843694204573
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.0222829096395685,
+    "phase_relative_zero_deg": -173.1395271332398
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.02103177736690784,
+    "phase_relative_zero_deg": -267.9782985386854
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.020589096777758893,
+    "phase_relative_zero_deg": -340.7252982125646
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 3978.8735772973832,
+    "R2_ohm": 3978.8735772973832,
+    "gain_dB": -0.022345494070415334,
+    "phase_relative_zero_deg": -180.13272685666183
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 3978.8735772973832,
+    "R2_ohm": 3978.8735772973832,
+    "gain_dB": -0.020968992495757063,
+    "phase_relative_zero_deg": -272.9072078756359
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 3978.8735772973832,
+    "R2_ohm": 3978.8735772973832,
+    "gain_dB": -0.02051008731798633,
+    "phase_relative_zero_deg": -341.87071652097626
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 40000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.022443057953283285,
+    "phase_relative_zero_deg": -206.18735268127602
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 100000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.020720187783000443,
+    "phase_relative_zero_deg": -289.5348406669494
+  },
+  {
+    "band": "HIGH",
+    "frequency_Hz": 500000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.020250041226057818,
+    "phase_relative_zero_deg": -345.6054622996128
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017311015580209244,
+    "phase_relative_zero_deg": -0.2739468601051094
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.017278911731274937,
+    "phase_relative_zero_deg": -0.34242451649185845
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 4.7,
+    "R2_ohm": 4.7,
+    "gain_dB": -0.01701100674450467,
+    "phase_relative_zero_deg": -0.6847283703885712
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017318842315062154,
+    "phase_relative_zero_deg": -0.3662222865797413
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017289594120641672,
+    "phase_relative_zero_deg": -0.45776817600723074
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 6.2839762153459535,
+    "R2_ohm": 6.2839762153459535,
+    "gain_dB": -0.017045469270632232,
+    "phase_relative_zero_deg": -0.9154155020867556
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017329308106590884,
+    "phase_relative_zero_deg": -0.48959589240882684
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.01730387873962886,
+    "phase_relative_zero_deg": -0.6119842572578822
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 8.401778101070988,
+    "R2_ohm": 8.401778101070988,
+    "gain_dB": -0.017091555396392576,
+    "phase_relative_zero_deg": -1.2238458761270739
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.01734330337427401,
+    "phase_relative_zero_deg": -0.6545480465516611
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.01732298118731386,
+    "phase_relative_zero_deg": -0.8181729660461057
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 11.233313564626508,
+    "R2_ohm": 11.233313564626508,
+    "gain_dB": -0.017153188883542336,
+    "phase_relative_zero_deg": -1.6362168071471475
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.01736201937369809,
+    "phase_relative_zero_deg": -0.8750908378904758
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.01734852789533378,
+    "phase_relative_zero_deg": -1.0938488388728291
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 15.019122395667239,
+    "R2_ohm": 15.019122395667239,
+    "gain_dB": -0.017235619793812565,
+    "phase_relative_zero_deg": -2.1875493425490533
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.01738705013168412,
+    "phase_relative_zero_deg": -1.169957836790485
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.017382695391232,
+    "phase_relative_zero_deg": -1.462427497665774
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 20.08081019356227,
+    "R2_ohm": 20.08081019356227,
+    "gain_dB": -0.0173458730308857,
+    "phase_relative_zero_deg": -2.924654452017632
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017420529067174683,
+    "phase_relative_zero_deg": -1.5641941348415207
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.017428396936008176,
+    "phase_relative_zero_deg": -1.9552121172049473
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 26.848368859834444,
+    "R2_ohm": 26.848368859834444,
+    "gain_dB": -0.01749334706286107,
+    "phase_relative_zero_deg": -3.910088109958983
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.017465312166963655,
+    "phase_relative_zero_deg": -2.0912805902877856
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.01748953265464401,
+    "phase_relative_zero_deg": -2.614046118095094
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 35.89670453958182,
+    "R2_ohm": 35.89670453958182,
+    "gain_dB": -0.017690609738049777,
+    "phase_relative_zero_deg": -5.227413393363728
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.017525223547837,
+    "phase_relative_zero_deg": -2.7959699809079863
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.017571324452912353,
+    "phase_relative_zero_deg": -3.494852058729217
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 47.99447607149644,
+    "R2_ohm": 47.99447607149644,
+    "gain_dB": -0.01795444666722301,
+    "phase_relative_zero_deg": -6.988173772282499
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.017605384296309694,
+    "phase_relative_zero_deg": -3.738069394934025
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.017680763331289942,
+    "phase_relative_zero_deg": -4.672344475464983
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 64.16939278750515,
+    "R2_ohm": 64.16939278750515,
+    "gain_dB": -0.01830721793146347,
+    "phase_relative_zero_deg": -9.341067516317858
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.017712651581017595,
+    "phase_relative_zero_deg": -4.99747436943729
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.01782720341882103,
+    "phase_relative_zero_deg": -6.246286201348425
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 85.7955187297605,
+    "R2_ohm": 85.7955187297605,
+    "gain_dB": -0.018778551200567397,
+    "phase_relative_zero_deg": -12.483858392346546
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.017856201174834194,
+    "phase_relative_zero_deg": -6.680844637209615
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.018023141364415466,
+    "phase_relative_zero_deg": -8.349745998374265
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 114.70999980448575,
+    "R2_ohm": 114.70999980448575,
+    "gain_dB": -0.019407295322306537,
+    "phase_relative_zero_deg": -16.67845555516058
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.018048289543613195,
+    "phase_relative_zero_deg": -8.930398397998719
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.018285213736113793,
+    "phase_relative_zero_deg": -11.15988352306124
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 153.36912987951658,
+    "R2_ohm": 153.36912987951658,
+    "gain_dB": -0.020243363544449975,
+    "phase_relative_zero_deg": -22.26908320377096
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.01830522254559869,
+    "phase_relative_zero_deg": -11.935357525222727
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.01863540813522508,
+    "phase_relative_zero_deg": -14.911761404373197
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 205.0570136874864,
+    "R2_ohm": 205.0570136874864,
+    "gain_dB": -0.021348358820849588,
+    "phase_relative_zero_deg": -29.701934841229072
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.018648513190441713,
+    "phase_relative_zero_deg": -15.946507339848006
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.019102365071960732,
+    "phase_relative_zero_deg": -19.915376362382684
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 274.1645525110713,
+    "R2_ohm": 274.1645525110713,
+    "gain_dB": -0.0227922117937788,
+    "phase_relative_zero_deg": -39.54089120129724
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.01910607440154725,
+    "phase_relative_zero_deg": -21.293911916159836
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.01972233137075279,
+    "phase_relative_zero_deg": -26.575070900490136
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 366.56245256819955,
+    "R2_ohm": 366.56245256819955,
+    "gain_dB": -0.024639804477243836,
+    "phase_relative_zero_deg": -52.46545247794397
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.019712936975641977,
+    "phase_relative_zero_deg": -28.406516598599026
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.02053857085378428,
+    "phase_relative_zero_deg": -35.407767327734966
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 490.0999432717967,
+    "R2_ohm": 490.0999432717967,
+    "gain_dB": -0.026916803790048856,
+    "phase_relative_zero_deg": -69.22116475026421
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.020510151344555378,
+    "phase_relative_zero_deg": -37.82902977170376
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.021596438465332105,
+    "phase_relative_zero_deg": -47.05016798326227
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 655.2715716302915,
+    "R2_ohm": 655.2715716302915,
+    "gain_dB": -0.029542592905003908,
+    "phase_relative_zero_deg": -90.4712707785352
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.021538825405166093,
+    "phase_relative_zero_deg": -50.223960799780265
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.022928564794047427,
+    "phase_relative_zero_deg": -62.23234153089681
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 876.1087171738546,
+    "R2_ohm": 876.1087171738546,
+    "gain_dB": -0.032238267874928256,
+    "phase_relative_zero_deg": -116.49445951899335
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.022823513470356518,
+    "phase_relative_zero_deg": -66.33211690702427
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.02452197914853799,
+    "phase_relative_zero_deg": -81.6747872281559
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 1171.3715618676074,
+    "R2_ohm": 1171.3715618676074,
+    "gain_dB": -0.03448465299190845,
+    "phase_relative_zero_deg": -146.75513639754408
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.024337375884441032,
+    "phase_relative_zero_deg": -86.84358599177193
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.026263836656292346,
+    "phase_relative_zero_deg": -105.85016729743141
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 1566.1427732146135,
+    "R2_ohm": 1566.1427732146135,
+    "gain_dB": -0.03567408884327949,
+    "phase_relative_zero_deg": -179.59715863926394
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 1591.5494309189535,
+    "R2_ohm": 1591.5494309189535,
+    "gain_dB": -0.024425981610102693,
+    "phase_relative_zero_deg": -88.11875227265054
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 1591.5494309189535,
+    "R2_ohm": 1591.5494309189535,
+    "gain_dB": -0.02636017228220208,
+    "phase_relative_zero_deg": -107.32898977965243
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 1591.5494309189535,
+    "R2_ohm": 1591.5494309189535,
+    "gain_dB": -0.03570000154758156,
+    "phase_relative_zero_deg": -181.4435011048799
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.025949388825489843,
+    "phase_relative_zero_deg": -112.12157451317384
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.027891337392205267,
+    "phase_relative_zero_deg": -134.5888735945802
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 2093.958284407785,
+    "R2_ohm": 2093.958284407785,
+    "gain_dB": -0.03547031096743166,
+    "phase_relative_zero_deg": -212.4838721058935
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.027387278762231074,
+    "phase_relative_zero_deg": -141.78395033282655
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.029024578819240848,
+    "phase_relative_zero_deg": -166.67882487333378
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 2799.656181945773,
+    "R2_ohm": 2799.656181945773,
+    "gain_dB": -0.03405374123358322,
+    "phase_relative_zero_deg": -242.8620101132732
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 3183.098861837907,
+    "R2_ohm": 3183.098861837907,
+    "gain_dB": -0.02787402442883329,
+    "phase_relative_zero_deg": -155.94763668196714
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 3183.098861837907,
+    "R2_ohm": 3183.098861837907,
+    "gain_dB": -0.029277735616709454,
+    "phase_relative_zero_deg": -181.3658499293714
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 3183.098861837907,
+    "R2_ohm": 3183.098861837907,
+    "gain_dB": -0.033176888234677654,
+    "phase_relative_zero_deg": -255.0068083133165
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.028296501396123448,
+    "phase_relative_zero_deg": -174.35197483300567
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.029349256622463665,
+    "phase_relative_zero_deg": -199.85128831033416
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 3743.1857145730837,
+    "R2_ohm": 3743.1857145730837,
+    "gain_dB": -0.03196048117735364,
+    "phase_relative_zero_deg": -269.03868542097484
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 3978.873577297384,
+    "R2_ohm": 3978.873577297384,
+    "gain_dB": -0.028392697236027838,
+    "phase_relative_zero_deg": -181.34994905680838
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 3978.873577297384,
+    "R2_ohm": 3978.873577297384,
+    "gain_dB": -0.02930525273245829,
+    "phase_relative_zero_deg": -206.7084939445327
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 3978.873577297384,
+    "R2_ohm": 3978.873577297384,
+    "gain_dB": -0.03148771085998188,
+    "phase_relative_zero_deg": -273.9358175884319
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 400000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.02843177676375539,
+    "phase_relative_zero_deg": -207.3841663892659
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 500000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.028833008253632154,
+    "phase_relative_zero_deg": -231.4408777749942
+  },
+  {
+    "band": "FINE",
+    "frequency_Hz": 1000000,
+    "R1_ohm": 5004.7,
+    "R2_ohm": 5004.7,
+    "gain_dB": -0.029725311290278042,
+    "phase_relative_zero_deg": -290.4444803662984
+  }
+]

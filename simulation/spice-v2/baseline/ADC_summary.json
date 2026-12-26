@@ -1,0 +1,193 @@
+{
+  "settling": [
+    {
+      "case": "F103",
+      "driver": "ideal",
+      "sample_R_ohm": 1000,
+      "sample_C_pF": 8.0,
+      "sample_window_ns": 107.142857,
+      "target_V": 3.1499999999999275,
+      "sample_V": 3.1499640048447737,
+      "error_mV": 0.035995155153845104,
+      "error_LSB12": 0.0446776228818635,
+      "error_LSB16": 0.714841966109816,
+      "reference_resolution_bits": 12,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "F103",
+      "driver": "OPA365",
+      "sample_R_ohm": 1000,
+      "sample_C_pF": 8.0,
+      "sample_window_ns": 107.142857,
+      "target_V": 3.14994401843091,
+      "sample_V": 3.1739426464809055,
+      "error_mV": -23.998628049995308,
+      "error_LSB12": -29.78738802811539,
+      "error_LSB16": -476.59820844984625,
+      "reference_resolution_bits": 12,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "F407",
+      "driver": "ideal",
+      "sample_R_ohm": 6000,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 83.333333,
+      "target_V": 3.1499999999999275,
+      "sample_V": 3.050484775817633,
+      "error_mV": 99.5152241822943,
+      "error_LSB12": 123.5195025002053,
+      "error_LSB16": 1976.312040003285,
+      "reference_resolution_bits": 12,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "F407",
+      "driver": "OPA365",
+      "sample_R_ohm": 6000,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 83.333333,
+      "target_V": 3.14994401843091,
+      "sample_V": 3.0505486084869813,
+      "error_mV": 99.39540994392893,
+      "error_LSB12": 123.3707876152524,
+      "error_LSB16": 1973.9326018440383,
+      "reference_resolution_bits": 12,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "H7_assumed_R500",
+      "driver": "ideal",
+      "sample_R_ohm": 500,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 69.444444,
+      "target_V": 3.1499999999999275,
+      "sample_V": 3.1499474326543253,
+      "error_mV": 0.052567345602216875,
+      "error_LSB12": 0.06524722654141828,
+      "error_LSB16": 1.0439556246626924,
+      "reference_resolution_bits": 16,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "H7_assumed_R500",
+      "driver": "OPA365",
+      "sample_R_ohm": 500,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 69.444444,
+      "target_V": 3.14994401843091,
+      "sample_V": 3.158460874437918,
+      "error_mV": -8.51685600700769,
+      "error_LSB12": -10.57122491051621,
+      "error_LSB16": -169.13959856825937,
+      "reference_resolution_bits": 16,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "H7_assumed_R1000",
+      "driver": "ideal",
+      "sample_R_ohm": 1000,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 69.444444,
+      "target_V": 3.1499999999999275,
+      "sample_V": 3.149908958738032,
+      "error_mV": 0.0910412618955192,
+      "error_LSB12": 0.11300151779516565,
+      "error_LSB16": 1.8080242847226504,
+      "reference_resolution_bits": 16,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "H7_assumed_R1000",
+      "driver": "OPA365",
+      "sample_R_ohm": 1000,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 69.444444,
+      "target_V": 3.14994401843091,
+      "sample_V": 3.1566269174168826,
+      "error_mV": -6.6828989859724075,
+      "error_LSB12": -8.294895226225146,
+      "error_LSB16": -132.71832361960233,
+      "reference_resolution_bits": 16,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "H7_assumed_R2000",
+      "driver": "ideal",
+      "sample_R_ohm": 2000,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 69.444444,
+      "target_V": 3.1499999999999275,
+      "sample_V": 3.1490854645006023,
+      "error_mV": 0.9145354993251864,
+      "error_LSB12": 1.135132547041201,
+      "error_LSB16": 18.162120752659217,
+      "reference_resolution_bits": 16,
+      "is_H7_guarantee": false
+    },
+    {
+      "case": "H7_assumed_R2000",
+      "driver": "OPA365",
+      "sample_R_ohm": 2000,
+      "sample_C_pF": 4.0,
+      "sample_window_ns": 69.444444,
+      "target_V": 3.14994401843091,
+      "sample_V": 3.1520487962070076,
+      "error_mV": -2.1047777760974107,
+      "error_LSB12": -2.612475688149998,
+      "error_LSB16": -41.79961101039997,
+      "reference_resolution_bits": 16,
+      "is_H7_guarantee": false
+    }
+  ],
+  "dc": [
+    {
+      "vref": 3.3,
+      "vdda": 3.3,
+      "output_at_minus1p5_V": 3.149944018431431,
+      "output_at_plus1p5_V": 0.1499508440204748,
+      "center_V": 1.6499475265758932,
+      "avdd_V": 3.2561144649082316
+    },
+    {
+      "vref": 3.0,
+      "vdda": 3.0,
+      "output_at_minus1p5_V": 2.8705427496561,
+      "output_at_plus1p5_V": 0.1435495869618384,
+      "center_V": 1.5070465902203851,
+      "avdd_V": 2.9567554158025864
+    },
+    {
+      "vref": 3.0,
+      "vdda": 3.3,
+      "output_at_minus1p5_V": 2.870552436454969,
+      "output_at_plus1p5_V": 0.1435583584078548,
+      "center_V": 1.507055383906896,
+      "avdd_V": 3.256141550704008
+    },
+    {
+      "vref": 2.5,
+      "vdda": 2.5,
+      "output_at_minus1p5_V": 2.378511212419392,
+      "output_at_plus1p5_V": 0.1285172511568299,
+      "center_V": 1.25351477802037,
+      "avdd_V": 2.4578323883068918
+    },
+    {
+      "vref": 2.5,
+      "vdda": 3.3,
+      "output_at_minus1p5_V": 2.378533874704568,
+      "output_at_plus1p5_V": 0.1285386944250899,
+      "center_V": 1.253536275476743,
+      "avdd_V": 3.256196036497609
+    }
+  ],
+  "supply_example": {
+    "upstream_assumed_ohm": 1,
+    "local_avdd_pp_mV": 0.6673099732821264,
+    "vdda_pp_mV": 0.060530923846169316,
+    "feed_current_pp_mA": 0.060530923846169316,
+    "note": "Illustrative supply model; MCU VDDA source impedance, ESR/ESL and ADC reference load not provided."
+  }
+}

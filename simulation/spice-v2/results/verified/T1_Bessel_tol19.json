@@ -1,0 +1,16 @@
+{
+  "name": "verified/T1_Bessel_tol19",
+  "seconds": 0.9337582349999138,
+  "returncode": 0,
+  "sha256": "26b52079b3e0fd22966345dd42cffc14a75dfe81f7ee1f7eb992bf3ae2d87152",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA365"
+  ],
+  "command": "ac dec 160 100.0 80000.0",
+  "signals": [
+    "v(bipolar)",
+    "v(adc)"
+  ]
+}

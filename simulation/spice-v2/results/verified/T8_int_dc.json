@@ -1,0 +1,13 @@
+{
+  "name": "verified/T8_int_dc",
+  "seconds": 0.12478435699995316,
+  "returncode": 0,
+  "sha256": "61688dd3ded375b613d2a9f9ba47d759c0eabf7b8d4b11fee6c907087d1dff45",
+  "models": [
+    "OPA1656"
+  ],
+  "command": "dc Vin -.3 .3 .005",
+  "signals": [
+    "v(out)"
+  ]
+}

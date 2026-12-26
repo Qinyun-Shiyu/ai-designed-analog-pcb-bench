@@ -1,0 +1,13 @@
+{
+  "name": "verified/T8_diff_ac",
+  "seconds": 0.2270765630000824,
+  "returncode": 0,
+  "sha256": "5fa3e3e862e25aa284a4750c178b25e4d13384aa728ad422303c25c04489b8dc",
+  "models": [
+    "OPA1656"
+  ],
+  "command": "ac dec 150 10 100meg",
+  "signals": [
+    "v(out)"
+  ]
+}

@@ -23,9 +23,9 @@
 
 八个子板全部统一为 **`25.0 × 50.0 mm` 四层板**，最终以 `4 列 × 2 行` 合成为一张 `100.0 × 100.0 mm` 连续四层 PCB，模块之间保持完全独立的信号、电源与地网络，无任何跨模块电气连接。
 
-### 1.2 从 V1 (`PLAN.v1.md`) 到 V2 (`source/PLAN.md`) 的关键架构修正
+### 1.2 从 V1 (`PLAN.v1.md`) 到 V2 (`docs/PLAN.md`) 的关键架构修正
 
-在进入原理图和 PCB 绘制前，先基于 TI 原厂宏模型执行了 **758 例 `ngspice` 验证仿真**（`source/VALIDATION.json`），将 V1 草案中的多处隐患和过度承诺在纸面阶段纠偏：
+在进入原理图和 PCB 绘制前，先基于 TI 原厂宏模型执行了 **758 例 `ngspice` 验证仿真**（`simulation/spice-v2/VALIDATION.json`），将 V1 草案中的多处隐患和过度承诺在纸面阶段纠偏：
 
 | 争议点 | V1 初始设想 | V2 修正方案与依据 |
 |---|---|---|
@@ -185,7 +185,7 @@ T7 是整个项目中架构跨度最大、重构最彻底的一块子板：
 
 ## 七、主要参考证据索引
 
-- **顶层基线与进度**：`README.md`、`PROGRESS.md`、`source/PLAN.md`、`upstream/baseline/PLAN.v1.md`、`source/VALIDATION.json`
+- **顶层基线与进度**：`README.md`、`PROGRESS.md`、`docs/PLAN.md`、`upstream/baseline/PLAN.v1.md`、`simulation/spice-v2/VALIDATION.json`
 - **各模块最终冻结交付**：
   - `T1–T4`：`deliverables/t1-t5-update-20261117/README.md`
   - `T5`：`deliverables/t5/silkscreen-20261117/README.md`（地缝合证据见同级 `ground-stitch-20261117/`）

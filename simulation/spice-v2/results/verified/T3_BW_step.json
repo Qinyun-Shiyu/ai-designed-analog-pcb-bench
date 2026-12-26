@@ -1,0 +1,18 @@
+{
+  "name": "verified/T3_BW_step",
+  "seconds": 5.903023924999616,
+  "returncode": 0,
+  "sha256": "795a622e4faf34ebd412f90aa35ee4b108df3d2bd69947cb3bbd8d1842c04ae2",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA365"
+  ],
+  "command": "tran 3.9999999999999994e-09 1e-05",
+  "signals": [
+    "v(src)",
+    "v(bipolar)",
+    "v(adc)",
+    "v(avdd)"
+  ]
+}

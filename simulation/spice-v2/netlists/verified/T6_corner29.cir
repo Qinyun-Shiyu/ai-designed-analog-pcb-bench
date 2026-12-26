@@ -1,0 +1,86 @@
+verified/T6_corner29
+.include "/workspace/analog-suite-v2/models/SBOMAW6/OPA1656.LIB"
+.include "/workspace/analog-suite-v2/models/SBOMB78/opa2810_a.lib"
+.include "/workspace/analog-suite-v2/models/SBOMB73/opa810_a.lib"
+.include "/workspace/analog-suite-v2/models/SBOMA34/OPAx197.LIB"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+
+.subckt FAST p n vp vm out
+Xmain p n out vp vm OPA2810
+.ends FAST
+.subckt FASTBUF p n vp vm out
+Xmain p n out vp vm OPA810
+.ends FASTBUF
+Vpos vp 0 4.7
+Vneg vm 0 -4.7
+Va1 a1src 0 dc 0 ac 1
+Rsrc0 a1src a1jack 50
+Rb0 a1jack 0 1meg
+Rp0 a1jack a1in 100
+Cbin0 a1in 0 1p
+Dhi0 a1in vp CLAMP
+Dlo0 vm a1in CLAMP
+Xbuf0 a1in a1 vp vm a1 FAST
+Va2 a2src 0 dc 0 ac 0
+Rsrc1 a2src a2jack 50
+Rb1 a2jack 0 1meg
+Rp1 a2jack a2in 100
+Cbin1 a2in 0 1p
+Dhi1 a2in vp CLAMP
+Dlo1 vm a2in CLAMP
+Xbuf1 a2in a2 vp vm a2 FAST
+Vb1 b1src 0 dc 0 ac 1
+Rsrc2 b1src b1jack 50
+Rb2 b1jack 0 1meg
+Rp2 b1jack b1in 100
+Cbin2 b1in 0 1p
+Dhi2 b1in vp CLAMP
+Dlo2 vm b1in CLAMP
+Xbuf2 b1in b1 vp vm b1 FAST
+Vb2 b2src 0 dc 0 ac 0
+Rsrc3 b2src b2jack 50
+Rb3 b2jack 0 1meg
+Rp3 b2jack b2in 100
+Cbin3 b2in 0 1p
+Dhi3 b2in vp CLAMP
+Dlo3 vm b2in CLAMP
+Xbuf3 b2in b2 vp vm b2 FAST
+R601 a1 p 329.9835
+R602 a2 p 330.0165
+R603 p 0 330.0165
+R604 b1 n 330.0165
+R605 b2 n 329.9835
+R606 core n 330.0165
+Cpp p 0 1e-12
+Ccomp p 0 1.3p
+Cpn n 0 1e-12
+Xcore p n vp vm core OPA1656
+.model CLAMP D(Is=1n N=1.1 Cjo=1.5p Rs=2 Bv=70)
+Rendhi vp pothi 18.7k
+Rendlo potlo vm 18.7k
+Rpothi pothi offset 5000.0
+Rpotlo offset potlo 5000.0
+Xofs offset ofsb vp vm ofsb OPAx197
+R608 core n2 1k
+R609 ofsb n2 1k
+R610 pre n2 1000
+Xgain 0 n2 vp vm pre FAST
+Rout pre out 47
+Rload out 0 100k
+Cload out 0 10p
+.nodeset v(core)=0 v(pre)=0 v(out)=0 v(ofsb)=0 v(n2)=0
+.include "/workspace/analog-suite-v2/models/summer_v2_nodeset.inc"
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+ac dec 100 100 500k
+wrdata /workspace/analog-suite-v2/results/verified/T6_corner29.dat v(core)
+quit
+.endc
+.end

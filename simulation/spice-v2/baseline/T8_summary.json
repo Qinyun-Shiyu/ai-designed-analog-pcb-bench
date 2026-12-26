@@ -1,0 +1,82 @@
+[
+  {
+    "name": "T8_int_removebleed0",
+    "gain_100Hz": 9.97064066927202,
+    "gain_10kHz": 1.5698149686910503,
+    "phase_10kHz_deg": 99.0128162498558
+  },
+  {
+    "name": "T8_diff_removebleed0",
+    "gain_100Hz": 0.005706453669803051,
+    "gain_10kHz": 0.5693764367234012,
+    "phase_10kHz_deg": -95.16112218237595
+  },
+  {
+    "name": "T8_diff_removebleed1",
+    "gain_100Hz": 0.006277098996510355,
+    "gain_10kHz": 0.626273104327333,
+    "phase_10kHz_deg": -95.31488505875556
+  },
+  {
+    "integrator_10kHz_square_0p5Vpeak_out_min": -1.222592633408532,
+    "out_max": 1.223246996721621
+  },
+  {
+    "comparator_feedback_ohm": 200000,
+    "crossings": [
+      {
+        "t_s": 7.312914472759931e-05,
+        "input_V": 0.08851657891039726,
+        "direction": "fall"
+      },
+      {
+        "t_s": 0.00017212917123121175,
+        "input_V": -0.08451668492484711,
+        "direction": "rise"
+      }
+    ]
+  },
+  {
+    "comparator_feedback_ohm": 402000,
+    "crossings": [
+      {
+        "t_s": 6.314414491156131e-05,
+        "input_V": 0.048576579646245246,
+        "direction": "fall"
+      },
+      {
+        "t_s": 0.0001621491714148425,
+        "input_V": -0.044596685659369965,
+        "direction": "rise"
+      }
+    ]
+  },
+  {
+    "comparator_feedback_ohm": 604000,
+    "crossings": [
+      {
+        "t_s": 5.9784144974341785e-05,
+        "input_V": 0.035136579897367154,
+        "direction": "fall"
+      },
+      {
+        "t_s": 0.0001587891714774996,
+        "input_V": -0.03115668590999835,
+        "direction": "rise"
+      }
+    ]
+  },
+  {
+    "comparator_sine_Hz": 1000.0,
+    "out_min_V": 0.0004987928696209334,
+    "out_max_V": 3.298966755575489
+  },
+  {
+    "comparator_sine_Hz": 1000000.0,
+    "out_min_V": 0.0004987930167298378,
+    "out_max_V": 3.298966755408677
+  },
+  {
+    "unipolar_ref_ground_switch_inputs_V": []
+  }
+]

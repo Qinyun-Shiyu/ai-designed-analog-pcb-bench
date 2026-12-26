@@ -1,0 +1,76 @@
+verified/T4_BW_tol04
+.include "/workspace/analog-suite-v2/models/SBOMB78/opa2810_a.lib"
+.include "/workspace/analog-suite-v2/models/SBOC133/OPA365.lib"
+.include "/workspace/analog-suite-v2/models/SBOMB73/opa810_a.lib"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+
+.subckt FAST p n vp vm out
+Xmain p n out vp vm OPA2810
+.ends FAST
+.subckt FASTBUF p n vp vm out
+Xmain p n out vp vm OPA810
+.ends FASTBUF
+Vpos vp 0 4.7
+Vneg vm 0 -4.7
+.temp 27
+Vin src 0 dc 0 ac 1
+Rsource src jack 50
+Rbias jack 0 100k
+Rprotect jack inp 470
+Dhi inp vp CLAMP
+Dlo vm inp CLAMP
+.model CLAMP D(Is=1n N=1.1 Cjo=1.5p Rs=2 Bv=70)
+Xbuf inp buf vp vm buf FASTBUF
+Ra1 buf n1 118.0
+Rb1 n1 p1 309.0
+Cf1 n1 f1 9.95e-10
+Cg1 p1 0 6.833999999999999e-10
+Cp1 p1 0 5e-13
+Cm1 f1 0 5e-13
+Xf1 p1 f1 vp vm f1 FAST
+Ra2 f1 n2 261.0
+Rb2 n2 p2 931.0
+Cf2 n2 f2 1.005e-09
+Cg2 p2 0 9.95e-11
+Cp2 p2 0 5e-13
+Cm2 f2 0 5e-13
+Xf2 p2 f2 vp vm f2 FAST
+Rbip f2 bipolar 47
+Rload bipolar 0 100k
+Cload bipolar 0 10p
+Vvdda vdda 0 3.3
+Vref vref 0 3.3
+Rpower vdda avdd 1
+Cpower avdd 0 22u
+Cbypass avdd 0 100n
+Rhi1 vref refa 4990
+Rhi2 refa refb 4990.0
+Rhi3 refb refp 4990.0
+Rlo refp 0 4990
+Rinadc f2 adcn 499
+Rfadc drv adcn 499.0
+Xadc refp adcn avdd 0 drv OPA365
+* Independent local LDO supply is represented by Vvdda; MCU powers TMUX1511 only.
+* Powered-ON conservative equivalent: Ron(max)=4.5ohm; 6pF at each terminal.
+Riso drv adc_pre 100
+Rswitch adc_pre adc 4.5
+Csw_source adc_pre 0 6p
+Csw_drain adc 0 6p
+Cbucket adc 0 1e-10
+Rloadadc adc 0 100k
+.nodeset v(avdd)=3.25 v(drv)=1.65 v(adc)=1.65
+.include "/workspace/analog-suite-v2/models/filter_v2_nodeset.inc"
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+ac dec 160 10000.0 8000000.0
+wrdata /workspace/analog-suite-v2/results/verified/T4_BW_tol04.dat v(bipolar) v(adc)
+quit
+.endc
+.end

@@ -1,0 +1,16 @@
+{
+  "name": "verified/ADC_F407_precision_ref3.3_vin1.5",
+  "seconds": 0.2689272039997377,
+  "returncode": 0,
+  "sha256": "44dad31840bde572ec95b22f21f6798d1d52c6fd5f479768724908af77ea8961",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .25n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)",
+    "v(drv)",
+    "v(avdd)"
+  ]
+}

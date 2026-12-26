@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # WSL launcher for T1-T8 bench suite.
-# Real VISA/COM hardware lives on Windows, so non-mock runs invoke the Windows gateway venv Python
-# while translating WSL paths automatically. Mock runs use local python3 directly.
+# Real VISA/COM hardware lives on Windows. Set BENCH_WIN_PYTHON to a Windows python.exe that has
+# pyvisa/pyserial installed (WSL path, e.g. /mnt/c/Python312/python.exe); non-mock runs then use it
+# and WSL paths are translated automatically. Mock runs, or an unset/missing BENCH_WIN_PYTHON, use local python3.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-WIN_PY="<WINDOWS-PYTHON>"
+WIN_PY="${BENCH_WIN_PYTHON:-}"
 
 IS_MOCK=0
 for arg in "$@"; do
@@ -15,7 +16,7 @@ for arg in "$@"; do
   fi
 done
 
-if [[ "$IS_MOCK" -eq 1 || ! -x "$WIN_PY" ]]; then
+if [[ "$IS_MOCK" -eq 1 || -z "$WIN_PY" || ! -x "$WIN_PY" ]]; then
   exec python3 -u "$SCRIPT_DIR/run_bench.py" "$@"
 fi
 

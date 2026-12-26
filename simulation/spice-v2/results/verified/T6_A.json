@@ -1,0 +1,17 @@
+{
+  "name": "verified/T6_A",
+  "seconds": 2.9927887519997967,
+  "returncode": 0,
+  "sha256": "b9afa8171776cb27ac66ec3b06e1e9bc0ece712f3dbdc7fac81d231fb735cbd3",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA1656",
+    "OPAx197"
+  ],
+  "command": "ac dec 180 100 10meg",
+  "signals": [
+    "v(core)",
+    "v(out)"
+  ]
+}

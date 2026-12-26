@@ -1,0 +1,15 @@
+{
+  "name": "verified/T7_FINE_r20",
+  "seconds": 0.05487461400025495,
+  "returncode": 0,
+  "sha256": "0cc3f5e38c5d558c4ea65135aa8469354d23ec200a0ac9f132d4888381c510ec",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "ac dec 180 1 10meg",
+  "signals": [
+    "v(out)"
+  ]
+}

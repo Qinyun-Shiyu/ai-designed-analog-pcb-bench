@@ -1,0 +1,16 @@
+{
+  "name": "verified/T6_corner04",
+  "seconds": 3.2212948210008108,
+  "returncode": 0,
+  "sha256": "9873ac41598dda52ecc293ac7687461b1a197381a6f52020bada39b7e8d945a9",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA1656",
+    "OPAx197"
+  ],
+  "command": "ac dec 100 100 500k",
+  "signals": [
+    "v(core)"
+  ]
+}

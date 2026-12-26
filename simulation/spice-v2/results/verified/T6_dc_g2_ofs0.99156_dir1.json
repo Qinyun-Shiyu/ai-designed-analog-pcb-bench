@@ -1,0 +1,18 @@
+{
+  "name": "verified/T6_dc_g2_ofs0.99156_dir1",
+  "seconds": 0.8551342030004889,
+  "returncode": 0,
+  "sha256": "d7d78662105e4c873c33060f610c75c6e2d670fc7f94bb56ed18b20dab472ed0",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA1656",
+    "OPAx197"
+  ],
+  "command": "dc Va1 0 0.5 0.01",
+  "signals": [
+    "v(core)",
+    "v(out)",
+    "v(ofsb)"
+  ]
+}

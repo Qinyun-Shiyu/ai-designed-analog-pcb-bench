@@ -1,0 +1,44 @@
+{
+  "ac": [
+    {
+      "mode": "integrator",
+      "gain_10kHz": 1.5698149686910503,
+      "phase_10kHz_deg": 99.0128162498558
+    },
+    {
+      "mode": "differentiator",
+      "gain_10kHz": 0.626273104327333,
+      "phase_10kHz_deg": -95.31488505875556
+    }
+  ],
+  "integrator_square_10kHz_0p5Vpeak": {
+    "min_V": -1.2221006497542,
+    "max_V": 1.222709522986955
+  },
+  "integrator_dc_input_pm0p3V": {
+    "min_V": -2.996612354432842,
+    "max_V": 2.997575995867559
+  },
+  "comparator": [
+    {
+      "mode": "bipolar",
+      "switching_input_V": [
+        0.035076575286740685,
+        -0.03109668130885184
+      ],
+      "center_V": 0.0019899469889444223,
+      "half_width_mV": 33.08662829779627
+    },
+    {
+      "mode": "unipolar",
+      "switching_input_V": [
+        1.6835165692897243,
+        1.6184633246769982
+      ],
+      "center_V": 1.650989946983361,
+      "half_width_mV": 32.52662230636305
+    }
+  ],
+  "comparator_1MHz_out_min_V": 0.001677823151217314,
+  "comparator_1MHz_out_max_V": 3.297787871454264
+}

@@ -1,33 +1,37 @@
 cff-version: 1.2.0
-message: "If you use this open-source hardware design, firmware, bench automation code, measurement dataset, or technical report, please cite it using the metadata below."
+message: "If you use these open hardware files, scripts, firmware, simulation data, measurement data or the technical report, please cite them using the metadata below."
 type: dataset
-title: "AI-Assisted Analog Circuit and Four-Layer PCB Design: Physical Validation of Eight Signal Conditioning Modules"
-# Replace entity author below with family-names, given-names, and orcid before Zenodo v1.0.0 release.
+title: "LLM-Assisted Analog Circuit and Four-Layer PCB Design: Physical Validation of Eight Signal Conditioning Modules"
+# Before the Zenodo v1.0.0 release, replace the entity author below with
+# family-names / given-names (and orcid if available), then add version,
+# date-released and doi.
 authors:
   - name: "Qinyun-Shiyu"
 repository-code: "https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench"
 url: "https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench"
-# Add license (e.g., CERN-OHL-S-2.0 / MIT / CC-BY-4.0), version, date-released, and doi upon publishing Release v1.0.0 with Zenodo.
+license:
+  - CERN-OHL-S-2.0
+  - MIT
+  - CC-BY-4.0
 abstract: >-
-  End-to-end physical validation of eight classic analog signal-conditioning
-  modules (T1-T8: 10 kHz to 1 MHz 4th-order Butterworth anti-aliasing filters
-  with isolated 3.3 V ADC drivers, broadband two-stage preamplifier,
-  four-channel precision summer/subtractor, two-stage constant-amplitude
-  all-pass phase shifter, and buffered integrator with 3.3 V high-speed
-  hysteresis comparator) designed via an LLM-agent and deterministic-EDA
-  workflow on 4-layer PCBs, fabricated, singulated, and characterized with
-  automated PyVISA and STM32 bench instrumentation. Includes EasyEDA Pro
-  source files, Gerber/BOM/CPL manufacturing packages, schematics, SPICE
-  verification summaries, PyVISA testbench scripts, STM32F407 firmware,
-  technical report, and raw measurement datasets.
+  Single-board (n = 1) case study of LLM-assisted analog design: eight
+  signal-conditioning modules (T1-T8: 10 kHz to 1 MHz fourth-order
+  Butterworth anti-aliasing filters with isolated 3.3 V ADC drivers, a
+  two-stage broadband preamplifier, a four-channel precision
+  summer/subtractor, a two-stage constant-amplitude all-pass phase shifter,
+  and a buffered integrator with a 3.3 V high-speed hysteresis comparator)
+  were designed on four-layer PCBs by two LLM coding-agent platforms (Codex
+  CLI and Antigravity CLI driving EasyEDA Pro) under human direction, then
+  fabricated, assembled, singulated and characterized on an automated
+  PyVISA and STM32 test bench. Includes EasyEDA Pro source, Gerber/BOM/CPL,
+  schematic exports, the 758-case ngspice validation baseline, bench
+  scripts, STM32F407 firmware, raw measurement data and the technical report.
 keywords:
-  - ai-assisted-design
-  - ai-hardware-design
   - llm
   - ai-agent
+  - ai-assisted-design
   - pcb-design
   - analog-circuits
-  - analog-electronics
   - electronic-design-automation
   - hardware-validation
   - bench-testing

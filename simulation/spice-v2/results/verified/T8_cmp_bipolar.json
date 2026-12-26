@@ -1,0 +1,16 @@
+{
+  "name": "verified/T8_cmp_bipolar",
+  "seconds": 1.5128938480002034,
+  "returncode": 0,
+  "sha256": "ed4547ca8d5720fa527a9187904afaaf088215a912c89df1fcba2d502f9d6524",
+  "models": [
+    "TLV3501"
+  ],
+  "command": "tran 5n 201u",
+  "signals": [
+    "v(src)",
+    "v(out)",
+    "v(p)",
+    "v(n)"
+  ]
+}

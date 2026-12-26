@@ -1,0 +1,20 @@
+[
+  {
+    "part": "stm32f103c8",
+    "url": "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf",
+    "sha256": "1e54ce18e6c34c5b4a78986f26e245e143748c721009fc9af5953795c30686bc",
+    "bytes": 1965230
+  },
+  {
+    "part": "stm32f407vg",
+    "url": "https://www.st.com/resource/en/datasheet/stm32f407vg.pdf",
+    "sha256": "1f41b4fa49a9960215ebb76cd0a75f20241db82eed60d308345a80463caeed22",
+    "bytes": 2792056
+  },
+  {
+    "part": "stm32h743zi",
+    "url": "https://www.st.com/resource/en/datasheet/stm32h743zi.pdf",
+    "sha256": "f6e620179006c8c4d497b477ba065edc89c6dd9ac24d9debb3362910651f42ee",
+    "bytes": 7075281
+  }
+]

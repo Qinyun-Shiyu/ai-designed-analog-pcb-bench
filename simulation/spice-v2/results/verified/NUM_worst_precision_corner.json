@@ -1,0 +1,14 @@
+{
+  "name": "verified/NUM_worst_precision_corner",
+  "seconds": 0.6635612000000037,
+  "returncode": 0,
+  "sha256": "4ddac8680efcc7c5d9d5e69e84b2b902ad691f86daaf88cb0777fd093138c0cc",
+  "models": [
+    "OPA365"
+  ],
+  "command": "tran .1n 2.4u",
+  "signals": [
+    "v(adc)",
+    "v(sh)"
+  ]
+}

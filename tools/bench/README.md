@@ -12,7 +12,7 @@
 
 ## 常用命令（单模块、单接线、一跑到底）
 
-- **WSL**：运行 `./run_bench.sh ...`（实机自动转发 Windows Python 访问 NI-VISA / COM；`--mock` 走本地 `python3`）
+- **WSL**：运行 `./run_bench.sh ...`（实机需先设置环境变量 `BENCH_WIN_PYTHON`，指向装有 `pyvisa` / `pyserial` 的 Windows `python.exe`，脚本自动转发访问 NI-VISA / COM；`--mock` 或未设置时走本地 `python3`）
 - **Windows**：直接运行 `run_bench.bat ...`
 
 ```bash

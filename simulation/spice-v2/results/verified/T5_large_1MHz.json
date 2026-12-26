@@ -1,0 +1,15 @@
+{
+  "name": "verified/T5_large_1MHz",
+  "seconds": 3.180808072000218,
+  "returncode": 0,
+  "sha256": "16407ec6761cb61addb6d32beee8b9e62c8111e9b472d51ff9861d72042ddeaf",
+  "models": [
+    "OPA2810",
+    "OPA810"
+  ],
+  "command": "tran 0.5n 8u",
+  "signals": [
+    "v(src)",
+    "v(out)"
+  ]
+}

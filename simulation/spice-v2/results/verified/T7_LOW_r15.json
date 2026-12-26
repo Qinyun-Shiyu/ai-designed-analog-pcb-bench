@@ -1,0 +1,15 @@
+{
+  "name": "verified/T7_LOW_r15",
+  "seconds": 0.056414055000459484,
+  "returncode": 0,
+  "sha256": "ec531372e9a3f9132510b266e8e61c3a8ff1d328f4a3b1859735aac336c97c83",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "ac dec 180 1 10meg",
+  "signals": [
+    "v(out)"
+  ]
+}

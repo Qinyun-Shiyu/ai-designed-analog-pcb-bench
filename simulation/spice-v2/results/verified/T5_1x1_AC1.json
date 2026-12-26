@@ -1,0 +1,14 @@
+{
+  "name": "verified/T5_1x1_AC1",
+  "seconds": 0.06882498100003431,
+  "returncode": 0,
+  "sha256": "e8dc79bb4bffa715df5ebb1db3bf42135649f68c3a0fa1d337e37da3153d0437",
+  "models": [
+    "OPA2810",
+    "OPA810"
+  ],
+  "command": "ac dec 160 0.01 100meg",
+  "signals": [
+    "v(out)"
+  ]
+}

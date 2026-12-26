@@ -1,0 +1,50 @@
+verified/ADC_corner_F103_55
+.include "/workspace/analog-suite-v2/models/SBOC133/OPA365.lib"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+Vin in 0 -1.5
+Vvdda vdda 0 3.3
+Vref vref 0 3.3
+Rpower vdda avdd 1
+Cpower avdd 0 22u
+Cbypass avdd 0 100n
+Rhi1 vref refa 4990
+Rhi2 refa refb 4990.0
+Rhi3 refb refp 4990.0
+Rlo refp 0 4990
+Rinadc in adcn 499
+Rfadc drv adcn 499.0
+Xadc refp adcn avdd 0 drv OPA365
+* Independent local LDO supply is represented by Vvdda; MCU powers TMUX1511 only.
+* Powered-ON conservative equivalent: Ron(max)=4.5ohm; 6pF at each terminal.
+Riso drv adc_pre 99
+Rswitch adc_pre adc 4.5
+Csw_source adc_pre 0 6p
+Csw_drain adc 0 6p
+Cbucket adc 0 1.01e-10
+Rloadadc adc 0 100k
+.nodeset v(avdd)=3.25 v(drv)=1.65 v(adc)=1.65
+Cpad adc 0 3e-12
+Vprevious previous 0 0
+Vgate gate 0 PWL(0 0 999.999n 0 1u 1 3u 1)
+Ereset rst 0 value={1-v(gate)}
+Ssample adc sh gate 0 SAMPLER
+Sreset sh previous rst 0 RESET
+Csample sh 0 8e-12
+.model SAMPLER SW(Ron=1000 Roff=1e15 Vt=0.5 Vh=0)
+.model RESET SW(Ron=10 Roff=1e15 Vt=0.5 Vh=0)
+
+.temp 70
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+tran .5n 2.4u
+wrdata /workspace/analog-suite-v2/results/verified/ADC_corner_F103_55.dat v(adc) v(sh) v(avdd)
+quit
+.endc
+.end

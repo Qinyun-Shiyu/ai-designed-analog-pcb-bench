@@ -1,0 +1,47 @@
+Copyright (c) 2026 Qinyun-Shiyu
+Source location: https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench
+
+This repository is open source and uses three licences, one for each kind of
+content. The full licence texts are in the LICENSES/ directory.
+
+  Content                                              SPDX identifier
+  ---------------------------------------------------  -----------------
+  Hardware design files                                CERN-OHL-S-2.0
+    hardware/**  (EasyEDA Pro source .epro2, Gerber
+    archives, BOM, CPL/placement files, schematic and
+    PCB exports, design audit JSON)
+
+  Software and scripts                                 MIT
+    tools/**, firmware/**, paper/generate_figures.py,
+    simulation/spice-v2/tools/**,
+    simulation/spice-v2/netlists/**
+
+  Documentation, reports, measurement data and images  CC-BY-4.0
+    everything else, including README*, docs/**,
+    paper/** (except generate_figures.py),
+    bench-report/** (raw JSON data, plots,
+    oscilloscope screenshots) and
+    simulation/spice-v2/** (except tools/ and netlists/)
+
+Hardware notice (CERN-OHL-S-2.0)
+--------------------------------
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-S v2 for applicable conditions.
+Source location: https://github.com/Qinyun-Shiyu/llm-assisted-analog-pcb-bench
+As per CERN-OHL-S v2 section 4, should you produce hardware based on this
+source, you must where practicable maintain the Source Location visible on
+the external case of the product or other products you make using this
+source.
+
+Third-party material (not covered by the licences above)
+--------------------------------------------------------
+- Footprints, symbols and 3D models taken from the JLCEDA/EasyEDA and LCSC
+  libraries inside the .epro2 project remain under their owners' terms.
+- Texas Instruments SPICE macro-models and vendor datasheets used for the
+  simulation baseline are NOT redistributed here. simulation/spice-v2/
+  lists their download sources and SHA-256 hashes.
+- Component names, part numbers and trademarks belong to their owners.

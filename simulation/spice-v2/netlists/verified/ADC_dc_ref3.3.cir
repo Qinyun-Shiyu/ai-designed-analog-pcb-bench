@@ -1,0 +1,39 @@
+verified/ADC_dc_ref3.3
+.include "/workspace/analog-suite-v2/models/SBOC133/OPA365.lib"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+Vin in 0 0
+Vvdda vdda 0 3.3
+Vref vref 0 3.3
+Rpower vdda avdd 1
+Cpower avdd 0 22u
+Cbypass avdd 0 100n
+Rhi1 vref refa 4990
+Rhi2 refa refb 4990.0
+Rhi3 refb refp 4990.0
+Rlo refp 0 4990
+Rinadc in adcn 499
+Rfadc drv adcn 499.0
+Xadc refp adcn avdd 0 drv OPA365
+* Independent local LDO supply is represented by Vvdda; MCU powers TMUX1511 only.
+* Powered-ON conservative equivalent: Ron(max)=4.5ohm; 6pF at each terminal.
+Riso drv adc_pre 100
+Rswitch adc_pre adc 4.5
+Csw_source adc_pre 0 6p
+Csw_drain adc 0 6p
+Cbucket adc 0 1e-10
+Rloadadc adc 0 100k
+.nodeset v(avdd)=3.25 v(drv)=1.65 v(adc)=1.65
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+dc Vin -1.5 1.5 .01
+wrdata /workspace/analog-suite-v2/results/verified/ADC_dc_ref3.3.dat v(adc) v(avdd)
+quit
+.endc
+.end

@@ -1,0 +1,15 @@
+{
+  "name": "verified/T7_independent08",
+  "seconds": 0.06059872500009078,
+  "returncode": 0,
+  "sha256": "94d4bb221541d769223f6b0a5e6fd262b6cf6eec1a577127195781366efb255c",
+  "models": [
+    "OPA2810",
+    "OPA810",
+    "OPA2690"
+  ],
+  "command": "ac lin 1 1meg 1meg",
+  "signals": [
+    "v(out)"
+  ]
+}

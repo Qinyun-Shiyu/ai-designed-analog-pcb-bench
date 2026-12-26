@@ -1,0 +1,90 @@
+[
+  {
+    "tile": 1,
+    "family": "BW",
+    "cases": 34,
+    "fc_error_min_pct": -0.5073798527883255,
+    "fc_error_max_pct": 0.7521419059976608,
+    "adc_fc_error_min_pct": -0.5073920208009786,
+    "adc_fc_error_max_pct": 0.7521294900814102,
+    "flatness_max_dB": 0.08837709293774118,
+    "gd_ripple_max_pct": 13.23735856060196
+  },
+  {
+    "tile": 1,
+    "family": "Bessel",
+    "cases": 34,
+    "fc_error_min_pct": -0.8316227499320483,
+    "fc_error_max_pct": 1.1624924062397346,
+    "adc_fc_error_min_pct": -0.8316543560333733,
+    "adc_fc_error_max_pct": 1.162459718902742,
+    "flatness_max_dB": 0.7131072675909764,
+    "gd_ripple_max_pct": 0.3067895945724481
+  },
+  {
+    "tile": 2,
+    "family": "BW",
+    "cases": 34,
+    "fc_error_min_pct": -0.825183492257664,
+    "fc_error_max_pct": 0.9088872435143003,
+    "adc_fc_error_min_pct": -0.8256749486816872,
+    "adc_fc_error_max_pct": 0.9083666780303812,
+    "flatness_max_dB": 0.0692464976352482,
+    "gd_ripple_max_pct": 14.950069263123352
+  },
+  {
+    "tile": 2,
+    "family": "Bessel",
+    "cases": 34,
+    "fc_error_min_pct": -1.1238438570071008,
+    "fc_error_max_pct": 1.129810147696686,
+    "adc_fc_error_min_pct": -1.125237191438111,
+    "adc_fc_error_max_pct": 1.1283779243497438,
+    "flatness_max_dB": 0.7241626116486377,
+    "gd_ripple_max_pct": 0.4597470800969789
+  },
+  {
+    "tile": 3,
+    "family": "BW",
+    "cases": 34,
+    "fc_error_min_pct": -0.937584871988173,
+    "fc_error_max_pct": 0.7974865271776155,
+    "adc_fc_error_min_pct": -0.9501987110161814,
+    "adc_fc_error_max_pct": 0.784395825248807,
+    "flatness_max_dB": 0.0748872160752601,
+    "gd_ripple_max_pct": 13.401363204841696
+  },
+  {
+    "tile": 3,
+    "family": "Bessel",
+    "cases": 34,
+    "fc_error_min_pct": -1.0870455049560523,
+    "fc_error_max_pct": 1.1716586663427897,
+    "adc_fc_error_min_pct": -1.1213426221960088,
+    "adc_fc_error_max_pct": 1.13636179691754,
+    "flatness_max_dB": 0.7235411531666531,
+    "gd_ripple_max_pct": 0.4458690287102404
+  },
+  {
+    "tile": 4,
+    "family": "BW",
+    "cases": 34,
+    "fc_error_min_pct": -0.8033878871379296,
+    "fc_error_max_pct": 0.9357667609176445,
+    "adc_fc_error_min_pct": -0.852927216220245,
+    "adc_fc_error_max_pct": 0.8832620609235065,
+    "flatness_max_dB": 0.056610030295587144,
+    "gd_ripple_max_pct": 14.537198471861894
+  },
+  {
+    "tile": 4,
+    "family": "Bessel",
+    "cases": 34,
+    "fc_error_min_pct": -1.0920526612446246,
+    "fc_error_max_pct": 1.1695313258841544,
+    "adc_fc_error_min_pct": -1.2291614175853893,
+    "adc_fc_error_max_pct": 1.0284026718053507,
+    "flatness_max_dB": 0.7192149082909713,
+    "gd_ripple_max_pct": 0.29947469016819267
+  }
+]

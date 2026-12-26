@@ -1,0 +1,46 @@
+verified/T5_large_1MHz
+.include "/workspace/analog-suite-v2/models/SBOMB78/opa2810_a.lib"
+.include "/workspace/analog-suite-v2/models/SBOMB73/opa810_a.lib"
+.subckt IDEAL p n vp vm out
+Eamp out 0 p n 1e9
+.ends IDEAL
+.options reltol=1e-5 abstol=1e-12 vntol=1e-7
+.temp 27
+
+.subckt FAST p n vp vm out
+Xmain p n out vp vm OPA2810
+.ends FAST
+.subckt FASTBUF p n vp vm out
+Xmain p n out vp vm OPA810
+.ends FASTBUF
+Vpos vp 0 4.7
+Vneg vm 0 -4.7
+Vin src 0 SIN(0 0.015 1meg)
+Rsource src jack 50
+Rcouple jack biased 1m
+Rbias biased 0 1meg
+Rprot biased inp 470
+Dhi inp vp CLAMP
+Dlo vm inp CLAMP
+.model CLAMP D(Is=1n N=1.1 Cjo=1.5p Rs=2 Bv=70)
+X1 inp n1 vp vm s1 FAST
+Rf1 s1 n1 1800
+Rg1 n1 0 200
+Cp1 n1 0 1p
+X2 s1 n2 vp vm s2 FAST
+Rf2 s2 n2 1800
+Rg2 n2 0 200
+Cp2 n2 0 1p
+Rout s2 out 47
+Rload out 0 100k
+Cload out 0 10p
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+tran 0.5n 8u
+wrdata /workspace/analog-suite-v2/results/verified/T5_large_1MHz.dat v(src) v(out)
+quit
+.endc
+.end
